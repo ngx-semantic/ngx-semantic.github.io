@@ -1,0 +1,5487 @@
+import{a as Ze,c as it,d as vt,f as wt,i as Ye,l as nt,n as Qe,o as be,p as yt,r as We,s as et,t as He,u as tt}from"./chunk-SDmpiFem.js";import{a as We$1,c as pi$1,l as qe,n as Ee,o as ke,r as Oe,s as me,u as ze}from"./chunk-C-Je8upA.js";import{_ as wi$1,a as Pe,b as xi$1,d as di$1,g as ui$1,m as hi$1,n as Mn$1,r as Ni$1,y as xe}from"./chunk-CfAt3Y7k.js";import{a as P,c as v,i as L,n as E,o as R,s as b$1,t as A}from"./chunk-0yADK-W2.js";import{$n as wC$1,A as yi$1,Bn as rl$1,C as mi$1,D as vr$1,E as vi$1,F as x,G as J,Gn as tC,Hn as rs$1,I as z,J as Un$1,Jn as to$1,K as Js$1,Kn as tV,Kt as Ve$1,M as ze$1,Mn as pg,N as zs$1,O as we,Ot as NE$1,P as B,Q as ve,St as KT,Tt as Lh,Vt as RC$1,X as Yt$1,Xn as uo$1,Y as Ys$1,Z as Zs$1,_t as Hh$1,a as Ft,at as Ce,b as gi$1,d as Ri$1,dt as Fu$1,er as wI,f as Si$1,fn as g,g as bi$1,gn as hg,gt as HD,h as _i$1,i as Dr$1,in as Zd$1,j as yn$1,k as wr$1,l as Ms$1,m as Vt,n as Ci$1,on as bt,ot as Cn$1,p as Tt,q as Ms$2,r as Di$1,rr as xE$1,rt as Bh,s as Kr$1,t as At,u as Oi$1,ut as FC$1,w as nr$1,x as ki$1,xt as Ie,y as fi$1}from"./main-NVGTV2FN.js";import{a as K$1,c as bi$2,i as J$1,l as ci$1,o as U$1,p as ri$1,r as Ii$1,s as ai$1,t as Di$2,u as li$1}from"./chunk-hNFaUrk0.js";var Ut=`<i sui-icon
+   disabled
+   suiIconType="users"></i>
+`;var Wt=`<i sui-icon
+   suiLoading
+   suiIconType="spinner"></i>
+<i sui-icon
+   suiLoading
+   suiIconType="notched circle"></i>
+<i sui-icon
+   suiLoading
+   suiIconType="asterisk"></i>
+`;var Qt=`<div>
+  Tight Spacing
+  <i sui-icon
+     suiFitted
+     suiIconType="help"></i>
+  Tight Spacing
+</div>
+`;var Yt=`<i sui-icon
+   suiSize="mini"
+   suiIconType="home"></i>
+<i sui-icon
+   suiSize="tiny"
+   suiIconType="home"></i>
+<i sui-icon
+   suiSize="small"
+   suiIconType="home"></i>
+<i sui-icon
+   suiIconType="home"></i>
+<i sui-icon
+   suiSize="large"
+   suiIconType="home"></i>
+<i sui-icon
+   suiSize="big"
+   suiIconType="home"></i>
+<i sui-icon
+   suiSize="huge"
+   suiIconType="home"></i>
+<i sui-icon
+   suiSize="massive"
+   suiIconType="home"></i>
+`;var Jt=`<i sui-icon
+   suiLink
+   suiIconType="close"></i>
+<i sui-icon
+   suiLink
+   suiIconType="help"></i>
+`;var Xt=`<i sui-icon
+   suiFlip="horizontal"
+   suiIconType="cloud"></i>
+<i sui-icon
+   suiFlip="vertical"
+   suiIconType="cloud"></i>
+`;var Kt=`<i sui-icon
+   suiRotation="clockwise"
+   suiIconType="cloud"></i>
+<i sui-icon
+   suiRotation="counterclockwise"
+   suiIconType="cloud"></i>
+`;var $t=`<i sui-icon
+   suiCircular
+   suiIconType="users"></i>
+<i sui-icon
+   suiCircular
+   suiColour="teal"
+   suiIconType="users"></i>
+<i sui-icon
+   suiCircular
+   suiInverted
+   suiIconType="users"></i>
+<i sui-icon
+   suiCircular
+   suiInverted
+   suiColour="teal"
+   suiIconType="users"></i>
+`;var Zt=`<i sui-icon
+   suiBordered
+   suiIconType="users"></i>
+<i sui-icon
+   suiBordered
+   suiColour="teal"
+   suiIconType="users"></i>
+<i sui-icon
+   suiBordered
+   suiInverted
+   suiIconType="users"></i>
+<i sui-icon
+   suiBordered
+   suiInverted
+   suiColour="teal"
+   suiIconType="users"></i>
+`;var ei=`<i sui-icon
+   suiColour="red"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="orange"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="yellow"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="olive"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="green"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="teal"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="blue"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="violet"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="purple"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="pink"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="brown"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="grey"
+   suiIconType="users"></i>
+<i sui-icon
+   suiColour="black"
+   suiIconType="users"></i>
+`;var ti=`<div sui-segment
+     suiInverted>
+  <i sui-icon
+     suiInverted
+     suiColour="red"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="orange"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="yellow"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="olive"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="green"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="teal"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="blue"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="violet"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="purple"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="pink"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="brown"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="grey"
+     suiIconType="users"></i>
+  <i sui-icon
+     suiInverted
+     suiColour="black"
+     suiIconType="users"></i>
+</div>
+`;var ii=`<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiSize="big"
+     suiIconType="circle outline"></i>
+  <i sui-icon
+     suiIconType="user"></i>
+</i>
+`;var ni=`<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiSize="big"
+     suiColour="red"
+     suiIconType="dont"></i>
+  <i sui-icon
+     suiIconType="user"></i>
+</i>
+`;var ai=`<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiIconType="puzzle"></i>
+  <i sui-icon
+     suiCorner="bottom right"
+     suiIconType="add"></i>
+</i>
+`;var li=`<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiIconType="puzzle"></i>
+  <i sui-icon
+     suiCorner="top left"
+     suiIconType="add"></i>
+</i>
+<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiIconType="puzzle"></i>
+  <i sui-icon
+     suiCorner="top right"
+     suiIconType="add"></i>
+</i>
+<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiIconType="puzzle"></i>
+  <i sui-icon
+     suiCorner="bottom left"
+     suiIconType="add"></i>
+</i>
+<i sui-icons
+   suiSize="huge">
+  <i sui-icon
+     suiIconType="puzzle"></i>
+  <i sui-icon
+     suiCorner="bottom right"
+     suiIconType="add"></i>
+</i>
+`;var oi=`<div sui-header>
+  <i sui-icons>
+    <i sui-icon
+       suiIconType="twitter"></i>
+    <i sui-icon
+       suiInverted
+       suiCorner="bottom right"
+       suiIconType="add"></i>
+  </i>
+  Add on Twitter
+</div>
+`;var K=class{constructor(){this.isDefinitionsActive=!0}};var si=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-disabled-example`]],standalone:!1,features:[uo$1],decls:1,vars:0,consts:[[`sui-icon`,``,`disabled`,``,`suiIconType`,`users`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var di=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-loading-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-icon`,``,`suiLoading`,``,`suiIconType`,`spinner`],[`sui-icon`,``,`suiLoading`,``,`suiIconType`,`notched circle`],[`sui-icon`,``,`suiLoading`,``,`suiIconType`,`asterisk`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)(2,`i`,2)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var mi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-fitted-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-icon`,``,`suiFitted`,``,`suiIconType`,`help`]],template:function(l,s){l&1&&(rs$1(0,`div`),RC$1(1,` Tight Spacing `),Hh$1(2,`i`,0),RC$1(3,` Tight Spacing
+`),Fu$1())},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var ri=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-size-example`]],standalone:!1,features:[uo$1],decls:8,vars:0,consts:[[`sui-icon`,``,`suiSize`,`mini`,`suiIconType`,`home`],[`sui-icon`,``,`suiSize`,`tiny`,`suiIconType`,`home`],[`sui-icon`,``,`suiSize`,`small`,`suiIconType`,`home`],[`sui-icon`,``,`suiIconType`,`home`],[`sui-icon`,``,`suiSize`,`large`,`suiIconType`,`home`],[`sui-icon`,``,`suiSize`,`big`,`suiIconType`,`home`],[`sui-icon`,``,`suiSize`,`huge`,`suiIconType`,`home`],[`sui-icon`,``,`suiSize`,`massive`,`suiIconType`,`home`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)(2,`i`,2)(3,`i`,3)(4,`i`,4)(5,`i`,5)(6,`i`,6)(7,`i`,7)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var ui=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-link-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-icon`,``,`suiLink`,``,`suiIconType`,`close`],[`sui-icon`,``,`suiLink`,``,`suiIconType`,`help`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var pi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-flipped-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-icon`,``,`suiFlip`,`horizontal`,`suiIconType`,`cloud`],[`sui-icon`,``,`suiFlip`,`vertical`,`suiIconType`,`cloud`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var ci=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-rotated-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-icon`,``,`suiRotation`,`clockwise`,`suiIconType`,`cloud`],[`sui-icon`,``,`suiRotation`,`counterclockwise`,`suiIconType`,`cloud`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var vi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-circular-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-icon`,``,`suiCircular`,``,`suiIconType`,`users`],[`sui-icon`,``,`suiCircular`,``,`suiColour`,`teal`,`suiIconType`,`users`],[`sui-icon`,``,`suiCircular`,``,`suiInverted`,``,`suiIconType`,`users`],[`sui-icon`,``,`suiCircular`,``,`suiInverted`,``,`suiColour`,`teal`,`suiIconType`,`users`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)(2,`i`,2)(3,`i`,3)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var Si=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-bordered-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-icon`,``,`suiBordered`,``,`suiIconType`,`users`],[`sui-icon`,``,`suiBordered`,``,`suiColour`,`teal`,`suiIconType`,`users`],[`sui-icon`,``,`suiBordered`,``,`suiInverted`,``,`suiIconType`,`users`],[`sui-icon`,``,`suiBordered`,``,`suiInverted`,``,`suiColour`,`teal`,`suiIconType`,`users`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)(2,`i`,2)(3,`i`,3)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var gi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-coloured-example`]],standalone:!1,features:[uo$1],decls:13,vars:0,consts:[[`sui-icon`,``,`suiColour`,`red`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`orange`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`yellow`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`olive`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`green`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`teal`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`blue`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`violet`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`purple`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`pink`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`brown`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`grey`,`suiIconType`,`users`],[`sui-icon`,``,`suiColour`,`black`,`suiIconType`,`users`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)(2,`i`,2)(3,`i`,3)(4,`i`,4)(5,`i`,5)(6,`i`,6)(7,`i`,7)(8,`i`,8)(9,`i`,9)(10,`i`,10)(11,`i`,11)(12,`i`,12)},dependencies:[we],encapsulation:2,changeDetection:1})}}return n})();var xi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-inverted-coloured-example`]],standalone:!1,features:[uo$1],decls:14,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`red`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`orange`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`yellow`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`olive`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`green`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`teal`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`blue`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`violet`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`purple`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`pink`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`brown`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`grey`,`suiIconType`,`users`],[`sui-icon`,``,`suiInverted`,``,`suiColour`,`black`,`suiIconType`,`users`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1)(2,`i`,2)(3,`i`,3)(4,`i`,4)(5,`i`,5)(6,`i`,6)(7,`i`,7)(8,`i`,8)(9,`i`,9)(10,`i`,10)(11,`i`,11)(12,`i`,12)(13,`i`,13),Fu$1())},dependencies:[we,ze$1],encapsulation:2,changeDetection:1})}}return n})();var hi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-first-icon-group-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-icons`,``,`suiSize`,`huge`],[`sui-icon`,``,`suiSize`,`big`,`suiIconType`,`circle outline`],[`sui-icon`,``,`suiIconType`,`user`]],template:function(l,s){l&1&&(rs$1(0,`i`,0),Hh$1(1,`i`,1)(2,`i`,2),Fu$1())},dependencies:[we,yn$1],encapsulation:2,changeDetection:1})}}return n})();var fi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-second-icon-group-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-icons`,``,`suiSize`,`huge`],[`sui-icon`,``,`suiSize`,`big`,`suiColour`,`red`,`suiIconType`,`dont`],[`sui-icon`,``,`suiIconType`,`user`]],template:function(l,s){l&1&&(rs$1(0,`i`,0),Hh$1(1,`i`,1)(2,`i`,2),Fu$1())},dependencies:[we,yn$1],encapsulation:2,changeDetection:1})}}return n})();var Ei=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-corner-icon-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-icons`,``,`suiSize`,`huge`],[`sui-icon`,``,`suiIconType`,`puzzle`],[`sui-icon`,``,`suiCorner`,`bottom right`,`suiIconType`,`add`]],template:function(l,s){l&1&&(rs$1(0,`i`,0),Hh$1(1,`i`,1)(2,`i`,2),Fu$1())},dependencies:[we,yn$1],encapsulation:2,changeDetection:1})}}return n})();var Ci=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-corner-icon-options-example`]],standalone:!1,features:[uo$1],decls:12,vars:0,consts:[[`sui-icons`,``,`suiSize`,`huge`],[`sui-icon`,``,`suiIconType`,`puzzle`],[`sui-icon`,``,`suiCorner`,`top left`,`suiIconType`,`add`],[`sui-icon`,``,`suiCorner`,`top right`,`suiIconType`,`add`],[`sui-icon`,``,`suiCorner`,`bottom left`,`suiIconType`,`add`],[`sui-icon`,``,`suiCorner`,`bottom right`,`suiIconType`,`add`]],template:function(l,s){l&1&&(rs$1(0,`i`,0),Hh$1(1,`i`,1)(2,`i`,2),Fu$1(),rs$1(3,`i`,0),Hh$1(4,`i`,1)(5,`i`,3),Fu$1(),rs$1(6,`i`,0),Hh$1(7,`i`,1)(8,`i`,4),Fu$1(),rs$1(9,`i`,0),Hh$1(10,`i`,1)(11,`i`,5),Fu$1())},dependencies:[we,yn$1],encapsulation:2,changeDetection:1})}}return n})();var bi=(()=>{class n extends K{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icon-inline-corner-icon-example`]],standalone:!1,features:[uo$1],decls:5,vars:0,consts:[[`sui-header`,``],[`sui-icons`,``],[`sui-icon`,``,`suiIconType`,`twitter`],[`sui-icon`,``,`suiInverted`,``,`suiCorner`,`bottom right`,`suiIconType`,`add`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`i`,1),Hh$1(2,`i`,2)(3,`i`,3),Fu$1(),RC$1(4,` Add on Twitter
+`),Fu$1())},dependencies:[we,yn$1,Ys$1],encapsulation:2,changeDetection:1})}}return n})();function Ac(n,p){n&1&&Hh$1(0,`doc-icon-disabled-example`)}function Bc(n,p){n&1&&Hh$1(0,`doc-icon-loading-example`)}function Pc(n,p){n&1&&Hh$1(0,`doc-icon-fitted-example`)}function Fc(n,p){n&1&&Hh$1(0,`doc-icon-size-example`)}function zc(n,p){n&1&&Hh$1(0,`doc-icon-link-example`)}function Hc(n,p){n&1&&Hh$1(0,`doc-icon-flipped-example`)}function kc(n,p){n&1&&Hh$1(0,`doc-icon-rotated-example`)}function Rc(n,p){n&1&&Hh$1(0,`doc-icon-circular-example`)}function Gc(n,p){n&1&&Hh$1(0,`doc-icon-bordered-example`)}function qc(n,p){n&1&&Hh$1(0,`doc-icon-coloured-example`)}function jc(n,p){n&1&&Hh$1(0,`doc-icon-inverted-coloured-example`)}function Vc(n,p){n&1&&Hh$1(0,`doc-icon-first-icon-group-example`)}function Oc(n,p){n&1&&Hh$1(0,`doc-icon-second-icon-group-example`)}function Nc(n,p){n&1&&Hh$1(0,`doc-icon-corner-icon-example`)}function Uc(n,p){n&1&&Hh$1(0,`doc-icon-corner-icon-options-example`)}function Wc(n,p){n&1&&Hh$1(0,`doc-icon-inline-corner-icon-example`)}function Qc(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`States`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Disabled`),Fu$1(),rs$1(6,`p`),RC$1(7,`An icon can show that it is disabled`),Fu$1(),Lh(8,Ac,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3)(10,`h3`,4),RC$1(11,`Loading`),Fu$1(),rs$1(12,`p`),RC$1(13,`An icon can be used as a simple loader`),Fu$1(),Lh(14,Bc,1,0,`ng-template`,5),Fu$1(),rs$1(15,`h2`,2),RC$1(16,`Variations`),Fu$1(),rs$1(17,`doc-code-sample`,3)(18,`h3`,4),RC$1(19,`Fitted`),Fu$1(),rs$1(20,`p`),RC$1(21,`An icon can be fitted, without any space to the left or right of it. `),Fu$1(),Lh(22,Pc,1,0,`ng-template`,5),Fu$1(),rs$1(23,`doc-code-sample`,3)(24,`h3`,4),RC$1(25,`Size`),Fu$1(),rs$1(26,`p`),RC$1(27,`An icon can vary in size`),Fu$1(),Lh(28,Fc,1,0,`ng-template`,5),Fu$1(),rs$1(29,`doc-code-sample`,3)(30,`h3`,4),RC$1(31,`Link`),Fu$1(),rs$1(32,`p`),RC$1(33,`An icon can be formatted as a link`),Fu$1(),Lh(34,zc,1,0,`ng-template`,5),Fu$1(),rs$1(35,`doc-code-sample`,3)(36,`h3`,4),RC$1(37,`Flipped`),Fu$1(),rs$1(38,`p`),RC$1(39,`An icon can be flipped`),Fu$1(),Lh(40,Hc,1,0,`ng-template`,5),Fu$1(),rs$1(41,`doc-code-sample`,3)(42,`h3`,4),RC$1(43,`Rotated`),Fu$1(),rs$1(44,`p`),RC$1(45,`An icon can be rotated`),Fu$1(),Lh(46,kc,1,0,`ng-template`,5),Fu$1(),rs$1(47,`doc-code-sample`,3)(48,`h3`,4),RC$1(49,`Circular`),Fu$1(),rs$1(50,`p`),RC$1(51,`An icon can be formatted to appear circular`),Fu$1(),Lh(52,Rc,1,0,`ng-template`,5),Fu$1(),rs$1(53,`doc-code-sample`,3)(54,`h3`,4),RC$1(55,`Bordered`),Fu$1(),rs$1(56,`p`),RC$1(57,`An icon can be formatted to appear bordered`),Fu$1(),Lh(58,Gc,1,0,`ng-template`,5),Fu$1(),rs$1(59,`doc-code-sample`,3)(60,`h3`,4),RC$1(61,`Coloured`),Fu$1(),rs$1(62,`p`),RC$1(63,`An icon can be formatted with different colours`),Fu$1(),Lh(64,qc,1,0,`ng-template`,5),Fu$1(),rs$1(65,`doc-code-sample`,3)(66,`h3`,4),RC$1(67,`Inverted`),Fu$1(),rs$1(68,`p`),RC$1(69,`An icon can have its colours inverted for contrast`),Fu$1(),Lh(70,jc,1,0,`ng-template`,5),Fu$1(),rs$1(71,`h2`,2),RC$1(72,`Groups`),Fu$1(),rs$1(73,`doc-code-sample`,3)(74,`h3`,4),RC$1(75,`Icons`),Fu$1(),rs$1(76,`p`),RC$1(77,`Several icons can be used together as a group`),Fu$1(),Lh(78,Vc,1,0,`ng-template`,5),Fu$1(),rs$1(79,`doc-code-sample`,3),Lh(80,Oc,1,0,`ng-template`,5),Fu$1(),rs$1(81,`doc-code-sample`,3)(82,`h3`,4),RC$1(83,`Corner Icon`),Fu$1(),rs$1(84,`p`),RC$1(85,`A group of icons can display a smaller corner icon`),Fu$1(),Lh(86,Nc,1,0,`ng-template`,5),Fu$1(),rs$1(87,`doc-code-sample`,3),Lh(88,Uc,1,0,`ng-template`,5),Fu$1(),rs$1(89,`doc-code-sample`,3),Lh(90,Wc,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetIconDisabled),HD(6),Bh(`templateCode`,o.snippetIconLoading),HD(8),Bh(`templateCode`,o.snippetIconFitted),HD(6),Bh(`templateCode`,o.snippetIconSizes),HD(6),Bh(`templateCode`,o.snippetIconLink),HD(6),Bh(`templateCode`,o.snippetIconFlipped),HD(6),Bh(`templateCode`,o.snippetIconRotated),HD(6),Bh(`templateCode`,o.snippetIconCircular),HD(6),Bh(`templateCode`,o.snippetIconBordered),HD(6),Bh(`templateCode`,o.snippetIconColoured),HD(6),Bh(`templateCode`,o.snippetIconInvertedColoured),HD(8),Bh(`templateCode`,o.snippetIconsFirst),HD(6),Bh(`templateCode`,o.snippetIconsSecond),HD(2),Bh(`templateCode`,o.snippetIconsCorner),HD(6),Bh(`templateCode`,o.snippetIconsCornerOptions),HD(2),Bh(`templateCode`,o.snippetIconsInline)}}function Yc(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-icon`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,6)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiSize`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the icon size. Allowed values could be `),rs$1(22,`span`,7),RC$1(23,`'mini'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,7),RC$1(26,`'tiny'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,7),RC$1(29,`'small'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,7),RC$1(32,`'medium'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,7),RC$1(35,`'big'`),Fu$1(),RC$1(36,` | `),rs$1(37,`span`,7),RC$1(38,`'huge'`),Fu$1(),RC$1(39,` | `),rs$1(40,`span`,7),RC$1(41,`'massive'`),Fu$1(),RC$1(42,` | `),rs$1(43,`span`,7),RC$1(44,`null`),Fu$1()(),rs$1(45,`td`)(46,`div`,8),RC$1(47,` string`),Fu$1()(),rs$1(48,`td`)(49,`div`,9),RC$1(50,` null`),Fu$1()()(),rs$1(51,`tr`)(52,`td`),RC$1(53,`suiFlip`),Fu$1(),rs$1(54,`td`),RC$1(55,` Icon flip direction. Allowed values could be `),rs$1(56,`span`,7),RC$1(57,`'horizontal'`),Fu$1(),RC$1(58,` | `),rs$1(59,`span`,7),RC$1(60,`'vertical'`),Fu$1(),RC$1(61,` | `),rs$1(62,`span`,7),RC$1(63,`null`),Fu$1()(),rs$1(64,`td`)(65,`div`,8),RC$1(66,`string`),Fu$1()(),rs$1(67,`td`)(68,`div`,9),RC$1(69,`null`),Fu$1()()(),rs$1(70,`tr`)(71,`td`),RC$1(72,`suiRotation`),Fu$1(),rs$1(73,`td`),RC$1(74,` Icon rotate direction. Allowed values could be `),rs$1(75,`span`,7),RC$1(76,`'clockwise'`),Fu$1(),RC$1(77,` | `),rs$1(78,`span`,7),RC$1(79,`'counterclockwise'`),Fu$1(),RC$1(80,` | `),rs$1(81,`span`,7),RC$1(82,`null`),Fu$1()(),rs$1(83,`td`)(84,`div`,8),RC$1(85,`string`),Fu$1()(),rs$1(86,`td`)(87,`div`,9),RC$1(88,`null`),Fu$1()()(),rs$1(89,`tr`)(90,`td`),RC$1(91,`suiColour`),Fu$1(),rs$1(92,`td`),RC$1(93,` Set the icon colour. Allowed values could be `),rs$1(94,`span`,7),RC$1(95,`'red'`),Fu$1(),RC$1(96,` | `),rs$1(97,`span`,7),RC$1(98,`'orange'`),Fu$1(),RC$1(99,` | `),rs$1(100,`span`,7),RC$1(101,`'yellow'`),Fu$1(),RC$1(102,` | `),rs$1(103,`span`,7),RC$1(104,`'olive'`),Fu$1(),RC$1(105,` | `),rs$1(106,`span`,7),RC$1(107,`'green'`),Fu$1(),RC$1(108,` | `),rs$1(109,`span`,7),RC$1(110,`'teal'`),Fu$1(),RC$1(111,` | `),rs$1(112,`span`,7),RC$1(113,`'blue'`),Fu$1(),RC$1(114,` | `),rs$1(115,`span`,7),RC$1(116,`'violet'`),Fu$1(),RC$1(117,` | `),rs$1(118,`span`,7),RC$1(119,`'purple'`),Fu$1(),RC$1(120,` | `),rs$1(121,`span`,7),RC$1(122,`'pink'`),Fu$1(),RC$1(123,` | `),rs$1(124,`span`,7),RC$1(125,`'brown'`),Fu$1(),RC$1(126,` | `),rs$1(127,`span`,7),RC$1(128,`'grey'`),Fu$1(),RC$1(129,` | `),rs$1(130,`span`,7),RC$1(131,`'black'`),Fu$1(),RC$1(132,` | `),rs$1(133,`span`,7),RC$1(134,`null`),Fu$1()(),rs$1(135,`td`)(136,`div`,8),RC$1(137,`string`),Fu$1()(),rs$1(138,`td`)(139,`div`,9),RC$1(140,`null`),Fu$1()()(),rs$1(141,`tr`)(142,`td`),RC$1(143,`suiCorner`),Fu$1(),rs$1(144,`td`),RC$1(145,` Align icon to corner. Allowed values could be `),rs$1(146,`span`,7),RC$1(147,`'top left'`),Fu$1(),RC$1(148,` | `),rs$1(149,`span`,7),RC$1(150,`'top right'`),Fu$1(),RC$1(151,` | `),rs$1(152,`span`,7),RC$1(153,`'bottom left'`),Fu$1(),RC$1(154,` | `),rs$1(155,`span`,7),RC$1(156,`'bottom right'`),Fu$1(),RC$1(157,` | `),rs$1(158,`span`,7),RC$1(159,`null`),Fu$1()(),rs$1(160,`td`)(161,`div`,8),RC$1(162,`string`),Fu$1()(),rs$1(163,`td`)(164,`div`,9),RC$1(165,`null`),Fu$1()()(),rs$1(166,`tr`)(167,`td`),RC$1(168,`suiIconType`),Fu$1(),rs$1(169,`td`),RC$1(170,` The icon name `),Fu$1(),rs$1(171,`td`)(172,`div`,8),RC$1(173,`string`),Fu$1()(),rs$1(174,`td`)(175,`div`,9),RC$1(176,`null`),Fu$1()()(),rs$1(177,`tr`)(178,`td`),RC$1(179,`disabled`),Fu$1(),rs$1(180,`td`),RC$1(181,` Reducing icon opacity to create "disabled icon" effect. `),Fu$1(),rs$1(182,`td`)(183,`div`,8),RC$1(184,` boolean `),Fu$1()(),rs$1(185,`td`)(186,`div`,9),RC$1(187,` false `),Fu$1()()(),rs$1(188,`tr`)(189,`td`),RC$1(190,`suiOutline`),Fu$1(),rs$1(191,`td`),RC$1(192,` Set font-family icon to outlined `),Fu$1(),rs$1(193,`td`)(194,`div`,8),RC$1(195,` boolean `),Fu$1()(),rs$1(196,`td`)(197,`div`,9),RC$1(198,` false `),Fu$1()()(),rs$1(199,`tr`)(200,`td`),RC$1(201,`suiLoading`),Fu$1(),rs$1(202,`td`),RC$1(203,` Add rotate animation to icon. `),Fu$1(),rs$1(204,`td`)(205,`div`,8),RC$1(206,` boolean `),Fu$1()(),rs$1(207,`td`)(208,`div`,9),RC$1(209,` false `),Fu$1()()(),rs$1(210,`tr`)(211,`td`),RC$1(212,`suiFitted`),Fu$1(),rs$1(213,`td`),RC$1(214,` Icon flip direction.`),Fu$1(),rs$1(215,`td`)(216,`div`,8),RC$1(217,`boolean`),Fu$1()(),rs$1(218,`td`)(219,`div`,9),RC$1(220,` false`),Fu$1()()(),rs$1(221,`tr`)(222,`td`),RC$1(223,`suiLink`),Fu$1(),rs$1(224,`td`),RC$1(225,`Add hover animation to icon.`),Fu$1(),rs$1(226,`td`)(227,`div`,8),RC$1(228,`boolean`),Fu$1()(),rs$1(229,`td`)(230,`div`,9),RC$1(231,` false`),Fu$1()()(),rs$1(232,`tr`)(233,`td`),RC$1(234,`suiCircular`),Fu$1(),rs$1(235,`td`),RC$1(236,`Add circular border to icon.`),Fu$1(),rs$1(237,`td`)(238,`div`,8),RC$1(239,`boolean`),Fu$1()(),rs$1(240,`td`)(241,`div`,9),RC$1(242,` false`),Fu$1()()(),rs$1(243,`tr`)(244,`td`),RC$1(245,`suiBordered`),Fu$1(),rs$1(246,`td`),RC$1(247,`Add squared border to icon.`),Fu$1(),rs$1(248,`td`)(249,`div`,8),RC$1(250,`boolean`),Fu$1()(),rs$1(251,`td`)(252,`div`,9),RC$1(253,` false`),Fu$1()()(),rs$1(254,`tr`)(255,`td`),RC$1(256,`suiInverted`),Fu$1(),rs$1(257,`td`),RC$1(258,`Add black background to icon, also change icon colour to contrasted variant.`),Fu$1(),rs$1(259,`td`)(260,`div`,8),RC$1(261,`boolean`),Fu$1()(),rs$1(262,`td`)(263,`div`,9),RC$1(264,` false`),Fu$1()()()()(),rs$1(265,`h2`,2),RC$1(266,`sui-icons`),Fu$1(),rs$1(267,`h4`,4),RC$1(268,`Properties`),Fu$1(),rs$1(269,`table`,6)(270,`thead`)(271,`tr`)(272,`th`),RC$1(273,`Property`),Fu$1(),rs$1(274,`th`),RC$1(275,`Description`),Fu$1(),rs$1(276,`th`),RC$1(277,`Type`),Fu$1(),rs$1(278,`th`),RC$1(279,`Default`),Fu$1()()(),rs$1(280,`tbody`)(281,`tr`)(282,`td`),RC$1(283,`suiSize`),Fu$1(),rs$1(284,`td`),RC$1(285,`Set the header size. Allowed values could be `),rs$1(286,`span`,7),RC$1(287,`'mini'`),Fu$1(),RC$1(288,` | `),rs$1(289,`span`,7),RC$1(290,`'tiny'`),Fu$1(),RC$1(291,` | `),rs$1(292,`span`,7),RC$1(293,`'small'`),Fu$1(),RC$1(294,` | `),rs$1(295,`span`,7),RC$1(296,`'medium'`),Fu$1(),RC$1(297,` | `),rs$1(298,`span`,7),RC$1(299,`'big'`),Fu$1(),RC$1(300,` | `),rs$1(301,`span`,7),RC$1(302,`'huge'`),Fu$1(),RC$1(303,` | `),rs$1(304,`span`,7),RC$1(305,`'massive'`),Fu$1(),RC$1(306,` | `),rs$1(307,`span`,7),RC$1(308,`null`),Fu$1()(),rs$1(309,`td`)(310,`div`,8),RC$1(311,` string `),Fu$1()(),rs$1(312,`td`)(313,`div`,9),RC$1(314,` null `),Fu$1()()()()()())}var yi=(()=>{class n{constructor(o){this.snippetIconDisabled=Ut,this.snippetIconLoading=Wt,this.snippetIconFitted=Qt,this.snippetIconSizes=Yt,this.snippetIconLink=Jt,this.snippetIconFlipped=Xt,this.snippetIconRotated=Kt,this.snippetIconCircular=$t,this.snippetIconBordered=Zt,this.snippetIconColoured=ei,this.snippetIconInvertedColoured=ti,this.snippetIconsFirst=ii,this.snippetIconsSecond=ni,this.snippetIconsCorner=ai,this.snippetIconsCornerOptions=li,this.snippetIconsInline=oi,this.isDefinitionsActive=!0,o.setTitle(`Icon | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-icons`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Icon`,`subHeader`,`An icon is a glyph used to represent something else`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,Qc,91,16,`div`,1)(2,Yc,315,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,si,di,mi,ri,ui,pi,ci,vi,Si,gi,xi,hi,fi,Ei,Ci,bi],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var Di=`<div  sui-list>
+  <div suiListItem>
+    Apples
+  </div>
+  <div suiListItem>
+    Pears
+  </div>
+  <div suiListItem>
+    Oranges
+  </div>
+</div>
+`;var Ii=`<div  sui-list>
+  <div suiListItem>
+    <i sui-icon suiIconType="users"></i>
+    <div suiMessageContent>
+      Semantic UI
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="marker"></i>
+    <div suiMessageContent>
+      New York, NY
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="mail"></i>
+    <div suiMessageContent>
+      <a href="mailto:jack@semantic-ui.com">jack&#64;semantic-ui.com</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="linkify"></i>
+    <div suiMessageContent>
+      <a href="http://www.semantic-ui.com">semantic-ui.com</a>
+    </div>
+  </div>
+</div>
+`;var _i=`<div sui-list suiDivided="true" SuiRelaxation="relaxed">
+  <div suiListItem>
+    <i sui-icon suiIconType="github" suiSize="large"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Semantic-Org/Semantic-UI</a>
+      <div>Updated 10 mins ago</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="github" suiSize="large"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Semantic-Org/Semantic-UI-Docs</a>
+      <div>Updated 22 mins ago</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="github" suiSize="large"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Semantic-Org/Semantic-UI-Meteor</a>
+      <div>Updated 34 mins ago</div>
+    </div>
+  </div>
+</div>
+`;var Li=`<div sui-list>
+  <div suiListItem>
+    <i sui-icon suiIconType="folder"></i>
+    <div suiMessageContent>
+      <div sui-header suiSize="tiny">src</div>
+      <div>Source files for project</div>
+      <div sui-list>
+        <div suiListItem>
+          <i sui-icon suiIconType="folder"></i>
+          <div suiMessageContent>
+            <div sui-header suiSize="tiny">site</div>
+            <div>Your site's theme</div>
+          </div>
+        </div>
+        <div suiListItem>
+          <i sui-icon suiIconType="folder"></i>
+          <div suiMessageContent>
+            <div sui-header suiSize="tiny">themes</div>
+            <div>Packaged theme files</div>
+            <div sui-list>
+              <div suiListItem>
+                <i sui-icon suiIconType="folder"></i>
+                <div suiMessageContent>
+                  <div sui-header suiSize="tiny">default</div>
+                  <div>Default packaged theme</div>
+                </div>
+              </div>
+              <div suiListItem>
+                <i sui-icon suiIconType="folder"></i>
+                <div suiMessageContent>
+                  <div sui-header suiSize="tiny">my_theme</div>
+                  <div>Packaged themes are also available in this folder</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div suiListItem>
+          <i sui-icon suiIconType="file"></i>
+          <div suiMessageContent>
+            <div sui-header suiSize="tiny">theme.config</div>
+            <div>Config file for setting packaged themes</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="folder"></i>
+    <div suiMessageContent>
+      <div sui-header suiSize="tiny">dist</div>
+      <div>Compiled CSS and JS files</div>
+      <div sui-list>
+        <div suiListItem>
+          <i sui-icon suiIconType="folder"></i>
+          <div suiMessageContent>
+            <div sui-header suiSize="tiny">components</div>
+            <div>Individual component CSS and JS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="file"></i>
+    <div suiMessageContent>
+      <div sui-header suiSize="tiny">semantic.json</div>
+      <div>Contains build settings for gulp</div>
+    </div>
+  </div>
+</div>
+`;var Ti=`<div sui-list suiBulleted="true">
+  <div suiListItem>Gaining Access</div>
+  <div suiListItem>Inviting Friends</div>
+  <div suiListItem>
+    <div>Benefits</div>
+    <div sui-list>
+      <a suiListItem href="#">Link to somewhere</a>
+      <div suiListItem>Rebates</div>
+      <div suiListItem>Discounts</div>
+    </div>
+  </div>
+  <div suiListItem>Warranty</div>
+</div>
+`;var wi=`<ul sui-list>
+  <li>Gaining Access</li>
+  <li>Inviting Friends</li>
+  <li>Benefits
+    <ul>
+      <li>Use Anywhere</li>
+      <li>Rebates</li>
+      <li>Discounts</li>
+    </ul>
+  </li>
+  <li>Warranty</li>
+</ul>
+`;var Mi=`<div sui-list suiBulleted="true" suiHorizontal="true">
+  <a suiListItem>
+    About Us
+  </a>
+  <a suiListItem>
+    Sitemap
+  </a>
+  <a suiListItem>
+    Contact
+  </a>
+</div>
+`;var Ai=`<div sui-list suiOrdered="true">
+  <a suiListItem>Getting Started</a>
+  <a suiListItem>Introduction</a>
+  <div suiListItem>
+    <a>Languages</a>
+    <div sui-list>
+      <a suiListItem>HTML</a>
+      <a suiListItem>Javascript</a>
+      <a suiListItem>CSS</a>
+    </div>
+  </div>
+  <a suiListItem>Review</a>
+</div>
+`;var Bi=`<ol sui-list>
+  <li>Signing Up</li>
+  <li>User Benefits</li>
+  <li>User Types
+    <ol>
+      <li>Admin</li>
+      <li>Power User</li>
+      <li>Regular User</li>
+    </ol>
+  </li>
+  <li>Deleting Your Account</li>
+</ol>
+`;var Pi=`<ol sui-list>
+  <li value="*">Signing Up</li>
+  <li value="*">User Benefits</li>
+  <li value="*">User Types
+    <ol>
+      <li value="-">Admin</li>
+      <li value="-">Power User</li>
+      <li value="-">Regular User</li>
+    </ol>
+  </li>
+  <li value="*">Deleting Your Account</li>
+</ol>
+`;var Fi=`<div sui-list suiLink="true">
+  <div suiListItem class="active">Home</div>
+  <a suiListItem>About</a>
+  <a suiListItem>Jobs</a>
+  <a suiListItem>Team</a>
+</div>
+`;var zi=`<div sui-list>
+  <div suiListItem>
+    1
+  </div>
+  <div suiListItem>
+    2
+  </div>
+  <div suiListItem>
+    3
+  </div>
+</div>
+`;var Hi=`<div sui-list>
+  <a suiListItem>
+    <i sui-icon suiIconType="help"></i>
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Floated Icon</div>
+      <div>This text will always have a left margin to make sure it sits alongside your icon</div>
+    </div>
+  </a>
+  <a suiListItem>
+    <i sui-icon suiIconType="right triangle"></i>
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Icon Alignment</div>
+      <div>Floated icons are by default top aligned. To have an icon top aligned try this example.</div>
+    </div>
+  </a>
+  <div suiListItem>
+    <i sui-icon suiIconType="help"></i>
+    Inline Text
+  </div>
+</div>
+`;var ki=`<div sui-list>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/rachel.png">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Rachel</a>
+      <div>Last seen watching <a><b>Arrested Development</b></a> just now.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/lindsay.png">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Lindsay</a>
+      <div>Last seen watching <a><b>Bob's Burgers</b></a> 10 hours ago.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/matthew.png">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Matthew</a>
+      <div>Last seen watching <a><b>The Godfather Part 2</b></a> yesterday.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/jenny.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Jenny Hess</a>
+      <div>Last seen watching <a><b>Twin Peaks</b></a> 3 days ago.</div>
+    </div>
+  </div>
+</div>
+`;var Ri=`<div sui-list>
+  <a suiListItem>What is a FAQ?</a>
+  <a suiListItem>Who is our user?</a>
+  <a suiListItem>Where is our office located?</a>
+</div>
+`;var Gi=`<div sui-list>
+  <div suiListItem>
+    <a sui-header suiSize="small">Header</a>
+    <div>
+      Click a link in our <a>description</a>.
+    </div>
+  </div>
+  <div suiListItem>
+    <a sui-header suiSize="small">Learn More</a>
+    <div>
+      Learn more about this site on <a>our FAQ page</a>.
+    </div>
+  </div>
+</div>
+`;var qi=`<div sui-list>
+  <div suiListItem>
+    <div sui-header suiSize="small">New York City</div>
+    A lovely city
+  </div>
+  <div suiListItem>
+    <div sui-header suiSize="small">Chicago</div>
+    Also quite a lovely city
+  </div>
+  <div suiListItem>
+    <div sui-header suiSize="small">Los Angeles</div>
+    Sometimes can be a lovely city
+  </div>
+  <div suiListItem>
+    <div sui-header suiSize="small">San Francisco</div>
+    What a lovely city
+  </div>
+</div>
+`;var ji=`<div sui-list>
+  <div suiListItem>
+    <i sui-icon suiIconType="map marker"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Krolewskie Jadlo</a>
+      <div>An excellent polish restaurant, quick delivery and hearty, filling meals.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="map marker"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Xian Famous Foods</a>
+      <div>A taste of Shaanxi's delicious culinary traditions, with delights like spicy cold noodles and lamb burgers.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="map marker"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Sapporo Haru</a>
+      <div>Greenpoint's best choice for quick and delicious sushi.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <i sui-icon suiIconType="map marker"></i>
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Enid's</a>
+      <div>At night a bar, during the day a delicious brunch spot.</div>
+    </div>
+  </div>
+</div>
+`;var Vi=`<div sui-list suiHorizontal="true">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/tom.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Tom</div>
+      Top Contributor
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian Rocha</div>
+      Admin
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/matt.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Matt</div>
+      Top Rated User
+    </div>
+  </div>
+</div>
+`;var Oi=`<div sui-list suiHorizontal="true" suiOrdered="true">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/tom.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Tom</div>
+      Top Contributor
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian Rocha</div>
+      Admin
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/matt.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Matt</div>
+      Top Rated User
+    </div>
+  </div>
+</div>
+`;var Ni=`<div sui-list suiHorizontal="true" suiBulleted="true" suiLink="true">
+  <a suiListItem>
+    Terms and Conditions
+  </a>
+  <a suiListItem>
+    Privacy Policy
+  </a>
+  <a suiListItem>
+    Contact Us
+  </a>
+</div>
+`;var Ui=`<div sui-segment suiInverted="true">
+  <div sui-list suiRelaxation="relaxed" suiDivided="true" suiInverted="true">
+    <div suiListItem>
+      <div suiMessageContent>
+        <div sui-header suiSize="small">Snickerdoodle</div>
+        An excellent companion
+      </div>
+    </div>
+    <div suiListItem>
+      <div suiMessageContent>
+        <div sui-header suiSize="small">Poodle</div>
+        A poodle, its pretty basic
+      </div>
+    </div>
+    <div suiListItem>
+      <div suiMessageContent>
+        <div sui-header suiSize="small">Paulo</div>
+        He's also a dog
+      </div>
+    </div>
+  </div>
+</div>
+`;var Wi=`<div sui-list suiSelection="true" suiAlignment="middle aligned">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var Qi=`<div sui-list suiSelection="true" suiAlignment="middle aligned" suiAnimated="true">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var Yi=`<div sui-list suiRelaxed="true">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Daniel Louise</a>
+      <div>Last seen watching <a><b>Arrested Development</b></a> just now.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Stevie Feliciano</a>
+      <div>Last seen watching <a><b>Bob's Burgers</b></a> 10 hours ago.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Elliot Fu</a>
+      <div>Last seen watching <a><b>The Godfather Part 2</b></a> yesterday.</div>
+    </div>
+  </div>
+</div>
+`;var Ji=`<div sui-list suiRelaxed="true" suiHorizontal="true">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Daniel Louise</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Stevie Feliciano</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Elliot Fu</a>
+    </div>
+  </div>
+</div>
+`;var Xi=`<div sui-list suiRelaxed="true" suiRelaxation="very relaxed">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Daniel Louise</a>
+      <div>Last seen watching <a><b>Arrested Development</b></a> just now.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Stevie Feliciano</a>
+      <div>Last seen watching <a><b>Bob's Burgers</b></a> 10 hours ago.</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Elliot Fu</a>
+      <div>Last seen watching <a><b>The Godfather Part 2</b></a> yesterday.</div>
+    </div>
+  </div>
+</div>
+`;var Ki=`<div sui-list suiRelaxed="true" suiHorizontal="true" suiRelaxation="very relaxed">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Daniel Louise</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Stevie Feliciano</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Elliot Fu</a>
+    </div>
+  </div>
+</div>
+`;var $i=`<div sui-list suiDivided="true" suiAlignment="middle aligned">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Daniel Louise</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Stevie Feliciano</a>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+    <div suiMessageContent>
+      <a sui-header suiSize="small">Elliot Fu</a>
+    </div>
+  </div>
+</div>
+`;var Zi=`<div sui-list suiCelled="true">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Snickerdoodle</div>
+      An excellent companion
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Poodle</div>
+      A poodle, its pretty basic
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Paulo</div>
+      He's also a dog
+    </div>
+  </div>
+</div>
+`;var en=`<div sui-list suiOrdered="true" suiCelled="true">
+  <div suiListItem>Cats</div>
+  <div suiListItem>Horses</div>
+  <div suiListItem>Dogs
+    <div sui-list>
+      <div suiListItem>Labradoodles</div>
+      <div suiListItem>Shiba Inu</div>
+      <div suiListItem>Mastiff</div>
+    </div>
+  </div>
+</div>
+`;var tn=`<div sui-list suiCelled="true" suiHorizontal="true">
+  <div suiListItem>About Us</div>
+  <div suiListItem>Contact</div>
+  <div suiListItem>Support</div>
+</div>
+`;var nn=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="mini">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var an=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="tiny">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var ln=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="small">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var on=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="large">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var sn=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="big">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var dn=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="huge">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var mn=`<div sui-list suiHorizontal="true" suiDivided="true" suiSize="massive">
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/helen.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Helen</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Christian</div>
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar/small/daniel.jpg">
+    <div suiMessageContent>
+      <div sui-header suiSize="small">Daniel</div>
+    </div>
+  </div>
+</div>
+`;var rn=`<div sui-list suiHorizontal="true">
+  <div suiListItem>
+    <img sui-image suiAvatar suiAlignment="top aligned" src="https://semantic-ui.com/images/wireframe/square-image.png">
+    <div suiMessageContent>
+      Top Aligned
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar suiAlignment="middle aligned" src="https://semantic-ui.com/images/wireframe/square-image.png">
+    <div suiMessageContent>
+      Middle
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image suiAvatar suiAlignment="bottom aligned" src="https://semantic-ui.com/images/wireframe/square-image.png">
+    <div suiMessageContent>
+      Bottom
+    </div>
+  </div>
+</div>
+`;var un=`<div sui-list suiAlignment="middle aligned" suiDivided="true">
+  <div suiListItem>
+    <div suiMessageContent>
+      <div sui-button suiFloated="right floated">Add</div>
+    </div>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/lena.png">
+    <div suiMessageContent>
+      Lena
+    </div>
+  </div>
+  <div suiListItem>
+    <div suiMessageContent>
+      <div sui-button suiFloated="right floated">Add</div>
+    </div>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/lindsay.png">
+    <div suiMessageContent>
+      Lindsay
+    </div>
+  </div>
+  <div suiListItem>
+    <div suiMessageContent>
+      <div sui-button suiFloated="right floated">Add</div>
+    </div>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/mark.png">
+    <div suiMessageContent>
+      Mark
+    </div>
+  </div>
+  <div suiListItem>
+    <div suiMessageContent>
+      <div sui-button suiFloated="right floated">Add</div>
+    </div>
+    <img sui-image suiAvatar src="https://semantic-ui.com/images/avatar2/small/molly.png">
+    <div suiMessageContent>
+      Molly
+    </div>
+  </div>
+</div>
+`;var pn=`<div sui-list suiHorizontal="true" suiFloated="right floated">
+  <div suiListItem href="#">\xA9 GitHub, Inc.</div>
+  <a suiListItem href="#">Terms</a>
+  <a suiListItem href="#">Privacy</a>
+  <a suiListItem href="#">Contact</a>
+</div>
+<div sui-list suiHorizontal="true">
+  <a suiListItem href="#">About Us</a>
+  <a suiListItem href="#">Jobs</a>
+</div>
+`;var b=(()=>{class n{get classes(){return`item`}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`suiListItem`,``]],hostVars:2,hostBindings:function(l,s){l&2&&wC$1(s.classes)},exportAs:[`suiListItem`]})}}return n})();var C=(()=>{class n extends Un$1{constructor(){super(...arguments),this.suiRelaxation=null,this.suiSize=null,this.suiAlignment=null,this.suiDivided=!1,this.suiBulleted=!1,this.suiOrdered=!1,this.suiLink=!1,this.suiInverted=!1,this.suiHorizontal=!1,this.suiSelection=!1,this.suiAnimated=!1,this.suiCelled=!1}get classes(){return[`ui`,this.suiSize,this.suiRelaxation,this.getInverted(),this.getDivided(),this.getBulleted(),this.getOrdered(),this.getLink(),this.getHorizontal(),this.getSelection(),this.getAlignment(),this.getAnimated(),this.getCelled(),`list`].join(` `)}getDivided(){return this.suiDivided?`divided`:``}getBulleted(){return this.suiBulleted?`bulleted`:``}getOrdered(){return this.suiOrdered?`ordered`:``}getLink(){return this.suiLink?`link`:``}getInverted(){return this.suiInverted?`inverted`:``}getHorizontal(){return this.suiHorizontal?`horizontal`:``}getSelection(){return this.suiSelection?`selection`:``}getAnimated(){return this.suiAnimated?`animated`:``}getCelled(){return this.suiCelled?`celled`:``}getAlignment(){return this.suiAlignment?this.suiAlignment+` aligned`:``}static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`sui-list`,``]],inputs:{suiRelaxation:`suiRelaxation`,suiSize:`suiSize`,suiAlignment:`suiAlignment`,suiDivided:`suiDivided`,suiBulleted:`suiBulleted`,suiOrdered:`suiOrdered`,suiLink:`suiLink`,suiInverted:`suiInverted`,suiHorizontal:`suiHorizontal`,suiSelection:`suiSelection`,suiAnimated:`suiAnimated`,suiCelled:`suiCelled`},exportAs:[`suiList`],features:[uo$1]})}}return KT([ve()],n.prototype,`suiDivided`,void 0),KT([ve()],n.prototype,`suiBulleted`,void 0),KT([ve()],n.prototype,`suiOrdered`,void 0),KT([ve()],n.prototype,`suiLink`,void 0),KT([ve()],n.prototype,`suiInverted`,void 0),KT([ve()],n.prototype,`suiHorizontal`,void 0),KT([ve()],n.prototype,`suiSelection`,void 0),KT([ve()],n.prototype,`suiAnimated`,void 0),KT([ve()],n.prototype,`suiCelled`,void 0),n})();var cn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[rl$1]})}}return n})();var vn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-div-standard-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` Apples `),Fu$1(),rs$1(3,`div`,1),RC$1(4,` Pears `),Fu$1(),rs$1(5,`div`,1),RC$1(6,` Oranges `),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var Sn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-div-standard1-example`]],standalone:!1,decls:19,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-icon`,``,`suiIconType`,`users`],[`suiMessageContent`,``],[`sui-icon`,``,`suiIconType`,`marker`],[`sui-icon`,``,`suiIconType`,`mail`],[`href`,`mailto:jack@semantic-ui.com`],[`sui-icon`,``,`suiIconType`,`linkify`],[`href`,`http://www.semantic-ui.com`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3),RC$1(4,` Semantic UI `),Fu$1()(),rs$1(5,`div`,1),Hh$1(6,`i`,4),rs$1(7,`div`,3),RC$1(8,` New York, NY `),Fu$1()(),rs$1(9,`div`,1),Hh$1(10,`i`,5),rs$1(11,`div`,3)(12,`a`,6),RC$1(13,`jack@semantic-ui.com`),Fu$1()()(),rs$1(14,`div`,1),Hh$1(15,`i`,7),rs$1(16,`div`,3)(17,`a`,8),RC$1(18,`semantic-ui.com`),Fu$1()()()())},dependencies:[we,C,b,ai$1],encapsulation:2,changeDetection:1})}}return n})();var gn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-div-standard2-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-list`,``,`suiDivided`,`true`,`SuiRelaxation`,`relaxed`],[`suiListItem`,``],[`sui-icon`,``,`suiIconType`,`github`,`suiSize`,`large`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Semantic-Org/Semantic-UI`),Fu$1(),rs$1(6,`div`),RC$1(7,`Updated 10 mins ago`),Fu$1()()(),rs$1(8,`div`,1),Hh$1(9,`i`,2),rs$1(10,`div`,3)(11,`a`,4),RC$1(12,`Semantic-Org/Semantic-UI-Docs`),Fu$1(),rs$1(13,`div`),RC$1(14,`Updated 22 mins ago`),Fu$1()()(),rs$1(15,`div`,1),Hh$1(16,`i`,2),rs$1(17,`div`,3)(18,`a`,4),RC$1(19,`Semantic-Org/Semantic-UI-Meteor`),Fu$1(),rs$1(20,`div`),RC$1(21,`Updated 34 mins ago`),Fu$1()()()())},dependencies:[we,C,b,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var xn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-div-standard3-example`]],standalone:!1,decls:67,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-icon`,``,`suiIconType`,`folder`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`tiny`],[`sui-icon`,``,`suiIconType`,`file`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`src`),Fu$1(),rs$1(6,`div`),RC$1(7,`Source files for project`),Fu$1(),rs$1(8,`div`,0)(9,`div`,1),Hh$1(10,`i`,2),rs$1(11,`div`,3)(12,`div`,4),RC$1(13,`site`),Fu$1(),rs$1(14,`div`),RC$1(15,`Your site's theme`),Fu$1()()(),rs$1(16,`div`,1),Hh$1(17,`i`,2),rs$1(18,`div`,3)(19,`div`,4),RC$1(20,`themes`),Fu$1(),rs$1(21,`div`),RC$1(22,`Packaged theme files`),Fu$1(),rs$1(23,`div`,0)(24,`div`,1),Hh$1(25,`i`,2),rs$1(26,`div`,3)(27,`div`,4),RC$1(28,`default`),Fu$1(),rs$1(29,`div`),RC$1(30,`Default packaged theme`),Fu$1()()(),rs$1(31,`div`,1),Hh$1(32,`i`,2),rs$1(33,`div`,3)(34,`div`,4),RC$1(35,`my_theme`),Fu$1(),rs$1(36,`div`),RC$1(37,`Packaged themes are also available in this folder`),Fu$1()()()()()(),rs$1(38,`div`,1),Hh$1(39,`i`,5),rs$1(40,`div`,3)(41,`div`,4),RC$1(42,`theme.config`),Fu$1(),rs$1(43,`div`),RC$1(44,`Config file for setting packaged themes`),Fu$1()()()()()(),rs$1(45,`div`,1),Hh$1(46,`i`,2),rs$1(47,`div`,3)(48,`div`,4),RC$1(49,`dist`),Fu$1(),rs$1(50,`div`),RC$1(51,`Compiled CSS and JS files`),Fu$1(),rs$1(52,`div`,0)(53,`div`,1),Hh$1(54,`i`,2),rs$1(55,`div`,3)(56,`div`,4),RC$1(57,`components`),Fu$1(),rs$1(58,`div`),RC$1(59,`Individual component CSS and JS`),Fu$1()()()()()(),rs$1(60,`div`,1),Hh$1(61,`i`,5),rs$1(62,`div`,3)(63,`div`,4),RC$1(64,`semantic.json`),Fu$1(),rs$1(65,`div`),RC$1(66,`Contains build settings for gulp`),Fu$1()()()())},dependencies:[we,C,b,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var hn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-bulleted-list-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-list`,``,`suiBulleted`,`true`],[`suiListItem`,``],[`sui-list`,``],[`suiListItem`,``,`href`,`#`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`Gaining Access`),Fu$1(),rs$1(3,`div`,1),RC$1(4,`Inviting Friends`),Fu$1(),rs$1(5,`div`,1)(6,`div`),RC$1(7,`Benefits`),Fu$1(),rs$1(8,`div`,2)(9,`a`,3),RC$1(10,`Link to somewhere`),Fu$1(),rs$1(11,`div`,1),RC$1(12,`Rebates`),Fu$1(),rs$1(13,`div`,1),RC$1(14,`Discounts`),Fu$1()()(),rs$1(15,`div`,1),RC$1(16,`Warranty`),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var fn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-bulleted-list1-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``]],template:function(l,s){l&1&&(rs$1(0,`ul`,0)(1,`li`),RC$1(2,`Gaining Access`),Fu$1(),rs$1(3,`li`),RC$1(4,`Inviting Friends`),Fu$1(),rs$1(5,`li`),RC$1(6,`Benefits `),rs$1(7,`ul`)(8,`li`),RC$1(9,`Use Anywhere`),Fu$1(),rs$1(10,`li`),RC$1(11,`Rebates`),Fu$1(),rs$1(12,`li`),RC$1(13,`Discounts`),Fu$1()()(),rs$1(14,`li`),RC$1(15,`Warranty`),Fu$1()())},dependencies:[C],encapsulation:2,changeDetection:1})}}return n})();var En=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-bulleted-list2-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-list`,``,`suiBulleted`,`true`,`suiHorizontal`,`true`],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),RC$1(2,` About Us `),Fu$1(),rs$1(3,`a`,1),RC$1(4,` Sitemap `),Fu$1(),rs$1(5,`a`,1),RC$1(6,` Contact `),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var Cn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-ordered-list-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-list`,``,`suiOrdered`,`true`],[`suiListItem`,``],[`sui-list`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),RC$1(2,`Getting Started`),Fu$1(),rs$1(3,`a`,1),RC$1(4,`Introduction`),Fu$1(),rs$1(5,`div`,1)(6,`a`),RC$1(7,`Languages`),Fu$1(),rs$1(8,`div`,2)(9,`a`,1),RC$1(10,`HTML`),Fu$1(),rs$1(11,`a`,1),RC$1(12,`Javascript`),Fu$1(),rs$1(13,`a`,1),RC$1(14,`CSS`),Fu$1()()(),rs$1(15,`a`,1),RC$1(16,`Review`),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var bn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-ordered-list1-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``]],template:function(l,s){l&1&&(rs$1(0,`ol`,0)(1,`li`),RC$1(2,`Signing Up`),Fu$1(),rs$1(3,`li`),RC$1(4,`User Benefits`),Fu$1(),rs$1(5,`li`),RC$1(6,`User Types `),rs$1(7,`ol`)(8,`li`),RC$1(9,`Admin`),Fu$1(),rs$1(10,`li`),RC$1(11,`Power User`),Fu$1(),rs$1(12,`li`),RC$1(13,`Regular User`),Fu$1()()(),rs$1(14,`li`),RC$1(15,`Deleting Your Account`),Fu$1()())},dependencies:[C],encapsulation:2,changeDetection:1})}}return n})();var yn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-ordered-list2-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``],[`value`,`*`],[`value`,`-`]],template:function(l,s){l&1&&(rs$1(0,`ol`,0)(1,`li`,1),RC$1(2,`Signing Up`),Fu$1(),rs$1(3,`li`,1),RC$1(4,`User Benefits`),Fu$1(),rs$1(5,`li`,1),RC$1(6,`User Types `),rs$1(7,`ol`)(8,`li`,2),RC$1(9,`Admin`),Fu$1(),rs$1(10,`li`,2),RC$1(11,`Power User`),Fu$1(),rs$1(12,`li`,2),RC$1(13,`Regular User`),Fu$1()()(),rs$1(14,`li`,1),RC$1(15,`Deleting Your Account`),Fu$1()())},dependencies:[C],encapsulation:2,changeDetection:1})}}return n})();var Dn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-link-list-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-list`,``,`suiLink`,`true`],[`suiListItem`,``,1,`active`],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`Home`),Fu$1(),rs$1(3,`a`,2),RC$1(4,`About`),Fu$1(),rs$1(5,`a`,2),RC$1(6,`Jobs`),Fu$1(),rs$1(7,`a`,2),RC$1(8,`Team`),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var In=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-item-list-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` 1 `),Fu$1(),rs$1(3,`div`,1),RC$1(4,` 2 `),Fu$1(),rs$1(5,`div`,1),RC$1(6,` 3 `),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var _n=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-icon-list-example`]],standalone:!1,decls:18,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-icon`,``,`suiIconType`,`help`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-icon`,``,`suiIconType`,`right triangle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Floated Icon`),Fu$1(),rs$1(6,`div`),RC$1(7,`This text will always have a left margin to make sure it sits alongside your icon`),Fu$1()()(),rs$1(8,`a`,1),Hh$1(9,`i`,5),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Icon Alignment`),Fu$1(),rs$1(13,`div`),RC$1(14,`Floated icons are by default top aligned. To have an icon top aligned try this example.`),Fu$1()()(),rs$1(15,`div`,1),Hh$1(16,`i`,2),RC$1(17,` Inline Text `),Fu$1()())},dependencies:[we,C,b,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Ln=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-image-list-example`]],standalone:!1,decls:45,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/rachel.png`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/lindsay.png`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/matthew.png`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/jenny.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Rachel`),Fu$1(),rs$1(6,`div`),RC$1(7,`Last seen watching `),rs$1(8,`a`)(9,`b`),RC$1(10,`Arrested Development`),Fu$1()(),RC$1(11,` just now.`),Fu$1()()(),rs$1(12,`div`,1),Hh$1(13,`img`,5),rs$1(14,`div`,3)(15,`a`,4),RC$1(16,`Lindsay`),Fu$1(),rs$1(17,`div`),RC$1(18,`Last seen watching `),rs$1(19,`a`)(20,`b`),RC$1(21,`Bob's Burgers`),Fu$1()(),RC$1(22,` 10 hours ago.`),Fu$1()()(),rs$1(23,`div`,1),Hh$1(24,`img`,6),rs$1(25,`div`,3)(26,`a`,4),RC$1(27,`Matthew`),Fu$1(),rs$1(28,`div`),RC$1(29,`Last seen watching `),rs$1(30,`a`)(31,`b`),RC$1(32,`The Godfather Part 2`),Fu$1()(),RC$1(33,` yesterday.`),Fu$1()()(),rs$1(34,`div`,1),Hh$1(35,`img`,7),rs$1(36,`div`,3)(37,`a`,4),RC$1(38,`Jenny Hess`),Fu$1(),rs$1(39,`div`),RC$1(40,`Last seen watching `),rs$1(41,`a`)(42,`b`),RC$1(43,`Twin Peaks`),Fu$1()(),RC$1(44,` 3 days ago.`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Tn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-link-list1-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),RC$1(2,`What is a FAQ?`),Fu$1(),rs$1(3,`a`,1),RC$1(4,`Who is our user?`),Fu$1(),rs$1(5,`a`,1),RC$1(6,`Where is our office located?`),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var wn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-link-list2-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-header`,``,`suiSize`,`small`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`a`,2),RC$1(3,`Header`),Fu$1(),rs$1(4,`div`),RC$1(5,` Click a link in our `),rs$1(6,`a`),RC$1(7,`description`),Fu$1(),RC$1(8,`. `),Fu$1()(),rs$1(9,`div`,1)(10,`a`,2),RC$1(11,`Learn More`),Fu$1(),rs$1(12,`div`),RC$1(13,` Learn more about this site on `),rs$1(14,`a`),RC$1(15,`our FAQ page`),Fu$1(),RC$1(16,`. `),Fu$1()()())},dependencies:[C,b,Ys$1],encapsulation:2,changeDetection:1})}}return n})();var Mn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-header-list-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-header`,``,`suiSize`,`small`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),RC$1(3,`New York City`),Fu$1(),RC$1(4,` A lovely city `),Fu$1(),rs$1(5,`div`,1)(6,`div`,2),RC$1(7,`Chicago`),Fu$1(),RC$1(8,` Also quite a lovely city `),Fu$1(),rs$1(9,`div`,1)(10,`div`,2),RC$1(11,`Los Angeles`),Fu$1(),RC$1(12,` Sometimes can be a lovely city `),Fu$1(),rs$1(13,`div`,1)(14,`div`,2),RC$1(15,`San Francisco`),Fu$1(),RC$1(16,` What a lovely city `),Fu$1()())},dependencies:[C,b,Ys$1],encapsulation:2,changeDetection:1})}}return n})();var An=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-description-list-example`]],standalone:!1,decls:29,vars:0,consts:[[`sui-list`,``],[`suiListItem`,``],[`sui-icon`,``,`suiIconType`,`map marker`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Krolewskie Jadlo`),Fu$1(),rs$1(6,`div`),RC$1(7,`An excellent polish restaurant, quick delivery and hearty, filling meals.`),Fu$1()()(),rs$1(8,`div`,1),Hh$1(9,`i`,2),rs$1(10,`div`,3)(11,`a`,4),RC$1(12,`Xian Famous Foods`),Fu$1(),rs$1(13,`div`),RC$1(14,`A taste of Shaanxi's delicious culinary traditions, with delights like spicy cold noodles and lamb burgers.`),Fu$1()()(),rs$1(15,`div`,1),Hh$1(16,`i`,2),rs$1(17,`div`,3)(18,`a`,4),RC$1(19,`Sapporo Haru`),Fu$1(),rs$1(20,`div`),RC$1(21,`Greenpoint's best choice for quick and delicious sushi.`),Fu$1()()(),rs$1(22,`div`,1),Hh$1(23,`i`,2),rs$1(24,`div`,3)(25,`a`,4),RC$1(26,`Enid's`),Fu$1(),rs$1(27,`div`),RC$1(28,`At night a bar, during the day a delicious brunch spot.`),Fu$1()()()())},dependencies:[we,C,b,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Bn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-horizontal-list-example`]],standalone:!1,decls:19,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/tom.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/matt.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Tom`),Fu$1(),RC$1(6,` Top Contributor `),Fu$1()(),rs$1(7,`div`,1),Hh$1(8,`img`,5),rs$1(9,`div`,3)(10,`div`,4),RC$1(11,`Christian Rocha`),Fu$1(),RC$1(12,` Admin `),Fu$1()(),rs$1(13,`div`,1),Hh$1(14,`img`,6),rs$1(15,`div`,3)(16,`div`,4),RC$1(17,`Matt`),Fu$1(),RC$1(18,` Top Rated User `),Fu$1()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Pn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-horizontal-list1-example`]],standalone:!1,decls:19,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiOrdered`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/tom.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/matt.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Tom`),Fu$1(),RC$1(6,` Top Contributor `),Fu$1()(),rs$1(7,`div`,1),Hh$1(8,`img`,5),rs$1(9,`div`,3)(10,`div`,4),RC$1(11,`Christian Rocha`),Fu$1(),RC$1(12,` Admin `),Fu$1()(),rs$1(13,`div`,1),Hh$1(14,`img`,6),rs$1(15,`div`,3)(16,`div`,4),RC$1(17,`Matt`),Fu$1(),RC$1(18,` Top Rated User `),Fu$1()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Fn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-horizontal-list2-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiBulleted`,`true`,`suiLink`,`true`],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),RC$1(2,` Terms and Conditions `),Fu$1(),rs$1(3,`a`,1),RC$1(4,` Privacy Policy `),Fu$1(),rs$1(5,`a`,1),RC$1(6,` Contact Us `),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var zn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-inverted-list-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-segment`,``,`suiInverted`,`true`],[`sui-list`,``,`suiRelaxation`,`relaxed`,`suiDivided`,`true`,`suiInverted`,`true`],[`suiListItem`,``],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3)(4,`div`,4),RC$1(5,`Snickerdoodle`),Fu$1(),RC$1(6,` An excellent companion `),Fu$1()(),rs$1(7,`div`,2)(8,`div`,3)(9,`div`,4),RC$1(10,`Poodle`),Fu$1(),RC$1(11,` A poodle, its pretty basic `),Fu$1()(),rs$1(12,`div`,2)(13,`div`,3)(14,`div`,4),RC$1(15,`Paulo`),Fu$1(),RC$1(16,` He's also a dog `),Fu$1()()()())},dependencies:[C,b,Ys$1,ai$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Hn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-selection-list-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiSelection`,`true`,`suiAlignment`,`middle aligned`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var kn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-animated-list-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiSelection`,`true`,`suiAlignment`,`middle aligned`,`suiAnimated`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Rn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-relaxed-list-example`]],standalone:!1,decls:34,vars:0,consts:[[`sui-list`,``,`suiRelaxed`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Daniel Louise`),Fu$1(),rs$1(6,`div`),RC$1(7,`Last seen watching `),rs$1(8,`a`)(9,`b`),RC$1(10,`Arrested Development`),Fu$1()(),RC$1(11,` just now.`),Fu$1()()(),rs$1(12,`div`,1),Hh$1(13,`img`,5),rs$1(14,`div`,3)(15,`a`,4),RC$1(16,`Stevie Feliciano`),Fu$1(),rs$1(17,`div`),RC$1(18,`Last seen watching `),rs$1(19,`a`)(20,`b`),RC$1(21,`Bob's Burgers`),Fu$1()(),RC$1(22,` 10 hours ago.`),Fu$1()()(),rs$1(23,`div`,1),Hh$1(24,`img`,6),rs$1(25,`div`,3)(26,`a`,4),RC$1(27,`Elliot Fu`),Fu$1(),rs$1(28,`div`),RC$1(29,`Last seen watching `),rs$1(30,`a`)(31,`b`),RC$1(32,`The Godfather Part 2`),Fu$1()(),RC$1(33,` yesterday.`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Gn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-relaxed-list1-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiRelaxed`,`true`,`suiHorizontal`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Daniel Louise`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`a`,4),RC$1(10,`Stevie Feliciano`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`a`,4),RC$1(15,`Elliot Fu`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var qn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-relaxed-list2-example`]],standalone:!1,decls:34,vars:0,consts:[[`sui-list`,``,`suiRelaxed`,`true`,`suiRelaxation`,`very relaxed`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Daniel Louise`),Fu$1(),rs$1(6,`div`),RC$1(7,`Last seen watching `),rs$1(8,`a`)(9,`b`),RC$1(10,`Arrested Development`),Fu$1()(),RC$1(11,` just now.`),Fu$1()()(),rs$1(12,`div`,1),Hh$1(13,`img`,5),rs$1(14,`div`,3)(15,`a`,4),RC$1(16,`Stevie Feliciano`),Fu$1(),rs$1(17,`div`),RC$1(18,`Last seen watching `),rs$1(19,`a`)(20,`b`),RC$1(21,`Bob's Burgers`),Fu$1()(),RC$1(22,` 10 hours ago.`),Fu$1()()(),rs$1(23,`div`,1),Hh$1(24,`img`,6),rs$1(25,`div`,3)(26,`a`,4),RC$1(27,`Elliot Fu`),Fu$1(),rs$1(28,`div`),RC$1(29,`Last seen watching `),rs$1(30,`a`)(31,`b`),RC$1(32,`The Godfather Part 2`),Fu$1()(),RC$1(33,` yesterday.`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var jn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-relaxed-list3-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiRelaxed`,`true`,`suiHorizontal`,`true`,`suiRelaxation`,`very relaxed`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Daniel Louise`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`a`,4),RC$1(10,`Stevie Feliciano`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`a`,4),RC$1(15,`Elliot Fu`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Vn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-divided-list-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiDivided`,`true`,`suiAlignment`,`middle aligned`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`a`,4),RC$1(5,`Daniel Louise`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`a`,4),RC$1(10,`Stevie Feliciano`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`a`,4),RC$1(15,`Elliot Fu`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var On=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-celled-list-example`]],standalone:!1,decls:19,vars:0,consts:[[`sui-list`,``,`suiCelled`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Snickerdoodle`),Fu$1(),RC$1(6,` An excellent companion `),Fu$1()(),rs$1(7,`div`,1),Hh$1(8,`img`,5),rs$1(9,`div`,3)(10,`div`,4),RC$1(11,`Poodle`),Fu$1(),RC$1(12,` A poodle, its pretty basic `),Fu$1()(),rs$1(13,`div`,1),Hh$1(14,`img`,6),rs$1(15,`div`,3)(16,`div`,4),RC$1(17,`Paulo`),Fu$1(),RC$1(18,` He's also a dog `),Fu$1()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Nn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-celled-list1-example`]],standalone:!1,decls:14,vars:0,consts:[[`sui-list`,``,`suiOrdered`,`true`,`suiCelled`,`true`],[`suiListItem`,``],[`sui-list`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`Cats`),Fu$1(),rs$1(3,`div`,1),RC$1(4,`Horses`),Fu$1(),rs$1(5,`div`,1),RC$1(6,`Dogs `),rs$1(7,`div`,2)(8,`div`,1),RC$1(9,`Labradoodles`),Fu$1(),rs$1(10,`div`,1),RC$1(11,`Shiba Inu`),Fu$1(),rs$1(12,`div`,1),RC$1(13,`Mastiff`),Fu$1()()()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var Un=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-celled-list2-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-list`,``,`suiCelled`,`true`,`suiHorizontal`,`true`],[`suiListItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`About Us`),Fu$1(),rs$1(3,`div`,1),RC$1(4,`Contact`),Fu$1(),rs$1(5,`div`,1),RC$1(6,`Support`),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();var Wn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`mini`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Qn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-tiny-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`tiny`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Yn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-small-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`small`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Jn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-large-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`large`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Xn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-big-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`big`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Kn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-huge-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`huge`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var $n=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-sized-list-massive-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiDivided`,`true`,`suiSize`,`massive`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/helen.jpg`],[`suiMessageContent`,``],[`sui-header`,``,`suiSize`,`small`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar/small/daniel.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Helen`),Fu$1()()(),rs$1(6,`div`,1),Hh$1(7,`img`,5),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Christian`),Fu$1()()(),rs$1(11,`div`,1),Hh$1(12,`img`,6),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Daniel`),Fu$1()()()())},dependencies:[C,b,z,Ys$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var Zn=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-vertical-list-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`],[`suiListItem`,``],[`sui-image`,``,`suiAvatar`,``,`suiAlignment`,`top aligned`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`],[`suiMessageContent`,``],[`sui-image`,``,`suiAvatar`,``,`suiAlignment`,`middle aligned`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`],[`sui-image`,``,`suiAvatar`,``,`suiAlignment`,`bottom aligned`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3),RC$1(4,` Top Aligned `),Fu$1()(),rs$1(5,`div`,1),Hh$1(6,`img`,4),rs$1(7,`div`,3),RC$1(8,` Middle `),Fu$1()(),rs$1(9,`div`,1),Hh$1(10,`img`,5),rs$1(11,`div`,3),RC$1(12,` Bottom `),Fu$1()()())},dependencies:[C,b,z,ai$1],encapsulation:2,changeDetection:1})}}return n})();var ea=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-floated-list-example`]],standalone:!1,decls:29,vars:0,consts:[[`sui-list`,``,`suiAlignment`,`middle aligned`,`suiDivided`,`true`],[`suiListItem`,``],[`suiMessageContent`,``],[`sui-button`,``,`suiFloated`,`right floated`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/lena.png`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/lindsay.png`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/mark.png`],[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/avatar2/small/molly.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),RC$1(4,`Add`),Fu$1()(),Hh$1(5,`img`,4),rs$1(6,`div`,2),RC$1(7,` Lena `),Fu$1()(),rs$1(8,`div`,1)(9,`div`,2)(10,`div`,3),RC$1(11,`Add`),Fu$1()(),Hh$1(12,`img`,5),rs$1(13,`div`,2),RC$1(14,` Lindsay `),Fu$1()(),rs$1(15,`div`,1)(16,`div`,2)(17,`div`,3),RC$1(18,`Add`),Fu$1()(),Hh$1(19,`img`,6),rs$1(20,`div`,2),RC$1(21,` Mark `),Fu$1()(),rs$1(22,`div`,1)(23,`div`,2)(24,`div`,3),RC$1(25,`Add`),Fu$1()(),Hh$1(26,`img`,7),rs$1(27,`div`,2),RC$1(28,` Molly `),Fu$1()()())},dependencies:[C,b,z,Ii$1,ai$1],encapsulation:2,changeDetection:1})}}return n})();var ta=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-list-floated-list1-example`]],standalone:!1,decls:14,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,`true`,`suiFloated`,`right floated`],[`suiListItem`,``,`href`,`#`],[`sui-list`,``,`suiHorizontal`,`true`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`© GitHub, Inc.`),Fu$1(),rs$1(3,`a`,1),RC$1(4,`Terms`),Fu$1(),rs$1(5,`a`,1),RC$1(6,`Privacy`),Fu$1(),rs$1(7,`a`,1),RC$1(8,`Contact`),Fu$1()(),rs$1(9,`div`,2)(10,`a`,1),RC$1(11,`About Us`),Fu$1(),rs$1(12,`a`,1),RC$1(13,`Jobs`),Fu$1()())},dependencies:[C,b],encapsulation:2,changeDetection:1})}}return n})();function R1(n,p){n&1&&Hh$1(0,`doc-list-div-standard-example`)}function G1(n,p){n&1&&Hh$1(0,`doc-list-div-standard1-example`)}function q1(n,p){n&1&&Hh$1(0,`doc-list-div-standard2-example`)}function j1(n,p){n&1&&Hh$1(0,`doc-list-div-standard3-example`)}function V1(n,p){n&1&&Hh$1(0,`doc-list-bulleted-list-example`)}function O1(n,p){n&1&&Hh$1(0,`doc-list-bulleted-list1-example`)}function N1(n,p){n&1&&Hh$1(0,`doc-list-bulleted-list2-example`)}function U1(n,p){n&1&&Hh$1(0,`doc-list-ordered-list-example`)}function W1(n,p){n&1&&Hh$1(0,`doc-list-ordered-list1-example`)}function Q1(n,p){n&1&&Hh$1(0,`doc-list-ordered-list2-example`)}function Y1(n,p){n&1&&Hh$1(0,`doc-list-link-list-example`)}function J1(n,p){n&1&&Hh$1(0,`doc-list-item-list-example`)}function X1(n,p){n&1&&Hh$1(0,`doc-list-icon-list-example`)}function K1(n,p){n&1&&Hh$1(0,`doc-list-image-list-example`)}function $1(n,p){n&1&&Hh$1(0,`doc-list-link-list1-example`)}function Z1(n,p){n&1&&Hh$1(0,`doc-list-link-list2-example`)}function ev(n,p){n&1&&Hh$1(0,`doc-list-header-list-example`)}function tv(n,p){n&1&&Hh$1(0,`doc-list-description-list-example`)}function iv(n,p){n&1&&Hh$1(0,`doc-list-horizontal-list-example`)}function nv(n,p){n&1&&Hh$1(0,`doc-list-horizontal-list1-example`)}function av(n,p){n&1&&Hh$1(0,`doc-list-horizontal-list2-example`)}function lv(n,p){n&1&&Hh$1(0,`doc-list-inverted-list-example`)}function ov(n,p){n&1&&Hh$1(0,`doc-list-selection-list-example`)}function sv(n,p){n&1&&Hh$1(0,`doc-list-animated-list-example`)}function dv(n,p){n&1&&Hh$1(0,`doc-list-relaxed-list-example`)}function mv(n,p){n&1&&Hh$1(0,`doc-list-relaxed-list1-example`)}function rv(n,p){n&1&&Hh$1(0,`doc-list-relaxed-list2-example`)}function uv(n,p){n&1&&Hh$1(0,`doc-list-relaxed-list3-example`)}function pv(n,p){n&1&&Hh$1(0,`doc-list-divided-list-example`)}function cv(n,p){n&1&&Hh$1(0,`doc-list-celled-list-example`)}function vv(n,p){n&1&&Hh$1(0,`doc-list-celled-list1-example`)}function Sv(n,p){n&1&&Hh$1(0,`doc-list-celled-list2-example`)}function gv(n,p){n&1&&Hh$1(0,`doc-list-sized-list-example`)}function xv(n,p){n&1&&Hh$1(0,`doc-list-sized-list-tiny-example`)}function hv(n,p){n&1&&Hh$1(0,`doc-list-sized-list-small-example`)}function fv(n,p){n&1&&Hh$1(0,`doc-list-sized-list-large-example`)}function Ev(n,p){n&1&&Hh$1(0,`doc-list-sized-list-big-example`)}function Cv(n,p){n&1&&Hh$1(0,`doc-list-sized-list-huge-example`)}function bv(n,p){n&1&&Hh$1(0,`doc-list-sized-list-massive-example`)}function yv(n,p){n&1&&Hh$1(0,`doc-list-vertical-list-example`)}function Dv(n,p){n&1&&Hh$1(0,`doc-list-floated-list-example`)}function Iv(n,p){n&1&&Hh$1(0,`doc-list-floated-list1-example`)}function _v(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`List`),Fu$1(),rs$1(6,`p`),RC$1(7,` A list groups related content `),Fu$1(),Lh(8,R1,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3),Lh(10,G1,1,0,`ng-template`,5),Fu$1(),rs$1(11,`doc-code-sample`,3),Lh(12,q1,1,0,`ng-template`,5),Fu$1(),rs$1(13,`doc-code-sample`,3),Lh(14,j1,1,0,`ng-template`,5),Fu$1(),rs$1(15,`doc-code-sample`,3)(16,`h3`,4),RC$1(17,`Bulleted`),Fu$1(),rs$1(18,`p`),RC$1(19,` A list can mark items with a bullet `),Fu$1(),Lh(20,V1,1,0,`ng-template`,5),Fu$1(),rs$1(21,`doc-code-sample`,3)(22,`div`,6),RC$1(23,` For convenience, a simple bulleted list can also use `),rs$1(24,`code`)(25,`b`),RC$1(26,`ul`),Fu$1()(),RC$1(27,` tag. `),Fu$1(),Lh(28,O1,1,0,`ng-template`,5),Fu$1(),rs$1(29,`doc-code-sample`,3),Lh(30,N1,1,0,`ng-template`,5),Fu$1(),rs$1(31,`doc-code-sample`,3)(32,`h3`,4),RC$1(33,`Ordered`),Fu$1(),rs$1(34,`p`),RC$1(35,` A list can be ordered numerically `),Fu$1(),Lh(36,U1,1,0,`ng-template`,5),Fu$1(),rs$1(37,`doc-code-sample`,3)(38,`div`,6),RC$1(39,` An ordered list can also use the `),rs$1(40,`code`)(41,`b`),RC$1(42,`ol`),Fu$1()(),RC$1(43,` tag. `),Fu$1(),Lh(44,W1,1,0,`ng-template`,5),Fu$1(),rs$1(45,`doc-code-sample`,3)(46,`div`,6),RC$1(47,` You can also manually specify a value for an ordered list using `),rs$1(48,`code`)(49,`b`),RC$1(50,`data-value`),Fu$1()(),RC$1(51,` on a `),rs$1(52,`code`)(53,`b`),RC$1(54,`div`),Fu$1()(),RC$1(55,`, or `),rs$1(56,`code`)(57,`b`),RC$1(58,`value`),Fu$1()(),RC$1(59,` on a `),rs$1(60,`code`)(61,`b`),RC$1(62,`li`),Fu$1()()(),Lh(63,Q1,1,0,`ng-template`,5),Fu$1(),rs$1(64,`doc-code-sample`,3)(65,`h3`,4),RC$1(66,`Link`),Fu$1(),rs$1(67,`p`),RC$1(68,` A list can be specially formatted for navigation links `),Fu$1(),Lh(69,Y1,1,0,`ng-template`,5),Fu$1(),rs$1(70,`h2`,2),RC$1(71,`Content`),Fu$1(),rs$1(72,`doc-code-sample`,3)(73,`h3`,4),RC$1(74,`Item`),Fu$1(),rs$1(75,`p`),RC$1(76,` A list item can contain a set of items `),Fu$1(),Lh(77,J1,1,0,`ng-template`,5),Fu$1(),rs$1(78,`doc-code-sample`,3)(79,`h3`,4),RC$1(80,`Icon`),Fu$1(),rs$1(81,`p`),RC$1(82,` A list item can contain an icon `),Fu$1(),Lh(83,X1,1,0,`ng-template`,5),Fu$1(),rs$1(84,`doc-code-sample`,3)(85,`h3`,4),RC$1(86,`Image`),Fu$1(),rs$1(87,`p`),RC$1(88,` A list item can contain an image `),Fu$1(),Lh(89,K1,1,0,`ng-template`,5),Fu$1(),rs$1(90,`doc-code-sample`,3)(91,`h3`,4),RC$1(92,`Link`),Fu$1(),rs$1(93,`p`),RC$1(94,` A list can contain links `),Fu$1(),Lh(95,$1,1,0,`ng-template`,5),Fu$1(),rs$1(96,`doc-code-sample`,3),Lh(97,Z1,1,0,`ng-template`,5),Fu$1(),rs$1(98,`doc-code-sample`,3)(99,`h3`,4),RC$1(100,`Header`),Fu$1(),rs$1(101,`p`),RC$1(102,` A list item can contain a header `),Fu$1(),Lh(103,ev,1,0,`ng-template`,5),Fu$1(),rs$1(104,`doc-code-sample`,3)(105,`h3`,4),RC$1(106,`Description`),Fu$1(),rs$1(107,`p`),RC$1(108,` A list item can contain a description `),Fu$1(),Lh(109,tv,1,0,`ng-template`,5),Fu$1(),rs$1(110,`h2`,2),RC$1(111,`Variations`),Fu$1(),rs$1(112,`doc-code-sample`,3)(113,`h3`,4),RC$1(114,`Horizontal`),Fu$1(),rs$1(115,`p`),RC$1(116,` A list can be formatted to have items appear horizontally `),Fu$1(),Lh(117,iv,1,0,`ng-template`,5),Fu$1(),rs$1(118,`doc-code-sample`,3),Lh(119,nv,1,0,`ng-template`,5),Fu$1(),rs$1(120,`doc-code-sample`,3),Lh(121,av,1,0,`ng-template`,5),Fu$1(),rs$1(122,`doc-code-sample`,3)(123,`h3`,4),RC$1(124,`Inverted`),Fu$1(),rs$1(125,`p`),RC$1(126,` A list can be inverted to appear on a dark background `),Fu$1(),Lh(127,lv,1,0,`ng-template`,5),Fu$1(),rs$1(128,`doc-code-sample`,3)(129,`h3`,4),RC$1(130,`Selection`),Fu$1(),rs$1(131,`p`),RC$1(132,` A selection list formats list items as possible choices `),Fu$1(),Lh(133,ov,1,0,`ng-template`,5),Fu$1(),rs$1(134,`doc-code-sample`,3)(135,`h3`,4),RC$1(136,`Animated`),Fu$1(),rs$1(137,`p`),RC$1(138,` A list can animate to set the current item apart from the list `),Fu$1(),rs$1(139,`div`,6),RC$1(140,` Be sure content can fit on one line when using the animated variation, otherwise text content will reflow when hovered. `),Fu$1(),Lh(141,sv,1,0,`ng-template`,5),Fu$1(),rs$1(142,`doc-code-sample`,3)(143,`h3`,4),RC$1(144,`Relaxed`),Fu$1(),rs$1(145,`p`),RC$1(146,` A list can relax its padding to provide more negative space `),Fu$1(),Lh(147,dv,1,0,`ng-template`,5),Fu$1(),rs$1(148,`doc-code-sample`,3),Lh(149,mv,1,0,`ng-template`,5),Fu$1(),rs$1(150,`doc-code-sample`,3),Lh(151,rv,1,0,`ng-template`,5),Fu$1(),rs$1(152,`doc-code-sample`,3),Lh(153,uv,1,0,`ng-template`,5),Fu$1(),rs$1(154,`doc-code-sample`,3)(155,`h3`,4),RC$1(156,`Divided`),Fu$1(),rs$1(157,`p`),RC$1(158,` A list can show divisions between content `),Fu$1(),Lh(159,pv,1,0,`ng-template`,5),Fu$1(),rs$1(160,`doc-code-sample`,3)(161,`h3`,4),RC$1(162,`Celled`),Fu$1(),rs$1(163,`p`),RC$1(164,` A list can divide its items into cells `),Fu$1(),Lh(165,cv,1,0,`ng-template`,5),Fu$1(),rs$1(166,`doc-code-sample`,3),Lh(167,vv,1,0,`ng-template`,5),Fu$1(),rs$1(168,`doc-code-sample`,3),Lh(169,Sv,1,0,`ng-template`,5),Fu$1(),rs$1(170,`doc-code-sample`,3)(171,`h3`,4),RC$1(172,`Size`),Fu$1(),rs$1(173,`p`),RC$1(174,` A list can vary in size `),Fu$1(),Lh(175,gv,1,0,`ng-template`,5),Fu$1(),rs$1(176,`doc-code-sample`,3),Lh(177,xv,1,0,`ng-template`,5),Fu$1(),rs$1(178,`doc-code-sample`,3),Lh(179,hv,1,0,`ng-template`,5),Fu$1(),rs$1(180,`doc-code-sample`,3),Lh(181,fv,1,0,`ng-template`,5),Fu$1(),rs$1(182,`doc-code-sample`,3),Lh(183,Ev,1,0,`ng-template`,5),Fu$1(),rs$1(184,`doc-code-sample`,3),Lh(185,Cv,1,0,`ng-template`,5),Fu$1(),rs$1(186,`doc-code-sample`,3),Lh(187,bv,1,0,`ng-template`,5),Fu$1(),rs$1(188,`h2`,2),RC$1(189,`Content Variations`),Fu$1(),rs$1(190,`doc-code-sample`,3)(191,`h3`,4),RC$1(192,`Vertically Aligned`),Fu$1(),rs$1(193,`p`),RC$1(194,` An element inside a list can be vertically aligned `),Fu$1(),Lh(195,yv,1,0,`ng-template`,5),Fu$1(),rs$1(196,`doc-code-sample`,3)(197,`h3`,4),RC$1(198,`Floated`),Fu$1(),rs$1(199,`p`),RC$1(200,` A list, or an element inside a list can be floated left or right `),Fu$1(),Lh(201,Dv,1,0,`ng-template`,5),Fu$1(),rs$1(202,`doc-code-sample`,3),Lh(203,Iv,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetList),HD(6),Bh(`templateCode`,o.snippetList1),HD(2),Bh(`templateCode`,o.snippetList2),HD(2),Bh(`templateCode`,o.snippetList3),HD(2),Bh(`templateCode`,o.snippetBulleted),HD(6),Bh(`templateCode`,o.snippetBulleted1),HD(8),Bh(`templateCode`,o.snippetBulleted2),HD(2),Bh(`templateCode`,o.snippetOrdered),HD(6),Bh(`templateCode`,o.snippetOrdered1),HD(8),Bh(`templateCode`,o.snippetOrdered2),HD(19),Bh(`templateCode`,o.snippetLink),HD(8),Bh(`templateCode`,o.snippetItem),HD(6),Bh(`templateCode`,o.snippetIcon),HD(6),Bh(`templateCode`,o.snippetImage),HD(6),Bh(`templateCode`,o.snippetLink1),HD(6),Bh(`templateCode`,o.snippetLink2),HD(2),Bh(`templateCode`,o.snippetHeader),HD(6),Bh(`templateCode`,o.snippetDescription),HD(8),Bh(`templateCode`,o.snippetHorizontal),HD(6),Bh(`templateCode`,o.snippetHorizontal1),HD(2),Bh(`templateCode`,o.snippetHorizontal2),HD(2),Bh(`templateCode`,o.snippetInverted),HD(6),Bh(`templateCode`,o.snippetSelection),HD(6),Bh(`templateCode`,o.snippetAnimated),HD(8),Bh(`templateCode`,o.snippetRelaxed),HD(6),Bh(`templateCode`,o.snippetRelaxed1),HD(2),Bh(`templateCode`,o.snippetRelaxed2),HD(2),Bh(`templateCode`,o.snippetRelaxed3),HD(2),Bh(`templateCode`,o.snippetDivided),HD(6),Bh(`templateCode`,o.snippetCelled),HD(6),Bh(`templateCode`,o.snippetCelled1),HD(2),Bh(`templateCode`,o.snippetCelled2),HD(2),Bh(`templateCode`,o.snippetSizeMini),HD(6),Bh(`templateCode`,o.snippetSizeTiny),HD(2),Bh(`templateCode`,o.snippetSizeSmall),HD(2),Bh(`templateCode`,o.snippetSizeLarge),HD(2),Bh(`templateCode`,o.snippetSizeBig),HD(2),Bh(`templateCode`,o.snippetSizeHuge),HD(2),Bh(`templateCode`,o.snippetSizeMassive),HD(4),Bh(`templateCode`,o.snippetVertical),HD(6),Bh(`templateCode`,o.snippetFloated),HD(6),Bh(`templateCode`,o.snippetFloated1)}}function Lv(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-list`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,7)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiSize`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the list size. Allowed values could be `),rs$1(22,`span`,8),RC$1(23,`'mini'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,8),RC$1(26,`'tiny'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,8),RC$1(29,`'small'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,8),RC$1(32,`'medium'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,8),RC$1(35,`'big'`),Fu$1(),RC$1(36,` | `),rs$1(37,`span`,8),RC$1(38,`'huge'`),Fu$1(),RC$1(39,` | `),rs$1(40,`span`,8),RC$1(41,`'massive'`),Fu$1(),RC$1(42,` | `),rs$1(43,`span`,8),RC$1(44,`null`),Fu$1()(),rs$1(45,`td`)(46,`div`,9),RC$1(47,` string `),Fu$1()(),rs$1(48,`td`)(49,`div`,10),RC$1(50,` null `),Fu$1()()(),rs$1(51,`tr`)(52,`td`),RC$1(53,`suiRelaxation`),Fu$1(),rs$1(54,`td`),RC$1(55,`Relax the list padding. Allowed values could be `),rs$1(56,`span`,8),RC$1(57,`'relaxed'`),Fu$1(),RC$1(58,` | `),rs$1(59,`span`,8),RC$1(60,`'very relaxed'`),Fu$1(),RC$1(61,` | `),rs$1(62,`span`,8),RC$1(63,`null`),Fu$1()(),rs$1(64,`td`)(65,`div`,9),RC$1(66,` string `),Fu$1()(),rs$1(67,`td`)(68,`div`,10),RC$1(69,` null `),Fu$1()()(),rs$1(70,`tr`)(71,`td`),RC$1(72,`suiAlignment`),Fu$1(),rs$1(73,`td`),RC$1(74,`Set the vertical position. Allowed values could be `),rs$1(75,`span`,8),RC$1(76,`'top aligned'`),Fu$1(),RC$1(77,` | `),rs$1(78,`span`,8),RC$1(79,`'middle aligned'`),Fu$1(),RC$1(80,` | `),rs$1(81,`span`,8),RC$1(82,`'bottom aligned'`),Fu$1(),RC$1(83,` | `),rs$1(84,`span`,8),RC$1(85,`null`),Fu$1()(),rs$1(86,`td`)(87,`div`,9),RC$1(88,` string `),Fu$1()(),rs$1(89,`td`)(90,`div`,10),RC$1(91,` null `),Fu$1()()(),rs$1(92,`tr`)(93,`td`),RC$1(94,`suiFloated`),Fu$1(),rs$1(95,`td`),RC$1(96,`Set the button float position. Allowed values could be `),rs$1(97,`span`,8),RC$1(98,`'right floated'`),Fu$1(),RC$1(99,` | `),rs$1(100,`span`,8),RC$1(101,`'left floated'`),Fu$1(),RC$1(102,` | `),rs$1(103,`span`,8),RC$1(104,`null`),Fu$1()(),rs$1(105,`td`)(106,`div`,9),RC$1(107,` string `),Fu$1()(),rs$1(108,`td`)(109,`div`,10),RC$1(110,` null `),Fu$1()()(),rs$1(111,`tr`)(112,`td`),RC$1(113,`suiInverted`),Fu$1(),rs$1(114,`td`),RC$1(115,`Apply inverted style to button`),Fu$1(),rs$1(116,`td`)(117,`div`,9),RC$1(118,` boolean `),Fu$1()(),rs$1(119,`td`)(120,`div`,10),RC$1(121,` false `),Fu$1()()(),rs$1(122,`tr`)(123,`td`),RC$1(124,`suiDivided`),Fu$1(),rs$1(125,`td`),RC$1(126,`Apply divisions between content`),Fu$1(),rs$1(127,`td`)(128,`div`,9),RC$1(129,` boolean `),Fu$1()(),rs$1(130,`td`)(131,`div`,10),RC$1(132,` false `),Fu$1()()(),rs$1(133,`tr`)(134,`td`),RC$1(135,`suiBulleted`),Fu$1(),rs$1(136,`td`),RC$1(137,`Mark items with bullet points`),Fu$1(),rs$1(138,`td`)(139,`div`,9),RC$1(140,` boolean `),Fu$1()(),rs$1(141,`td`)(142,`div`,10),RC$1(143,` false `),Fu$1()()(),rs$1(144,`tr`)(145,`td`),RC$1(146,`suiOrdered`),Fu$1(),rs$1(147,`td`),RC$1(148,`Order items numerically`),Fu$1(),rs$1(149,`td`)(150,`div`,9),RC$1(151,` boolean `),Fu$1()(),rs$1(152,`td`)(153,`div`,10),RC$1(154,` false `),Fu$1()()(),rs$1(155,`tr`)(156,`td`),RC$1(157,`suiLink`),Fu$1(),rs$1(158,`td`),RC$1(159,`Format item as navigation link`),Fu$1(),rs$1(160,`td`)(161,`div`,9),RC$1(162,` boolean `),Fu$1()(),rs$1(163,`td`)(164,`div`,10),RC$1(165,` false `),Fu$1()()(),rs$1(166,`tr`)(167,`td`),RC$1(168,`suiHorizontal`),Fu$1(),rs$1(169,`td`),RC$1(170,`Format items to appear horizontally`),Fu$1(),rs$1(171,`td`)(172,`div`,9),RC$1(173,` boolean `),Fu$1()(),rs$1(174,`td`)(175,`div`,10),RC$1(176,` false `),Fu$1()()(),rs$1(177,`tr`)(178,`td`),RC$1(179,`suiSelection`),Fu$1(),rs$1(180,`td`),RC$1(181,`Format list items as possible choices`),Fu$1(),rs$1(182,`td`)(183,`div`,9),RC$1(184,` boolean `),Fu$1()(),rs$1(185,`td`)(186,`div`,10),RC$1(187,` false `),Fu$1()()(),rs$1(188,`tr`)(189,`td`),RC$1(190,`suiAnimated`),Fu$1(),rs$1(191,`td`),RC$1(192,`Animate the current item to set apart from rest of the list`),Fu$1(),rs$1(193,`td`)(194,`div`,9),RC$1(195,` boolean `),Fu$1()(),rs$1(196,`td`)(197,`div`,10),RC$1(198,` false `),Fu$1()()(),rs$1(199,`tr`)(200,`td`),RC$1(201,`suiCelled`),Fu$1(),rs$1(202,`td`),RC$1(203,`Divide items into cells`),Fu$1(),rs$1(204,`td`)(205,`div`,9),RC$1(206,` boolean `),Fu$1()(),rs$1(207,`td`)(208,`div`,10),RC$1(209,` false `),Fu$1()()()()()())}var ia=(()=>{class n{constructor(){this.snippetList=Di,this.snippetList1=Ii,this.snippetList2=_i,this.snippetList3=Li,this.snippetBulleted=Ti,this.snippetBulleted1=wi,this.snippetBulleted2=Mi,this.snippetOrdered=Ai,this.snippetOrdered1=Bi,this.snippetOrdered2=Pi,this.snippetLink=Fi,this.snippetItem=zi,this.snippetIcon=Hi,this.snippetImage=ki,this.snippetLink1=Ri,this.snippetLink2=Gi,this.snippetHeader=qi,this.snippetDescription=ji,this.snippetHorizontal=Vi,this.snippetHorizontal1=Oi,this.snippetHorizontal2=Ni,this.snippetInverted=Ui,this.snippetSelection=Wi,this.snippetAnimated=Qi,this.snippetRelaxed=Yi,this.snippetRelaxed1=Ji,this.snippetRelaxed2=Xi,this.snippetRelaxed3=Ki,this.snippetDivided=$i,this.snippetCelled=Zi,this.snippetCelled1=en,this.snippetCelled2=tn,this.snippetSizeMini=nn,this.snippetSizeTiny=an,this.snippetSizeSmall=ln,this.snippetSizeLarge=on,this.snippetSizeBig=sn,this.snippetSizeHuge=dn,this.snippetSizeMassive=mn,this.snippetVertical=rn,this.snippetFloated=un,this.snippetFloated1=pn}ngOnInit(){}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-lists`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`List`,`subHeader`,`A list is used to group related content`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,_v,204,42,`div`,1)(2,Lv,210,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,vn,Sn,gn,xn,hn,fn,En,Cn,bn,yn,Dn,In,_n,Ln,Tn,wn,Mn,An,Bn,Pn,Fn,zn,Hn,kn,Rn,Gn,qn,jn,Vn,On,Nn,Un,Wn,Qn,Yn,Jn,Xn,Kn,$n,Zn,ea,ta],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var na=`<i sui-flag suiCountry="ae"></i>
+<i sui-flag suiCountry="nigeria"></i>
+<i sui-flag suiCountry="burkina faso"></i>
+<i sui-flag suiCountry="czech republic"></i>
+`;var Ve=(()=>{class n extends Un$1{constructor(){let o=g(Ie);super(o),this.suiCountry=``}get classes(){return[this.suiCountry,`flag`].join(` `)}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵdir=Ve$1({type:n,selectors:[[`i`,`sui-flag`,``]],inputs:{suiCountry:`suiCountry`},exportAs:[`suiFlag`],features:[uo$1]})}}return n})();var aa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[rl$1]})}}return n})();var oa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-flag-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-flag`,``,`suiCountry`,`ae`],[`sui-flag`,``,`suiCountry`,`nigeria`],[`sui-flag`,``,`suiCountry`,`burkina faso`],[`sui-flag`,``,`suiCountry`,`czech republic`]],template:function(l,s){l&1&&Hh$1(0,`i`,0)(1,`i`,1)(2,`i`,2)(3,`i`,3)},dependencies:[Ve],encapsulation:2,changeDetection:1})}}return n})();function Mv(n,p){n&1&&Hh$1(0,`doc-flag-example`)}function Av(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Definition`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,2),RC$1(5,`Flag`),Fu$1(),rs$1(6,`p`),RC$1(7,`A flag can use the two digit country code, the full name, or a common alias`),Fu$1(),Lh(8,Mv,1,0,`ng-template`,4),Fu$1(),rs$1(9,`h2`,2),RC$1(10,`Types`),Fu$1(),rs$1(11,`div`,5)(12,`p`),RC$1(13,` Many flag sets use SVG to render flags at multiple sizes. However svg flags usually appear blurry or render improperly at smaller sizes. Semantic's default theme uses an image sprite solution which provides crisper icons, but without the ability to resize `),Fu$1()(),rs$1(14,`table`,6)(15,`thead`)(16,`tr`)(17,`th`,7),RC$1(18,`Flag `),Fu$1(),rs$1(19,`th`),RC$1(20,`Name`),Fu$1(),rs$1(21,`th`),RC$1(22,`ISO 3166-2 Code `),rs$1(23,`a`,8),RC$1(24,`?`),Fu$1()(),rs$1(25,`th`),RC$1(26,`Additional Aliases`),Fu$1()()(),rs$1(27,`tbody`)(28,`tr`)(29,`td`),Hh$1(30,`i`,9),Fu$1(),rs$1(31,`td`),RC$1(32,`Andorra`),Fu$1(),rs$1(33,`td`),RC$1(34,`ad`),Fu$1(),Hh$1(35,`td`,10),Fu$1(),rs$1(36,`tr`)(37,`td`),Hh$1(38,`i`,11),Fu$1(),rs$1(39,`td`),RC$1(40,`U.A.E`),Fu$1(),rs$1(41,`td`),RC$1(42,`ae`),Fu$1(),rs$1(43,`td`),RC$1(44,`United Arab Emirates`),Fu$1()(),rs$1(45,`tr`)(46,`td`),Hh$1(47,`i`,12),Fu$1(),rs$1(48,`td`),RC$1(49,`Afghanistan`),Fu$1(),rs$1(50,`td`),RC$1(51,`af`),Fu$1(),Hh$1(52,`td`,10),Fu$1(),rs$1(53,`tr`)(54,`td`),Hh$1(55,`i`,13),Fu$1(),rs$1(56,`td`),RC$1(57,`Antigua`),Fu$1(),rs$1(58,`td`),RC$1(59,`ag`),Fu$1(),Hh$1(60,`td`,10),Fu$1(),rs$1(61,`tr`)(62,`td`),Hh$1(63,`i`,14),Fu$1(),rs$1(64,`td`),RC$1(65,`Anguilla`),Fu$1(),rs$1(66,`td`),RC$1(67,`ai`),Fu$1(),Hh$1(68,`td`,10),Fu$1(),rs$1(69,`tr`)(70,`td`),Hh$1(71,`i`,15),Fu$1(),rs$1(72,`td`),RC$1(73,`Albania`),Fu$1(),rs$1(74,`td`),RC$1(75,`al`),Fu$1(),Hh$1(76,`td`,10),Fu$1(),rs$1(77,`tr`)(78,`td`),Hh$1(79,`i`,16),Fu$1(),rs$1(80,`td`),RC$1(81,`Armenia`),Fu$1(),rs$1(82,`td`),RC$1(83,`am`),Fu$1(),Hh$1(84,`td`,10),Fu$1(),rs$1(85,`tr`)(86,`td`),Hh$1(87,`i`,17),Fu$1(),rs$1(88,`td`),RC$1(89,`Netherlands Antilles`),Fu$1(),rs$1(90,`td`),RC$1(91,`an`),Fu$1(),Hh$1(92,`td`,10),Fu$1(),rs$1(93,`tr`)(94,`td`),Hh$1(95,`i`,18),Fu$1(),rs$1(96,`td`),RC$1(97,`Angola`),Fu$1(),rs$1(98,`td`),RC$1(99,`ao`),Fu$1(),Hh$1(100,`td`,10),Fu$1(),rs$1(101,`tr`)(102,`td`),Hh$1(103,`i`,19),Fu$1(),rs$1(104,`td`),RC$1(105,`Argentina`),Fu$1(),rs$1(106,`td`),RC$1(107,`ar`),Fu$1(),Hh$1(108,`td`,10),Fu$1(),rs$1(109,`tr`)(110,`td`),Hh$1(111,`i`,20),Fu$1(),rs$1(112,`td`),RC$1(113,`American Samoa`),Fu$1(),rs$1(114,`td`),RC$1(115,`as`),Fu$1(),Hh$1(116,`td`,10),Fu$1(),rs$1(117,`tr`)(118,`td`),Hh$1(119,`i`,21),Fu$1(),rs$1(120,`td`),RC$1(121,`Austria`),Fu$1(),rs$1(122,`td`),RC$1(123,`at`),Fu$1(),Hh$1(124,`td`,10),Fu$1(),rs$1(125,`tr`)(126,`td`),Hh$1(127,`i`,22),Fu$1(),rs$1(128,`td`),RC$1(129,`Australia`),Fu$1(),rs$1(130,`td`),RC$1(131,`au`),Fu$1(),Hh$1(132,`td`,10),Fu$1(),rs$1(133,`tr`)(134,`td`),Hh$1(135,`i`,23),Fu$1(),rs$1(136,`td`),RC$1(137,`Aruba`),Fu$1(),rs$1(138,`td`),RC$1(139,`aw`),Fu$1(),Hh$1(140,`td`,10),Fu$1(),rs$1(141,`tr`)(142,`td`),Hh$1(143,`i`,24),Fu$1(),rs$1(144,`td`),RC$1(145,`Aland Islands`),Fu$1(),rs$1(146,`td`),RC$1(147,`ax`),Fu$1(),Hh$1(148,`td`,10),Fu$1(),rs$1(149,`tr`)(150,`td`),Hh$1(151,`i`,25),Fu$1(),rs$1(152,`td`),RC$1(153,`Azerbaijan`),Fu$1(),rs$1(154,`td`),RC$1(155,`az`),Fu$1(),Hh$1(156,`td`,10),Fu$1(),rs$1(157,`tr`)(158,`td`),Hh$1(159,`i`,26),Fu$1(),rs$1(160,`td`),RC$1(161,`Bosnia`),Fu$1(),rs$1(162,`td`),RC$1(163,`ba`),Fu$1(),Hh$1(164,`td`,10),Fu$1(),rs$1(165,`tr`)(166,`td`),Hh$1(167,`i`,27),Fu$1(),rs$1(168,`td`),RC$1(169,`Barbados`),Fu$1(),rs$1(170,`td`),RC$1(171,`bb`),Fu$1(),Hh$1(172,`td`,10),Fu$1(),rs$1(173,`tr`)(174,`td`),Hh$1(175,`i`,28),Fu$1(),rs$1(176,`td`),RC$1(177,`Bangladesh`),Fu$1(),rs$1(178,`td`),RC$1(179,`bd`),Fu$1(),Hh$1(180,`td`,10),Fu$1(),rs$1(181,`tr`)(182,`td`),Hh$1(183,`i`,29),Fu$1(),rs$1(184,`td`),RC$1(185,`Belgium`),Fu$1(),rs$1(186,`td`),RC$1(187,`be`),Fu$1(),Hh$1(188,`td`,10),Fu$1(),rs$1(189,`tr`)(190,`td`),Hh$1(191,`i`,30),Fu$1(),rs$1(192,`td`),RC$1(193,`Burkina Faso`),Fu$1(),rs$1(194,`td`),RC$1(195,`bf`),Fu$1(),Hh$1(196,`td`,10),Fu$1(),rs$1(197,`tr`)(198,`td`),Hh$1(199,`i`,31),Fu$1(),rs$1(200,`td`),RC$1(201,`Bulgaria`),Fu$1(),rs$1(202,`td`),RC$1(203,`bg`),Fu$1(),Hh$1(204,`td`,10),Fu$1(),rs$1(205,`tr`)(206,`td`),Hh$1(207,`i`,32),Fu$1(),rs$1(208,`td`),RC$1(209,`Bahrain`),Fu$1(),rs$1(210,`td`),RC$1(211,`bh`),Fu$1(),Hh$1(212,`td`,10),Fu$1(),rs$1(213,`tr`)(214,`td`),Hh$1(215,`i`,33),Fu$1(),rs$1(216,`td`),RC$1(217,`Burundi`),Fu$1(),rs$1(218,`td`),RC$1(219,`bi`),Fu$1(),Hh$1(220,`td`,10),Fu$1(),rs$1(221,`tr`)(222,`td`),Hh$1(223,`i`,34),Fu$1(),rs$1(224,`td`),RC$1(225,`Benin`),Fu$1(),rs$1(226,`td`),RC$1(227,`bj`),Fu$1(),Hh$1(228,`td`,10),Fu$1(),rs$1(229,`tr`)(230,`td`),Hh$1(231,`i`,35),Fu$1(),rs$1(232,`td`),RC$1(233,`Bermuda`),Fu$1(),rs$1(234,`td`),RC$1(235,`bm`),Fu$1(),Hh$1(236,`td`,10),Fu$1(),rs$1(237,`tr`)(238,`td`),Hh$1(239,`i`,36),Fu$1(),rs$1(240,`td`),RC$1(241,`Brunei`),Fu$1(),rs$1(242,`td`),RC$1(243,`bn`),Fu$1(),Hh$1(244,`td`,10),Fu$1(),rs$1(245,`tr`)(246,`td`),Hh$1(247,`i`,37),Fu$1(),rs$1(248,`td`),RC$1(249,`Bolivia`),Fu$1(),rs$1(250,`td`),RC$1(251,`bo`),Fu$1(),Hh$1(252,`td`,10),Fu$1(),rs$1(253,`tr`)(254,`td`),Hh$1(255,`i`,38),Fu$1(),rs$1(256,`td`),RC$1(257,`Brazil`),Fu$1(),rs$1(258,`td`),RC$1(259,`br`),Fu$1(),Hh$1(260,`td`,10),Fu$1(),rs$1(261,`tr`)(262,`td`),Hh$1(263,`i`,39),Fu$1(),rs$1(264,`td`),RC$1(265,`Bahamas`),Fu$1(),rs$1(266,`td`),RC$1(267,`bs`),Fu$1(),Hh$1(268,`td`,10),Fu$1(),rs$1(269,`tr`)(270,`td`),Hh$1(271,`i`,40),Fu$1(),rs$1(272,`td`),RC$1(273,`Bhutan`),Fu$1(),rs$1(274,`td`),RC$1(275,`bt`),Fu$1(),Hh$1(276,`td`,10),Fu$1(),rs$1(277,`tr`)(278,`td`),Hh$1(279,`i`,41),Fu$1(),rs$1(280,`td`),RC$1(281,`Bouvet Island`),Fu$1(),rs$1(282,`td`),RC$1(283,`bv`),Fu$1(),Hh$1(284,`td`,10),Fu$1(),rs$1(285,`tr`)(286,`td`),Hh$1(287,`i`,42),Fu$1(),rs$1(288,`td`),RC$1(289,`Botswana`),Fu$1(),rs$1(290,`td`),RC$1(291,`bw`),Fu$1(),Hh$1(292,`td`,10),Fu$1(),rs$1(293,`tr`)(294,`td`),Hh$1(295,`i`,43),Fu$1(),rs$1(296,`td`),RC$1(297,`Belarus`),Fu$1(),rs$1(298,`td`),RC$1(299,`by`),Fu$1(),Hh$1(300,`td`,10),Fu$1(),rs$1(301,`tr`)(302,`td`),Hh$1(303,`i`,44),Fu$1(),rs$1(304,`td`),RC$1(305,`Belize`),Fu$1(),rs$1(306,`td`),RC$1(307,`bz`),Fu$1(),Hh$1(308,`td`,10),Fu$1(),rs$1(309,`tr`)(310,`td`),Hh$1(311,`i`,45),Fu$1(),rs$1(312,`td`),RC$1(313,`Canada`),Fu$1(),rs$1(314,`td`),RC$1(315,`ca`),Fu$1(),Hh$1(316,`td`,10),Fu$1(),rs$1(317,`tr`)(318,`td`),Hh$1(319,`i`,46),Fu$1(),rs$1(320,`td`),RC$1(321,`Cocos Islands`),Fu$1(),rs$1(322,`td`),RC$1(323,`cc`),Fu$1(),Hh$1(324,`td`,10),Fu$1(),rs$1(325,`tr`)(326,`td`),Hh$1(327,`i`,47),Fu$1(),rs$1(328,`td`),RC$1(329,`Congo`),Fu$1(),rs$1(330,`td`),RC$1(331,`cd`),Fu$1(),Hh$1(332,`td`,10),Fu$1(),rs$1(333,`tr`)(334,`td`),Hh$1(335,`i`,48),Fu$1(),rs$1(336,`td`),RC$1(337,`Central African Republic`),Fu$1(),rs$1(338,`td`),RC$1(339,`cf`),Fu$1(),Hh$1(340,`td`,10),Fu$1(),rs$1(341,`tr`)(342,`td`),Hh$1(343,`i`,49),Fu$1(),rs$1(344,`td`),RC$1(345,`Congo Brazzaville`),Fu$1(),rs$1(346,`td`),RC$1(347,`cg`),Fu$1(),Hh$1(348,`td`,10),Fu$1(),rs$1(349,`tr`)(350,`td`),Hh$1(351,`i`,50),Fu$1(),rs$1(352,`td`),RC$1(353,`Switzerland`),Fu$1(),rs$1(354,`td`),RC$1(355,`ch`),Fu$1(),Hh$1(356,`td`,10),Fu$1(),rs$1(357,`tr`)(358,`td`),Hh$1(359,`i`,51),Fu$1(),rs$1(360,`td`),RC$1(361,`Cote Divoire`),Fu$1(),rs$1(362,`td`),RC$1(363,`ci`),Fu$1(),Hh$1(364,`td`,10),Fu$1(),rs$1(365,`tr`)(366,`td`),Hh$1(367,`i`,52),Fu$1(),rs$1(368,`td`),RC$1(369,`Cook Islands`),Fu$1(),rs$1(370,`td`),RC$1(371,`ck`),Fu$1(),Hh$1(372,`td`,10),Fu$1(),rs$1(373,`tr`)(374,`td`),Hh$1(375,`i`,53),Fu$1(),rs$1(376,`td`),RC$1(377,`Chile`),Fu$1(),rs$1(378,`td`),RC$1(379,`cl`),Fu$1(),Hh$1(380,`td`,10),Fu$1(),rs$1(381,`tr`)(382,`td`),Hh$1(383,`i`,54),Fu$1(),rs$1(384,`td`),RC$1(385,`Cameroon`),Fu$1(),rs$1(386,`td`),RC$1(387,`cm`),Fu$1(),Hh$1(388,`td`,10),Fu$1(),rs$1(389,`tr`)(390,`td`),Hh$1(391,`i`,55),Fu$1(),rs$1(392,`td`),RC$1(393,`China`),Fu$1(),rs$1(394,`td`),RC$1(395,`cn`),Fu$1(),Hh$1(396,`td`,10),Fu$1(),rs$1(397,`tr`)(398,`td`),Hh$1(399,`i`,56),Fu$1(),rs$1(400,`td`),RC$1(401,`Colombia`),Fu$1(),rs$1(402,`td`),RC$1(403,`co`),Fu$1(),Hh$1(404,`td`,10),Fu$1(),rs$1(405,`tr`)(406,`td`),Hh$1(407,`i`,57),Fu$1(),rs$1(408,`td`),RC$1(409,`Costa Rica`),Fu$1(),rs$1(410,`td`),RC$1(411,`cr`),Fu$1(),Hh$1(412,`td`,10),Fu$1(),rs$1(413,`tr`)(414,`td`),Hh$1(415,`i`,58),Fu$1(),rs$1(416,`td`),RC$1(417,`Serbia`),Fu$1(),rs$1(418,`td`),RC$1(419,`cs`),Fu$1(),Hh$1(420,`td`,10),Fu$1(),rs$1(421,`tr`)(422,`td`),Hh$1(423,`i`,59),Fu$1(),rs$1(424,`td`),RC$1(425,`Cuba`),Fu$1(),rs$1(426,`td`),RC$1(427,`cu`),Fu$1(),Hh$1(428,`td`,10),Fu$1(),rs$1(429,`tr`)(430,`td`),Hh$1(431,`i`,60),Fu$1(),rs$1(432,`td`),RC$1(433,`Cape Verde`),Fu$1(),rs$1(434,`td`),RC$1(435,`cv`),Fu$1(),Hh$1(436,`td`,10),Fu$1(),rs$1(437,`tr`)(438,`td`),Hh$1(439,`i`,61),Fu$1(),rs$1(440,`td`),RC$1(441,`Christmas Island`),Fu$1(),rs$1(442,`td`),RC$1(443,`cx`),Fu$1(),Hh$1(444,`td`,10),Fu$1(),rs$1(445,`tr`)(446,`td`),Hh$1(447,`i`,62),Fu$1(),rs$1(448,`td`),RC$1(449,`Cyprus`),Fu$1(),rs$1(450,`td`),RC$1(451,`cy`),Fu$1(),Hh$1(452,`td`,10),Fu$1(),rs$1(453,`tr`)(454,`td`),Hh$1(455,`i`,63),Fu$1(),rs$1(456,`td`),RC$1(457,`Czech Republic`),Fu$1(),rs$1(458,`td`),RC$1(459,`cz`),Fu$1(),Hh$1(460,`td`,10),Fu$1(),rs$1(461,`tr`)(462,`td`),Hh$1(463,`i`,64),Fu$1(),rs$1(464,`td`),RC$1(465,`Germany`),Fu$1(),rs$1(466,`td`),RC$1(467,`de`),Fu$1(),Hh$1(468,`td`,10),Fu$1(),rs$1(469,`tr`)(470,`td`),Hh$1(471,`i`,65),Fu$1(),rs$1(472,`td`),RC$1(473,`Djibouti`),Fu$1(),rs$1(474,`td`),RC$1(475,`dj`),Fu$1(),Hh$1(476,`td`,10),Fu$1(),rs$1(477,`tr`)(478,`td`),Hh$1(479,`i`,66),Fu$1(),rs$1(480,`td`),RC$1(481,`Denmark`),Fu$1(),rs$1(482,`td`),RC$1(483,`dk`),Fu$1(),Hh$1(484,`td`,10),Fu$1(),rs$1(485,`tr`)(486,`td`),Hh$1(487,`i`,67),Fu$1(),rs$1(488,`td`),RC$1(489,`Dominica`),Fu$1(),rs$1(490,`td`),RC$1(491,`dm`),Fu$1(),Hh$1(492,`td`,10),Fu$1(),rs$1(493,`tr`)(494,`td`),Hh$1(495,`i`,68),Fu$1(),rs$1(496,`td`),RC$1(497,`Dominican Republic`),Fu$1(),rs$1(498,`td`),RC$1(499,`do`),Fu$1(),Hh$1(500,`td`,10),Fu$1(),rs$1(501,`tr`)(502,`td`),Hh$1(503,`i`,69),Fu$1(),rs$1(504,`td`),RC$1(505,`Algeria`),Fu$1(),rs$1(506,`td`),RC$1(507,`dz`),Fu$1(),Hh$1(508,`td`,10),Fu$1(),rs$1(509,`tr`)(510,`td`),Hh$1(511,`i`,70),Fu$1(),rs$1(512,`td`),RC$1(513,`Ecuador`),Fu$1(),rs$1(514,`td`),RC$1(515,`ec`),Fu$1(),Hh$1(516,`td`,10),Fu$1(),rs$1(517,`tr`)(518,`td`),Hh$1(519,`i`,71),Fu$1(),rs$1(520,`td`),RC$1(521,`Estonia`),Fu$1(),rs$1(522,`td`),RC$1(523,`ee`),Fu$1(),Hh$1(524,`td`,10),Fu$1(),rs$1(525,`tr`)(526,`td`),Hh$1(527,`i`,72),Fu$1(),rs$1(528,`td`),RC$1(529,`Egypt`),Fu$1(),rs$1(530,`td`),RC$1(531,`eg`),Fu$1(),Hh$1(532,`td`,10),Fu$1(),rs$1(533,`tr`)(534,`td`),Hh$1(535,`i`,73),Fu$1(),rs$1(536,`td`),RC$1(537,`Western Sahara`),Fu$1(),rs$1(538,`td`),RC$1(539,`eh`),Fu$1(),Hh$1(540,`td`,10),Fu$1(),rs$1(541,`tr`)(542,`td`),Hh$1(543,`i`,74),Fu$1(),rs$1(544,`td`),RC$1(545,`Eritrea`),Fu$1(),rs$1(546,`td`),RC$1(547,`er`),Fu$1(),Hh$1(548,`td`,10),Fu$1(),rs$1(549,`tr`)(550,`td`),Hh$1(551,`i`,75),Fu$1(),rs$1(552,`td`),RC$1(553,`Spain`),Fu$1(),rs$1(554,`td`),RC$1(555,`es`),Fu$1(),Hh$1(556,`td`,10),Fu$1(),rs$1(557,`tr`)(558,`td`),Hh$1(559,`i`,76),Fu$1(),rs$1(560,`td`),RC$1(561,`Ethiopia`),Fu$1(),rs$1(562,`td`),RC$1(563,`et`),Fu$1(),Hh$1(564,`td`,10),Fu$1(),rs$1(565,`tr`)(566,`td`),Hh$1(567,`i`,77),Fu$1(),rs$1(568,`td`),RC$1(569,`European Union`),Fu$1(),rs$1(570,`td`),RC$1(571,`eu`),Fu$1(),Hh$1(572,`td`,10),Fu$1(),rs$1(573,`tr`)(574,`td`),Hh$1(575,`i`,78),Fu$1(),rs$1(576,`td`),RC$1(577,`Finland`),Fu$1(),rs$1(578,`td`),RC$1(579,`fi`),Fu$1(),Hh$1(580,`td`,10),Fu$1(),rs$1(581,`tr`)(582,`td`),Hh$1(583,`i`,79),Fu$1(),rs$1(584,`td`),RC$1(585,`Fiji`),Fu$1(),rs$1(586,`td`),RC$1(587,`fj`),Fu$1(),Hh$1(588,`td`,10),Fu$1(),rs$1(589,`tr`)(590,`td`),Hh$1(591,`i`,80),Fu$1(),rs$1(592,`td`),RC$1(593,`Falkland Islands`),Fu$1(),rs$1(594,`td`),RC$1(595,`fk`),Fu$1(),Hh$1(596,`td`,10),Fu$1(),rs$1(597,`tr`)(598,`td`),Hh$1(599,`i`,81),Fu$1(),rs$1(600,`td`),RC$1(601,`Micronesia`),Fu$1(),rs$1(602,`td`),RC$1(603,`fm`),Fu$1(),Hh$1(604,`td`,10),Fu$1(),rs$1(605,`tr`)(606,`td`),Hh$1(607,`i`,82),Fu$1(),rs$1(608,`td`),RC$1(609,`Faroe Islands`),Fu$1(),rs$1(610,`td`),RC$1(611,`fo`),Fu$1(),Hh$1(612,`td`,10),Fu$1(),rs$1(613,`tr`)(614,`td`),Hh$1(615,`i`,83),Fu$1(),rs$1(616,`td`),RC$1(617,`France`),Fu$1(),rs$1(618,`td`),RC$1(619,`fr`),Fu$1(),Hh$1(620,`td`,10),Fu$1(),rs$1(621,`tr`)(622,`td`),Hh$1(623,`i`,84),Fu$1(),rs$1(624,`td`),RC$1(625,`Gabon`),Fu$1(),rs$1(626,`td`),RC$1(627,`ga`),Fu$1(),Hh$1(628,`td`,10),Fu$1(),rs$1(629,`tr`)(630,`td`),Hh$1(631,`i`,85),Fu$1(),rs$1(632,`td`),RC$1(633,`United Kingdom`),Fu$1(),rs$1(634,`td`),RC$1(635,`gb uk`),Fu$1(),Hh$1(636,`td`,10),Fu$1(),rs$1(637,`tr`)(638,`td`),Hh$1(639,`i`,86),Fu$1(),rs$1(640,`td`),RC$1(641,`England`),Fu$1(),rs$1(642,`td`),RC$1(643,`gb eng`),Fu$1(),Hh$1(644,`td`,10),Fu$1(),rs$1(645,`tr`)(646,`td`),Hh$1(647,`i`,87),Fu$1(),rs$1(648,`td`),RC$1(649,`Scotland`),Fu$1(),rs$1(650,`td`),RC$1(651,`gb sct`),Fu$1(),Hh$1(652,`td`,10),Fu$1(),rs$1(653,`tr`)(654,`td`),Hh$1(655,`i`,88),Fu$1(),rs$1(656,`td`),RC$1(657,`Wales`),Fu$1(),rs$1(658,`td`),RC$1(659,`gb wls`),Fu$1(),Hh$1(660,`td`,10),Fu$1(),rs$1(661,`tr`)(662,`td`),Hh$1(663,`i`,89),Fu$1(),rs$1(664,`td`),RC$1(665,`Grenada`),Fu$1(),rs$1(666,`td`),RC$1(667,`gd`),Fu$1(),Hh$1(668,`td`,10),Fu$1(),rs$1(669,`tr`)(670,`td`),Hh$1(671,`i`,90),Fu$1(),rs$1(672,`td`),RC$1(673,`Georgia`),Fu$1(),rs$1(674,`td`),RC$1(675,`ge`),Fu$1(),Hh$1(676,`td`,10),Fu$1(),rs$1(677,`tr`)(678,`td`),Hh$1(679,`i`,91),Fu$1(),rs$1(680,`td`),RC$1(681,`French Guiana`),Fu$1(),rs$1(682,`td`),RC$1(683,`gf`),Fu$1(),Hh$1(684,`td`,10),Fu$1(),rs$1(685,`tr`)(686,`td`),Hh$1(687,`i`,92),Fu$1(),rs$1(688,`td`),RC$1(689,`Ghana`),Fu$1(),rs$1(690,`td`),RC$1(691,`gh`),Fu$1(),Hh$1(692,`td`,10),Fu$1(),rs$1(693,`tr`)(694,`td`),Hh$1(695,`i`,93),Fu$1(),rs$1(696,`td`),RC$1(697,`Gibraltar`),Fu$1(),rs$1(698,`td`),RC$1(699,`gi`),Fu$1(),Hh$1(700,`td`,10),Fu$1(),rs$1(701,`tr`)(702,`td`),Hh$1(703,`i`,94),Fu$1(),rs$1(704,`td`),RC$1(705,`Greenland`),Fu$1(),rs$1(706,`td`),RC$1(707,`gl`),Fu$1(),Hh$1(708,`td`,10),Fu$1(),rs$1(709,`tr`)(710,`td`),Hh$1(711,`i`,95),Fu$1(),rs$1(712,`td`),RC$1(713,`Gambia`),Fu$1(),rs$1(714,`td`),RC$1(715,`gm`),Fu$1(),Hh$1(716,`td`,10),Fu$1(),rs$1(717,`tr`)(718,`td`),Hh$1(719,`i`,96),Fu$1(),rs$1(720,`td`),RC$1(721,`Guinea`),Fu$1(),rs$1(722,`td`),RC$1(723,`gn`),Fu$1(),Hh$1(724,`td`,10),Fu$1(),rs$1(725,`tr`)(726,`td`),Hh$1(727,`i`,97),Fu$1(),rs$1(728,`td`),RC$1(729,`Guadeloupe`),Fu$1(),rs$1(730,`td`),RC$1(731,`gp`),Fu$1(),Hh$1(732,`td`,10),Fu$1(),rs$1(733,`tr`)(734,`td`),Hh$1(735,`i`,98),Fu$1(),rs$1(736,`td`),RC$1(737,`Equatorial Guinea`),Fu$1(),rs$1(738,`td`),RC$1(739,`gq`),Fu$1(),Hh$1(740,`td`,10),Fu$1(),rs$1(741,`tr`)(742,`td`),Hh$1(743,`i`,99),Fu$1(),rs$1(744,`td`),RC$1(745,`Greece`),Fu$1(),rs$1(746,`td`),RC$1(747,`gr`),Fu$1(),Hh$1(748,`td`,10),Fu$1(),rs$1(749,`tr`)(750,`td`),Hh$1(751,`i`,100),Fu$1(),rs$1(752,`td`),RC$1(753,`Sandwich Islands`),Fu$1(),rs$1(754,`td`),RC$1(755,`gs`),Fu$1(),Hh$1(756,`td`,10),Fu$1(),rs$1(757,`tr`)(758,`td`),Hh$1(759,`i`,101),Fu$1(),rs$1(760,`td`),RC$1(761,`Guatemala`),Fu$1(),rs$1(762,`td`),RC$1(763,`gt`),Fu$1(),Hh$1(764,`td`,10),Fu$1(),rs$1(765,`tr`)(766,`td`),Hh$1(767,`i`,102),Fu$1(),rs$1(768,`td`),RC$1(769,`Guam`),Fu$1(),rs$1(770,`td`),RC$1(771,`gu`),Fu$1(),Hh$1(772,`td`,10),Fu$1(),rs$1(773,`tr`)(774,`td`),Hh$1(775,`i`,103),Fu$1(),rs$1(776,`td`),RC$1(777,`Guinea-bissau`),Fu$1(),rs$1(778,`td`),RC$1(779,`gw`),Fu$1(),Hh$1(780,`td`,10),Fu$1(),rs$1(781,`tr`)(782,`td`),Hh$1(783,`i`,104),Fu$1(),rs$1(784,`td`),RC$1(785,`Guyana`),Fu$1(),rs$1(786,`td`),RC$1(787,`gy`),Fu$1(),Hh$1(788,`td`,10),Fu$1(),rs$1(789,`tr`)(790,`td`),Hh$1(791,`i`,105),Fu$1(),rs$1(792,`td`),RC$1(793,`Hong Kong`),Fu$1(),rs$1(794,`td`),RC$1(795,`hk`),Fu$1(),Hh$1(796,`td`,10),Fu$1(),rs$1(797,`tr`)(798,`td`),Hh$1(799,`i`,106),Fu$1(),rs$1(800,`td`),RC$1(801,`Heard Island`),Fu$1(),rs$1(802,`td`),RC$1(803,`hm`),Fu$1(),Hh$1(804,`td`,10),Fu$1(),rs$1(805,`tr`)(806,`td`),Hh$1(807,`i`,107),Fu$1(),rs$1(808,`td`),RC$1(809,`Honduras`),Fu$1(),rs$1(810,`td`),RC$1(811,`hn`),Fu$1(),Hh$1(812,`td`,10),Fu$1(),rs$1(813,`tr`)(814,`td`),Hh$1(815,`i`,108),Fu$1(),rs$1(816,`td`),RC$1(817,`Croatia`),Fu$1(),rs$1(818,`td`),RC$1(819,`hr`),Fu$1(),Hh$1(820,`td`,10),Fu$1(),rs$1(821,`tr`)(822,`td`),Hh$1(823,`i`,109),Fu$1(),rs$1(824,`td`),RC$1(825,`Haiti`),Fu$1(),rs$1(826,`td`),RC$1(827,`ht`),Fu$1(),Hh$1(828,`td`,10),Fu$1(),rs$1(829,`tr`)(830,`td`),Hh$1(831,`i`,110),Fu$1(),rs$1(832,`td`),RC$1(833,`Hungary`),Fu$1(),rs$1(834,`td`),RC$1(835,`hu`),Fu$1(),Hh$1(836,`td`,10),Fu$1(),rs$1(837,`tr`)(838,`td`),Hh$1(839,`i`,111),Fu$1(),rs$1(840,`td`),RC$1(841,`Indonesia`),Fu$1(),rs$1(842,`td`),RC$1(843,`id`),Fu$1(),Hh$1(844,`td`,10),Fu$1(),rs$1(845,`tr`)(846,`td`),Hh$1(847,`i`,112),Fu$1(),rs$1(848,`td`),RC$1(849,`Ireland`),Fu$1(),rs$1(850,`td`),RC$1(851,`ie`),Fu$1(),Hh$1(852,`td`,10),Fu$1(),rs$1(853,`tr`)(854,`td`),Hh$1(855,`i`,113),Fu$1(),rs$1(856,`td`),RC$1(857,`Israel`),Fu$1(),rs$1(858,`td`),RC$1(859,`il`),Fu$1(),Hh$1(860,`td`,10),Fu$1(),rs$1(861,`tr`)(862,`td`),Hh$1(863,`i`,114),Fu$1(),rs$1(864,`td`),RC$1(865,`India`),Fu$1(),rs$1(866,`td`),RC$1(867,`in`),Fu$1(),Hh$1(868,`td`,10),Fu$1(),rs$1(869,`tr`)(870,`td`),Hh$1(871,`i`,115),Fu$1(),rs$1(872,`td`),RC$1(873,`Indian Ocean Territory`),Fu$1(),rs$1(874,`td`),RC$1(875,`io`),Fu$1(),Hh$1(876,`td`,10),Fu$1(),rs$1(877,`tr`)(878,`td`),Hh$1(879,`i`,116),Fu$1(),rs$1(880,`td`),RC$1(881,`Iraq`),Fu$1(),rs$1(882,`td`),RC$1(883,`iq`),Fu$1(),Hh$1(884,`td`,10),Fu$1(),rs$1(885,`tr`)(886,`td`),Hh$1(887,`i`,117),Fu$1(),rs$1(888,`td`),RC$1(889,`Iran`),Fu$1(),rs$1(890,`td`),RC$1(891,`ir`),Fu$1(),Hh$1(892,`td`,10),Fu$1(),rs$1(893,`tr`)(894,`td`),Hh$1(895,`i`,118),Fu$1(),rs$1(896,`td`),RC$1(897,`Iceland`),Fu$1(),rs$1(898,`td`),RC$1(899,`is`),Fu$1(),Hh$1(900,`td`,10),Fu$1(),rs$1(901,`tr`)(902,`td`),Hh$1(903,`i`,119),Fu$1(),rs$1(904,`td`),RC$1(905,`Italy`),Fu$1(),rs$1(906,`td`),RC$1(907,`it`),Fu$1(),Hh$1(908,`td`,10),Fu$1(),rs$1(909,`tr`)(910,`td`),Hh$1(911,`i`,120),Fu$1(),rs$1(912,`td`),RC$1(913,`Jamaica`),Fu$1(),rs$1(914,`td`),RC$1(915,`jm`),Fu$1(),Hh$1(916,`td`,10),Fu$1(),rs$1(917,`tr`)(918,`td`),Hh$1(919,`i`,121),Fu$1(),rs$1(920,`td`),RC$1(921,`Jordan`),Fu$1(),rs$1(922,`td`),RC$1(923,`jo`),Fu$1(),Hh$1(924,`td`,10),Fu$1(),rs$1(925,`tr`)(926,`td`),Hh$1(927,`i`,122),Fu$1(),rs$1(928,`td`),RC$1(929,`Japan`),Fu$1(),rs$1(930,`td`),RC$1(931,`jp`),Fu$1(),Hh$1(932,`td`,10),Fu$1(),rs$1(933,`tr`)(934,`td`),Hh$1(935,`i`,123),Fu$1(),rs$1(936,`td`),RC$1(937,`Kenya`),Fu$1(),rs$1(938,`td`),RC$1(939,`ke`),Fu$1(),Hh$1(940,`td`,10),Fu$1(),rs$1(941,`tr`)(942,`td`),Hh$1(943,`i`,124),Fu$1(),rs$1(944,`td`),RC$1(945,`Kyrgyzstan`),Fu$1(),rs$1(946,`td`),RC$1(947,`kg`),Fu$1(),Hh$1(948,`td`,10),Fu$1(),rs$1(949,`tr`)(950,`td`),Hh$1(951,`i`,125),Fu$1(),rs$1(952,`td`),RC$1(953,`Cambodia`),Fu$1(),rs$1(954,`td`),RC$1(955,`kh`),Fu$1(),Hh$1(956,`td`,10),Fu$1(),rs$1(957,`tr`)(958,`td`),Hh$1(959,`i`,126),Fu$1(),rs$1(960,`td`),RC$1(961,`Kiribati`),Fu$1(),rs$1(962,`td`),RC$1(963,`ki`),Fu$1(),Hh$1(964,`td`,10),Fu$1(),rs$1(965,`tr`)(966,`td`),Hh$1(967,`i`,127),Fu$1(),rs$1(968,`td`),RC$1(969,`Comoros`),Fu$1(),rs$1(970,`td`),RC$1(971,`km`),Fu$1(),Hh$1(972,`td`,10),Fu$1(),rs$1(973,`tr`)(974,`td`),Hh$1(975,`i`,128),Fu$1(),rs$1(976,`td`),RC$1(977,`Saint Kitts And Nevis`),Fu$1(),rs$1(978,`td`),RC$1(979,`kn`),Fu$1(),Hh$1(980,`td`,10),Fu$1(),rs$1(981,`tr`)(982,`td`),Hh$1(983,`i`,129),Fu$1(),rs$1(984,`td`),RC$1(985,`North Korea`),Fu$1(),rs$1(986,`td`),RC$1(987,`kp`),Fu$1(),Hh$1(988,`td`,10),Fu$1(),rs$1(989,`tr`)(990,`td`),Hh$1(991,`i`,130),Fu$1(),rs$1(992,`td`),RC$1(993,`South Korea`),Fu$1(),rs$1(994,`td`),RC$1(995,`kr`),Fu$1(),Hh$1(996,`td`,10),Fu$1(),rs$1(997,`tr`)(998,`td`),Hh$1(999,`i`,131),Fu$1(),rs$1(1e3,`td`),RC$1(1001,`Kuwait`),Fu$1(),rs$1(1002,`td`),RC$1(1003,`kw`),Fu$1(),Hh$1(1004,`td`,10),Fu$1(),rs$1(1005,`tr`)(1006,`td`),Hh$1(1007,`i`,132),Fu$1(),rs$1(1008,`td`),RC$1(1009,`Cayman Islands`),Fu$1(),rs$1(1010,`td`),RC$1(1011,`ky`),Fu$1(),Hh$1(1012,`td`,10),Fu$1(),rs$1(1013,`tr`)(1014,`td`),Hh$1(1015,`i`,133),Fu$1(),rs$1(1016,`td`),RC$1(1017,`Kazakhstan`),Fu$1(),rs$1(1018,`td`),RC$1(1019,`kz`),Fu$1(),Hh$1(1020,`td`,10),Fu$1(),rs$1(1021,`tr`)(1022,`td`),Hh$1(1023,`i`,134),Fu$1(),rs$1(1024,`td`),RC$1(1025,`Laos`),Fu$1(),rs$1(1026,`td`),RC$1(1027,`la`),Fu$1(),Hh$1(1028,`td`,10),Fu$1(),rs$1(1029,`tr`)(1030,`td`),Hh$1(1031,`i`,135),Fu$1(),rs$1(1032,`td`),RC$1(1033,`Lebanon`),Fu$1(),rs$1(1034,`td`),RC$1(1035,`lb`),Fu$1(),Hh$1(1036,`td`,10),Fu$1(),rs$1(1037,`tr`)(1038,`td`),Hh$1(1039,`i`,136),Fu$1(),rs$1(1040,`td`),RC$1(1041,`Saint Lucia`),Fu$1(),rs$1(1042,`td`),RC$1(1043,`lc`),Fu$1(),Hh$1(1044,`td`,10),Fu$1(),rs$1(1045,`tr`)(1046,`td`),Hh$1(1047,`i`,137),Fu$1(),rs$1(1048,`td`),RC$1(1049,`Liechtenstein`),Fu$1(),rs$1(1050,`td`),RC$1(1051,`li`),Fu$1(),Hh$1(1052,`td`,10),Fu$1(),rs$1(1053,`tr`)(1054,`td`),Hh$1(1055,`i`,138),Fu$1(),rs$1(1056,`td`),RC$1(1057,`Sri Lanka`),Fu$1(),rs$1(1058,`td`),RC$1(1059,`lk`),Fu$1(),Hh$1(1060,`td`,10),Fu$1(),rs$1(1061,`tr`)(1062,`td`),Hh$1(1063,`i`,139),Fu$1(),rs$1(1064,`td`),RC$1(1065,`Liberia`),Fu$1(),rs$1(1066,`td`),RC$1(1067,`lr`),Fu$1(),Hh$1(1068,`td`,10),Fu$1(),rs$1(1069,`tr`)(1070,`td`),Hh$1(1071,`i`,140),Fu$1(),rs$1(1072,`td`),RC$1(1073,`Lesotho`),Fu$1(),rs$1(1074,`td`),RC$1(1075,`ls`),Fu$1(),Hh$1(1076,`td`,10),Fu$1(),rs$1(1077,`tr`)(1078,`td`),Hh$1(1079,`i`,141),Fu$1(),rs$1(1080,`td`),RC$1(1081,`Lithuania`),Fu$1(),rs$1(1082,`td`),RC$1(1083,`lt`),Fu$1(),Hh$1(1084,`td`,10),Fu$1(),rs$1(1085,`tr`)(1086,`td`),Hh$1(1087,`i`,142),Fu$1(),rs$1(1088,`td`),RC$1(1089,`Luxembourg`),Fu$1(),rs$1(1090,`td`),RC$1(1091,`lu`),Fu$1(),Hh$1(1092,`td`,10),Fu$1(),rs$1(1093,`tr`)(1094,`td`),Hh$1(1095,`i`,143),Fu$1(),rs$1(1096,`td`),RC$1(1097,`Latvia`),Fu$1(),rs$1(1098,`td`),RC$1(1099,`lv`),Fu$1(),Hh$1(1100,`td`,10),Fu$1(),rs$1(1101,`tr`)(1102,`td`),Hh$1(1103,`i`,144),Fu$1(),rs$1(1104,`td`),RC$1(1105,`Libya`),Fu$1(),rs$1(1106,`td`),RC$1(1107,`ly`),Fu$1(),Hh$1(1108,`td`,10),Fu$1(),rs$1(1109,`tr`)(1110,`td`),Hh$1(1111,`i`,145),Fu$1(),rs$1(1112,`td`),RC$1(1113,`Morocco`),Fu$1(),rs$1(1114,`td`),RC$1(1115,`ma`),Fu$1(),Hh$1(1116,`td`,10),Fu$1(),rs$1(1117,`tr`)(1118,`td`),Hh$1(1119,`i`,146),Fu$1(),rs$1(1120,`td`),RC$1(1121,`Monaco`),Fu$1(),rs$1(1122,`td`),RC$1(1123,`mc`),Fu$1(),Hh$1(1124,`td`,10),Fu$1(),rs$1(1125,`tr`)(1126,`td`),Hh$1(1127,`i`,147),Fu$1(),rs$1(1128,`td`),RC$1(1129,`Moldova`),Fu$1(),rs$1(1130,`td`),RC$1(1131,`md`),Fu$1(),Hh$1(1132,`td`,10),Fu$1(),rs$1(1133,`tr`)(1134,`td`),Hh$1(1135,`i`,148),Fu$1(),rs$1(1136,`td`),RC$1(1137,`Montenegro`),Fu$1(),rs$1(1138,`td`),RC$1(1139,`me`),Fu$1(),Hh$1(1140,`td`,10),Fu$1(),rs$1(1141,`tr`)(1142,`td`),Hh$1(1143,`i`,149),Fu$1(),rs$1(1144,`td`),RC$1(1145,`Madagascar`),Fu$1(),rs$1(1146,`td`),RC$1(1147,`mg`),Fu$1(),Hh$1(1148,`td`,10),Fu$1(),rs$1(1149,`tr`)(1150,`td`),Hh$1(1151,`i`,150),Fu$1(),rs$1(1152,`td`),RC$1(1153,`Marshall Islands`),Fu$1(),rs$1(1154,`td`),RC$1(1155,`mh`),Fu$1(),Hh$1(1156,`td`,10),Fu$1(),rs$1(1157,`tr`)(1158,`td`),Hh$1(1159,`i`,151),Fu$1(),rs$1(1160,`td`),RC$1(1161,`Macedonia`),Fu$1(),rs$1(1162,`td`),RC$1(1163,`mk`),Fu$1(),Hh$1(1164,`td`,10),Fu$1(),rs$1(1165,`tr`)(1166,`td`),Hh$1(1167,`i`,152),Fu$1(),rs$1(1168,`td`),RC$1(1169,`Mali`),Fu$1(),rs$1(1170,`td`),RC$1(1171,`ml`),Fu$1(),Hh$1(1172,`td`,10),Fu$1(),rs$1(1173,`tr`)(1174,`td`),Hh$1(1175,`i`,153),Fu$1(),rs$1(1176,`td`),RC$1(1177,`Burma`),Fu$1(),rs$1(1178,`td`),RC$1(1179,`mm`),Fu$1(),rs$1(1180,`td`),RC$1(1181,`Myanmar`),Fu$1()(),rs$1(1182,`tr`)(1183,`td`),Hh$1(1184,`i`,154),Fu$1(),rs$1(1185,`td`),RC$1(1186,`Mongolia`),Fu$1(),rs$1(1187,`td`),RC$1(1188,`mn`),Fu$1(),Hh$1(1189,`td`,10),Fu$1(),rs$1(1190,`tr`)(1191,`td`),Hh$1(1192,`i`,155),Fu$1(),rs$1(1193,`td`),RC$1(1194,`Macau`),Fu$1(),rs$1(1195,`td`),RC$1(1196,`mo`),Fu$1(),Hh$1(1197,`td`,10),Fu$1(),rs$1(1198,`tr`)(1199,`td`),Hh$1(1200,`i`,156),Fu$1(),rs$1(1201,`td`),RC$1(1202,`Northern Mariana Islands`),Fu$1(),rs$1(1203,`td`),RC$1(1204,`mp`),Fu$1(),Hh$1(1205,`td`,10),Fu$1(),rs$1(1206,`tr`)(1207,`td`),Hh$1(1208,`i`,157),Fu$1(),rs$1(1209,`td`),RC$1(1210,`Martinique`),Fu$1(),rs$1(1211,`td`),RC$1(1212,`mq`),Fu$1(),Hh$1(1213,`td`,10),Fu$1(),rs$1(1214,`tr`)(1215,`td`),Hh$1(1216,`i`,158),Fu$1(),rs$1(1217,`td`),RC$1(1218,`Mauritania`),Fu$1(),rs$1(1219,`td`),RC$1(1220,`mr`),Fu$1(),Hh$1(1221,`td`,10),Fu$1(),rs$1(1222,`tr`)(1223,`td`),Hh$1(1224,`i`,159),Fu$1(),rs$1(1225,`td`),RC$1(1226,`Montserrat`),Fu$1(),rs$1(1227,`td`),RC$1(1228,`ms`),Fu$1(),Hh$1(1229,`td`,10),Fu$1(),rs$1(1230,`tr`)(1231,`td`),Hh$1(1232,`i`,160),Fu$1(),rs$1(1233,`td`),RC$1(1234,`Malta`),Fu$1(),rs$1(1235,`td`),RC$1(1236,`mt`),Fu$1(),Hh$1(1237,`td`,10),Fu$1(),rs$1(1238,`tr`)(1239,`td`),Hh$1(1240,`i`,161),Fu$1(),rs$1(1241,`td`),RC$1(1242,`Mauritius`),Fu$1(),rs$1(1243,`td`),RC$1(1244,`mu`),Fu$1(),Hh$1(1245,`td`,10),Fu$1(),rs$1(1246,`tr`)(1247,`td`),Hh$1(1248,`i`,162),Fu$1(),rs$1(1249,`td`),RC$1(1250,`Maldives`),Fu$1(),rs$1(1251,`td`),RC$1(1252,`mv`),Fu$1(),Hh$1(1253,`td`,10),Fu$1(),rs$1(1254,`tr`)(1255,`td`),Hh$1(1256,`i`,163),Fu$1(),rs$1(1257,`td`),RC$1(1258,`Malawi`),Fu$1(),rs$1(1259,`td`),RC$1(1260,`mw`),Fu$1(),Hh$1(1261,`td`,10),Fu$1(),rs$1(1262,`tr`)(1263,`td`),Hh$1(1264,`i`,164),Fu$1(),rs$1(1265,`td`),RC$1(1266,`Mexico`),Fu$1(),rs$1(1267,`td`),RC$1(1268,`mx`),Fu$1(),Hh$1(1269,`td`,10),Fu$1(),rs$1(1270,`tr`)(1271,`td`),Hh$1(1272,`i`,165),Fu$1(),rs$1(1273,`td`),RC$1(1274,`Malaysia`),Fu$1(),rs$1(1275,`td`),RC$1(1276,`my`),Fu$1(),Hh$1(1277,`td`,10),Fu$1(),rs$1(1278,`tr`)(1279,`td`),Hh$1(1280,`i`,166),Fu$1(),rs$1(1281,`td`),RC$1(1282,`Mozambique`),Fu$1(),rs$1(1283,`td`),RC$1(1284,`mz`),Fu$1(),Hh$1(1285,`td`,10),Fu$1(),rs$1(1286,`tr`)(1287,`td`),Hh$1(1288,`i`,167),Fu$1(),rs$1(1289,`td`),RC$1(1290,`Namibia`),Fu$1(),rs$1(1291,`td`),RC$1(1292,`na`),Fu$1(),Hh$1(1293,`td`,10),Fu$1(),rs$1(1294,`tr`)(1295,`td`),Hh$1(1296,`i`,168),Fu$1(),rs$1(1297,`td`),RC$1(1298,`New Caledonia`),Fu$1(),rs$1(1299,`td`),RC$1(1300,`nc`),Fu$1(),Hh$1(1301,`td`,10),Fu$1(),rs$1(1302,`tr`)(1303,`td`),Hh$1(1304,`i`,169),Fu$1(),rs$1(1305,`td`),RC$1(1306,`Niger`),Fu$1(),rs$1(1307,`td`),RC$1(1308,`ne`),Fu$1(),Hh$1(1309,`td`,10),Fu$1(),rs$1(1310,`tr`)(1311,`td`),Hh$1(1312,`i`,170),Fu$1(),rs$1(1313,`td`),RC$1(1314,`Norfolk Island`),Fu$1(),rs$1(1315,`td`),RC$1(1316,`nf`),Fu$1(),Hh$1(1317,`td`,10),Fu$1(),rs$1(1318,`tr`)(1319,`td`),Hh$1(1320,`i`,171),Fu$1(),rs$1(1321,`td`),RC$1(1322,`Nigeria`),Fu$1(),rs$1(1323,`td`),RC$1(1324,`ng`),Fu$1(),Hh$1(1325,`td`,10),Fu$1(),rs$1(1326,`tr`)(1327,`td`),Hh$1(1328,`i`,172),Fu$1(),rs$1(1329,`td`),RC$1(1330,`Nicaragua`),Fu$1(),rs$1(1331,`td`),RC$1(1332,`ni`),Fu$1(),Hh$1(1333,`td`,10),Fu$1(),rs$1(1334,`tr`)(1335,`td`),Hh$1(1336,`i`,173),Fu$1(),rs$1(1337,`td`),RC$1(1338,`Netherlands`),Fu$1(),rs$1(1339,`td`),RC$1(1340,`nl`),Fu$1(),Hh$1(1341,`td`,10),Fu$1(),rs$1(1342,`tr`)(1343,`td`),Hh$1(1344,`i`,174),Fu$1(),rs$1(1345,`td`),RC$1(1346,`Norway`),Fu$1(),rs$1(1347,`td`),RC$1(1348,`no`),Fu$1(),Hh$1(1349,`td`,10),Fu$1(),rs$1(1350,`tr`)(1351,`td`),Hh$1(1352,`i`,175),Fu$1(),rs$1(1353,`td`),RC$1(1354,`Nepal`),Fu$1(),rs$1(1355,`td`),RC$1(1356,`np`),Fu$1(),Hh$1(1357,`td`,10),Fu$1(),rs$1(1358,`tr`)(1359,`td`),Hh$1(1360,`i`,176),Fu$1(),rs$1(1361,`td`),RC$1(1362,`Nauru`),Fu$1(),rs$1(1363,`td`),RC$1(1364,`nr`),Fu$1(),Hh$1(1365,`td`,10),Fu$1(),rs$1(1366,`tr`)(1367,`td`),Hh$1(1368,`i`,177),Fu$1(),rs$1(1369,`td`),RC$1(1370,`Niue`),Fu$1(),rs$1(1371,`td`),RC$1(1372,`nu`),Fu$1(),Hh$1(1373,`td`,10),Fu$1(),rs$1(1374,`tr`)(1375,`td`),Hh$1(1376,`i`,178),Fu$1(),rs$1(1377,`td`),RC$1(1378,`New Zealand`),Fu$1(),rs$1(1379,`td`),RC$1(1380,`nz`),Fu$1(),Hh$1(1381,`td`,10),Fu$1(),rs$1(1382,`tr`)(1383,`td`),Hh$1(1384,`i`,179),Fu$1(),rs$1(1385,`td`),RC$1(1386,`Oman`),Fu$1(),rs$1(1387,`td`),RC$1(1388,`om`),Fu$1(),Hh$1(1389,`td`,10),Fu$1(),rs$1(1390,`tr`)(1391,`td`),Hh$1(1392,`i`,180),Fu$1(),rs$1(1393,`td`),RC$1(1394,`Panama`),Fu$1(),rs$1(1395,`td`),RC$1(1396,`pa`),Fu$1(),Hh$1(1397,`td`,10),Fu$1(),rs$1(1398,`tr`)(1399,`td`),Hh$1(1400,`i`,181),Fu$1(),rs$1(1401,`td`),RC$1(1402,`Peru`),Fu$1(),rs$1(1403,`td`),RC$1(1404,`pe`),Fu$1(),Hh$1(1405,`td`,10),Fu$1(),rs$1(1406,`tr`)(1407,`td`),Hh$1(1408,`i`,182),Fu$1(),rs$1(1409,`td`),RC$1(1410,`French Polynesia`),Fu$1(),rs$1(1411,`td`),RC$1(1412,`pf`),Fu$1(),Hh$1(1413,`td`,10),Fu$1(),rs$1(1414,`tr`)(1415,`td`),Hh$1(1416,`i`,183),Fu$1(),rs$1(1417,`td`),RC$1(1418,`New Guinea`),Fu$1(),rs$1(1419,`td`),RC$1(1420,`pg`),Fu$1(),Hh$1(1421,`td`,10),Fu$1(),rs$1(1422,`tr`)(1423,`td`),Hh$1(1424,`i`,184),Fu$1(),rs$1(1425,`td`),RC$1(1426,`Philippines`),Fu$1(),rs$1(1427,`td`),RC$1(1428,`ph`),Fu$1(),Hh$1(1429,`td`,10),Fu$1(),rs$1(1430,`tr`)(1431,`td`),Hh$1(1432,`i`,185),Fu$1(),rs$1(1433,`td`),RC$1(1434,`Pakistan`),Fu$1(),rs$1(1435,`td`),RC$1(1436,`pk`),Fu$1(),Hh$1(1437,`td`,10),Fu$1(),rs$1(1438,`tr`)(1439,`td`),Hh$1(1440,`i`,186),Fu$1(),rs$1(1441,`td`),RC$1(1442,`Poland`),Fu$1(),rs$1(1443,`td`),RC$1(1444,`pl`),Fu$1(),Hh$1(1445,`td`,10),Fu$1(),rs$1(1446,`tr`)(1447,`td`),Hh$1(1448,`i`,187),Fu$1(),rs$1(1449,`td`),RC$1(1450,`Saint Pierre`),Fu$1(),rs$1(1451,`td`),RC$1(1452,`pm`),Fu$1(),Hh$1(1453,`td`,10),Fu$1(),rs$1(1454,`tr`)(1455,`td`),Hh$1(1456,`i`,188),Fu$1(),rs$1(1457,`td`),RC$1(1458,`Pitcairn Islands`),Fu$1(),rs$1(1459,`td`),RC$1(1460,`pn`),Fu$1(),Hh$1(1461,`td`,10),Fu$1(),rs$1(1462,`tr`)(1463,`td`),Hh$1(1464,`i`,189),Fu$1(),rs$1(1465,`td`),RC$1(1466,`Puerto Rico`),Fu$1(),rs$1(1467,`td`),RC$1(1468,`pr`),Fu$1(),Hh$1(1469,`td`,10),Fu$1(),rs$1(1470,`tr`)(1471,`td`),Hh$1(1472,`i`,190),Fu$1(),rs$1(1473,`td`),RC$1(1474,`Palestine`),Fu$1(),rs$1(1475,`td`),RC$1(1476,`ps`),Fu$1(),Hh$1(1477,`td`,10),Fu$1(),rs$1(1478,`tr`)(1479,`td`),Hh$1(1480,`i`,191),Fu$1(),rs$1(1481,`td`),RC$1(1482,`Portugal`),Fu$1(),rs$1(1483,`td`),RC$1(1484,`pt`),Fu$1(),Hh$1(1485,`td`,10),Fu$1(),rs$1(1486,`tr`)(1487,`td`),Hh$1(1488,`i`,192),Fu$1(),rs$1(1489,`td`),RC$1(1490,`Palau`),Fu$1(),rs$1(1491,`td`),RC$1(1492,`pw`),Fu$1(),Hh$1(1493,`td`,10),Fu$1(),rs$1(1494,`tr`)(1495,`td`),Hh$1(1496,`i`,193),Fu$1(),rs$1(1497,`td`),RC$1(1498,`Paraguay`),Fu$1(),rs$1(1499,`td`),RC$1(1500,`py`),Fu$1(),Hh$1(1501,`td`,10),Fu$1(),rs$1(1502,`tr`)(1503,`td`),Hh$1(1504,`i`,194),Fu$1(),rs$1(1505,`td`),RC$1(1506,`Qatar`),Fu$1(),rs$1(1507,`td`),RC$1(1508,`qa`),Fu$1(),Hh$1(1509,`td`,10),Fu$1(),rs$1(1510,`tr`)(1511,`td`),Hh$1(1512,`i`,195),Fu$1(),rs$1(1513,`td`),RC$1(1514,`Reunion`),Fu$1(),rs$1(1515,`td`),RC$1(1516,`re`),Fu$1(),Hh$1(1517,`td`,10),Fu$1(),rs$1(1518,`tr`)(1519,`td`),Hh$1(1520,`i`,196),Fu$1(),rs$1(1521,`td`),RC$1(1522,`Romania`),Fu$1(),rs$1(1523,`td`),RC$1(1524,`ro`),Fu$1(),Hh$1(1525,`td`,10),Fu$1(),rs$1(1526,`tr`)(1527,`td`),Hh$1(1528,`i`,58),Fu$1(),rs$1(1529,`td`),RC$1(1530,`Serbia`),Fu$1(),rs$1(1531,`td`),RC$1(1532,`rs`),Fu$1(),Hh$1(1533,`td`,10),Fu$1(),rs$1(1534,`tr`)(1535,`td`),Hh$1(1536,`i`,197),Fu$1(),rs$1(1537,`td`),RC$1(1538,`Russia`),Fu$1(),rs$1(1539,`td`),RC$1(1540,`ru`),Fu$1(),Hh$1(1541,`td`,10),Fu$1(),rs$1(1542,`tr`)(1543,`td`),Hh$1(1544,`i`,198),Fu$1(),rs$1(1545,`td`),RC$1(1546,`Rwanda`),Fu$1(),rs$1(1547,`td`),RC$1(1548,`rw`),Fu$1(),Hh$1(1549,`td`,10),Fu$1(),rs$1(1550,`tr`)(1551,`td`),Hh$1(1552,`i`,199),Fu$1(),rs$1(1553,`td`),RC$1(1554,`Saudi Arabia`),Fu$1(),rs$1(1555,`td`),RC$1(1556,`sa`),Fu$1(),Hh$1(1557,`td`,10),Fu$1(),rs$1(1558,`tr`)(1559,`td`),Hh$1(1560,`i`,200),Fu$1(),rs$1(1561,`td`),RC$1(1562,`Solomon Islands`),Fu$1(),rs$1(1563,`td`),RC$1(1564,`sb`),Fu$1(),Hh$1(1565,`td`,10),Fu$1(),rs$1(1566,`tr`)(1567,`td`),Hh$1(1568,`i`,201),Fu$1(),rs$1(1569,`td`),RC$1(1570,`Seychelles`),Fu$1(),rs$1(1571,`td`),RC$1(1572,`sc`),Fu$1(),Hh$1(1573,`td`,10),Fu$1(),rs$1(1574,`tr`)(1575,`td`),Hh$1(1576,`i`,202),Fu$1(),rs$1(1577,`td`),RC$1(1578,`Sudan`),Fu$1(),rs$1(1579,`td`),RC$1(1580,`sd`),Fu$1(),Hh$1(1581,`td`,10),Fu$1(),rs$1(1582,`tr`)(1583,`td`),Hh$1(1584,`i`,203),Fu$1(),rs$1(1585,`td`),RC$1(1586,`Sweden`),Fu$1(),rs$1(1587,`td`),RC$1(1588,`se`),Fu$1(),Hh$1(1589,`td`,10),Fu$1(),rs$1(1590,`tr`)(1591,`td`),Hh$1(1592,`i`,204),Fu$1(),rs$1(1593,`td`),RC$1(1594,`Singapore`),Fu$1(),rs$1(1595,`td`),RC$1(1596,`sg`),Fu$1(),Hh$1(1597,`td`,10),Fu$1(),rs$1(1598,`tr`)(1599,`td`),Hh$1(1600,`i`,205),Fu$1(),rs$1(1601,`td`),RC$1(1602,`Saint Helena`),Fu$1(),rs$1(1603,`td`),RC$1(1604,`sh`),Fu$1(),Hh$1(1605,`td`,10),Fu$1(),rs$1(1606,`tr`)(1607,`td`),Hh$1(1608,`i`,206),Fu$1(),rs$1(1609,`td`),RC$1(1610,`Slovenia`),Fu$1(),rs$1(1611,`td`),RC$1(1612,`si`),Fu$1(),Hh$1(1613,`td`,10),Fu$1(),rs$1(1614,`tr`)(1615,`td`),Hh$1(1616,`i`,207),Fu$1(),rs$1(1617,`td`),RC$1(1618,`Jan Mayen`),Fu$1(),rs$1(1619,`td`),RC$1(1620,`sj`),Fu$1(),rs$1(1621,`td`),RC$1(1622,`Svalbard`),Fu$1()(),rs$1(1623,`tr`)(1624,`td`),Hh$1(1625,`i`,208),Fu$1(),rs$1(1626,`td`),RC$1(1627,`Slovakia`),Fu$1(),rs$1(1628,`td`),RC$1(1629,`sk`),Fu$1(),Hh$1(1630,`td`,10),Fu$1(),rs$1(1631,`tr`)(1632,`td`),Hh$1(1633,`i`,209),Fu$1(),rs$1(1634,`td`),RC$1(1635,`Sierra Leone`),Fu$1(),rs$1(1636,`td`),RC$1(1637,`sl`),Fu$1(),Hh$1(1638,`td`,10),Fu$1(),rs$1(1639,`tr`)(1640,`td`),Hh$1(1641,`i`,210),Fu$1(),rs$1(1642,`td`),RC$1(1643,`San Marino`),Fu$1(),rs$1(1644,`td`),RC$1(1645,`sm`),Fu$1(),Hh$1(1646,`td`,10),Fu$1(),rs$1(1647,`tr`)(1648,`td`),Hh$1(1649,`i`,211),Fu$1(),rs$1(1650,`td`),RC$1(1651,`Senegal`),Fu$1(),rs$1(1652,`td`),RC$1(1653,`sn`),Fu$1(),Hh$1(1654,`td`,10),Fu$1(),rs$1(1655,`tr`)(1656,`td`),Hh$1(1657,`i`,212),Fu$1(),rs$1(1658,`td`),RC$1(1659,`Somalia`),Fu$1(),rs$1(1660,`td`),RC$1(1661,`so`),Fu$1(),Hh$1(1662,`td`,10),Fu$1(),rs$1(1663,`tr`)(1664,`td`),Hh$1(1665,`i`,213),Fu$1(),rs$1(1666,`td`),RC$1(1667,`Suriname`),Fu$1(),rs$1(1668,`td`),RC$1(1669,`sr`),Fu$1(),Hh$1(1670,`td`,10),Fu$1(),rs$1(1671,`tr`)(1672,`td`),Hh$1(1673,`i`,214),Fu$1(),rs$1(1674,`td`),RC$1(1675,`Sao Tome`),Fu$1(),rs$1(1676,`td`),RC$1(1677,`st`),Fu$1(),Hh$1(1678,`td`,10),Fu$1(),rs$1(1679,`tr`)(1680,`td`),Hh$1(1681,`i`,215),Fu$1(),rs$1(1682,`td`),RC$1(1683,`El Salvador`),Fu$1(),rs$1(1684,`td`),RC$1(1685,`sv`),Fu$1(),Hh$1(1686,`td`,10),Fu$1(),rs$1(1687,`tr`)(1688,`td`),Hh$1(1689,`i`,216),Fu$1(),rs$1(1690,`td`),RC$1(1691,`Syria`),Fu$1(),rs$1(1692,`td`),RC$1(1693,`sy`),Fu$1(),Hh$1(1694,`td`,10),Fu$1(),rs$1(1695,`tr`)(1696,`td`),Hh$1(1697,`i`,217),Fu$1(),rs$1(1698,`td`),RC$1(1699,`Swaziland`),Fu$1(),rs$1(1700,`td`),RC$1(1701,`sz`),Fu$1(),Hh$1(1702,`td`,10),Fu$1(),rs$1(1703,`tr`)(1704,`td`),Hh$1(1705,`i`,218),Fu$1(),rs$1(1706,`td`),RC$1(1707,`Caicos Islands`),Fu$1(),rs$1(1708,`td`),RC$1(1709,`tc`),Fu$1(),Hh$1(1710,`td`,10),Fu$1(),rs$1(1711,`tr`)(1712,`td`),Hh$1(1713,`i`,219),Fu$1(),rs$1(1714,`td`),RC$1(1715,`Chad`),Fu$1(),rs$1(1716,`td`),RC$1(1717,`td`),Fu$1(),Hh$1(1718,`td`,10),Fu$1(),rs$1(1719,`tr`)(1720,`td`),Hh$1(1721,`i`,220),Fu$1(),rs$1(1722,`td`),RC$1(1723,`French Territories`),Fu$1(),rs$1(1724,`td`),RC$1(1725,`tf`),Fu$1(),Hh$1(1726,`td`,10),Fu$1(),rs$1(1727,`tr`)(1728,`td`),Hh$1(1729,`i`,221),Fu$1(),rs$1(1730,`td`),RC$1(1731,`Togo`),Fu$1(),rs$1(1732,`td`),RC$1(1733,`tg`),Fu$1(),Hh$1(1734,`td`,10),Fu$1(),rs$1(1735,`tr`)(1736,`td`),Hh$1(1737,`i`,222),Fu$1(),rs$1(1738,`td`),RC$1(1739,`Thailand`),Fu$1(),rs$1(1740,`td`),RC$1(1741,`th`),Fu$1(),Hh$1(1742,`td`,10),Fu$1(),rs$1(1743,`tr`)(1744,`td`),Hh$1(1745,`i`,223),Fu$1(),rs$1(1746,`td`),RC$1(1747,`Tajikistan`),Fu$1(),rs$1(1748,`td`),RC$1(1749,`tj`),Fu$1(),Hh$1(1750,`td`,10),Fu$1(),rs$1(1751,`tr`)(1752,`td`),Hh$1(1753,`i`,224),Fu$1(),rs$1(1754,`td`),RC$1(1755,`Tokelau`),Fu$1(),rs$1(1756,`td`),RC$1(1757,`tk`),Fu$1(),Hh$1(1758,`td`,10),Fu$1(),rs$1(1759,`tr`)(1760,`td`),Hh$1(1761,`i`,225),Fu$1(),rs$1(1762,`td`),RC$1(1763,`Timorleste`),Fu$1(),rs$1(1764,`td`),RC$1(1765,`tl`),Fu$1(),Hh$1(1766,`td`,10),Fu$1(),rs$1(1767,`tr`)(1768,`td`),Hh$1(1769,`i`,226),Fu$1(),rs$1(1770,`td`),RC$1(1771,`Turkmenistan`),Fu$1(),rs$1(1772,`td`),RC$1(1773,`tm`),Fu$1(),Hh$1(1774,`td`,10),Fu$1(),rs$1(1775,`tr`)(1776,`td`),Hh$1(1777,`i`,227),Fu$1(),rs$1(1778,`td`),RC$1(1779,`Tunisia`),Fu$1(),rs$1(1780,`td`),RC$1(1781,`tn`),Fu$1(),Hh$1(1782,`td`,10),Fu$1(),rs$1(1783,`tr`)(1784,`td`),Hh$1(1785,`i`,228),Fu$1(),rs$1(1786,`td`),RC$1(1787,`Tonga`),Fu$1(),rs$1(1788,`td`),RC$1(1789,`to`),Fu$1(),Hh$1(1790,`td`,10),Fu$1(),rs$1(1791,`tr`)(1792,`td`),Hh$1(1793,`i`,229),Fu$1(),rs$1(1794,`td`),RC$1(1795,`Turkey`),Fu$1(),rs$1(1796,`td`),RC$1(1797,`tr`),Fu$1(),Hh$1(1798,`td`,10),Fu$1(),rs$1(1799,`tr`)(1800,`td`),Hh$1(1801,`i`,230),Fu$1(),rs$1(1802,`td`),RC$1(1803,`Trinidad`),Fu$1(),rs$1(1804,`td`),RC$1(1805,`tt`),Fu$1(),Hh$1(1806,`td`,10),Fu$1(),rs$1(1807,`tr`)(1808,`td`),Hh$1(1809,`i`,231),Fu$1(),rs$1(1810,`td`),RC$1(1811,`Tuvalu`),Fu$1(),rs$1(1812,`td`),RC$1(1813,`tv`),Fu$1(),Hh$1(1814,`td`,10),Fu$1(),rs$1(1815,`tr`)(1816,`td`),Hh$1(1817,`i`,232),Fu$1(),rs$1(1818,`td`),RC$1(1819,`Taiwan`),Fu$1(),rs$1(1820,`td`),RC$1(1821,`tw`),Fu$1(),Hh$1(1822,`td`,10),Fu$1(),rs$1(1823,`tr`)(1824,`td`),Hh$1(1825,`i`,233),Fu$1(),rs$1(1826,`td`),RC$1(1827,`Tanzania`),Fu$1(),rs$1(1828,`td`),RC$1(1829,`tz`),Fu$1(),Hh$1(1830,`td`,10),Fu$1(),rs$1(1831,`tr`)(1832,`td`),Hh$1(1833,`i`,234),Fu$1(),rs$1(1834,`td`),RC$1(1835,`Ukraine`),Fu$1(),rs$1(1836,`td`),RC$1(1837,`ua`),Fu$1(),Hh$1(1838,`td`,10),Fu$1(),rs$1(1839,`tr`)(1840,`td`),Hh$1(1841,`i`,235),Fu$1(),rs$1(1842,`td`),RC$1(1843,`Uganda`),Fu$1(),rs$1(1844,`td`),RC$1(1845,`ug`),Fu$1(),Hh$1(1846,`td`,10),Fu$1(),rs$1(1847,`tr`)(1848,`td`),Hh$1(1849,`i`,236),Fu$1(),rs$1(1850,`td`),RC$1(1851,`Us Minor Islands`),Fu$1(),rs$1(1852,`td`),RC$1(1853,`um`),Fu$1(),Hh$1(1854,`td`,10),Fu$1(),rs$1(1855,`tr`)(1856,`td`),Hh$1(1857,`i`,237),Fu$1(),rs$1(1858,`td`),RC$1(1859,`United States`),Fu$1(),rs$1(1860,`td`),RC$1(1861,`us`),Fu$1(),rs$1(1862,`td`),RC$1(1863,`America`),Fu$1()(),rs$1(1864,`tr`)(1865,`td`),Hh$1(1866,`i`,238),Fu$1(),rs$1(1867,`td`),RC$1(1868,`Uruguay`),Fu$1(),rs$1(1869,`td`),RC$1(1870,`uy`),Fu$1(),Hh$1(1871,`td`,10),Fu$1(),rs$1(1872,`tr`)(1873,`td`),Hh$1(1874,`i`,239),Fu$1(),rs$1(1875,`td`),RC$1(1876,`Uzbekistan`),Fu$1(),rs$1(1877,`td`),RC$1(1878,`uz`),Fu$1(),Hh$1(1879,`td`,10),Fu$1(),rs$1(1880,`tr`)(1881,`td`),Hh$1(1882,`i`,240),Fu$1(),rs$1(1883,`td`),RC$1(1884,`Vatican City`),Fu$1(),rs$1(1885,`td`),RC$1(1886,`va`),Fu$1(),Hh$1(1887,`td`,10),Fu$1(),rs$1(1888,`tr`)(1889,`td`),Hh$1(1890,`i`,241),Fu$1(),rs$1(1891,`td`),RC$1(1892,`Saint Vincent`),Fu$1(),rs$1(1893,`td`),RC$1(1894,`vc`),Fu$1(),Hh$1(1895,`td`,10),Fu$1(),rs$1(1896,`tr`)(1897,`td`),Hh$1(1898,`i`,242),Fu$1(),rs$1(1899,`td`),RC$1(1900,`Venezuela`),Fu$1(),rs$1(1901,`td`),RC$1(1902,`ve`),Fu$1(),Hh$1(1903,`td`,10),Fu$1(),rs$1(1904,`tr`)(1905,`td`),Hh$1(1906,`i`,243),Fu$1(),rs$1(1907,`td`),RC$1(1908,`British Virgin Islands`),Fu$1(),rs$1(1909,`td`),RC$1(1910,`vg`),Fu$1(),Hh$1(1911,`td`,10),Fu$1(),rs$1(1912,`tr`)(1913,`td`),Hh$1(1914,`i`,244),Fu$1(),rs$1(1915,`td`),RC$1(1916,`Us Virgin Islands`),Fu$1(),rs$1(1917,`td`),RC$1(1918,`vi`),Fu$1(),Hh$1(1919,`td`,10),Fu$1(),rs$1(1920,`tr`)(1921,`td`),Hh$1(1922,`i`,245),Fu$1(),rs$1(1923,`td`),RC$1(1924,`Vietnam`),Fu$1(),rs$1(1925,`td`),RC$1(1926,`vn`),Fu$1(),Hh$1(1927,`td`,10),Fu$1(),rs$1(1928,`tr`)(1929,`td`),Hh$1(1930,`i`,246),Fu$1(),rs$1(1931,`td`),RC$1(1932,`Vanuatu`),Fu$1(),rs$1(1933,`td`),RC$1(1934,`vu`),Fu$1(),Hh$1(1935,`td`,10),Fu$1(),rs$1(1936,`tr`)(1937,`td`),Hh$1(1938,`i`,247),Fu$1(),rs$1(1939,`td`),RC$1(1940,`Wallis And Futuna`),Fu$1(),rs$1(1941,`td`),RC$1(1942,`wf`),Fu$1(),Hh$1(1943,`td`,10),Fu$1(),rs$1(1944,`tr`)(1945,`td`),Hh$1(1946,`i`,248),Fu$1(),rs$1(1947,`td`),RC$1(1948,`Samoa`),Fu$1(),rs$1(1949,`td`),RC$1(1950,`ws`),Fu$1(),Hh$1(1951,`td`,10),Fu$1(),rs$1(1952,`tr`)(1953,`td`),Hh$1(1954,`i`,249),Fu$1(),rs$1(1955,`td`),RC$1(1956,`Yemen`),Fu$1(),rs$1(1957,`td`),RC$1(1958,`ye`),Fu$1(),Hh$1(1959,`td`,10),Fu$1(),rs$1(1960,`tr`)(1961,`td`),Hh$1(1962,`i`,250),Fu$1(),rs$1(1963,`td`),RC$1(1964,`Mayotte`),Fu$1(),rs$1(1965,`td`),RC$1(1966,`yt`),Fu$1(),Hh$1(1967,`td`,10),Fu$1(),rs$1(1968,`tr`)(1969,`td`),Hh$1(1970,`i`,251),Fu$1(),rs$1(1971,`td`),RC$1(1972,`South Africa`),Fu$1(),rs$1(1973,`td`),RC$1(1974,`za`),Fu$1(),Hh$1(1975,`td`,10),Fu$1(),rs$1(1976,`tr`)(1977,`td`),Hh$1(1978,`i`,252),Fu$1(),rs$1(1979,`td`),RC$1(1980,`Zambia`),Fu$1(),rs$1(1981,`td`),RC$1(1982,`zm`),Fu$1(),Hh$1(1983,`td`,10),Fu$1(),rs$1(1984,`tr`)(1985,`td`),Hh$1(1986,`i`,253),Fu$1(),rs$1(1987,`td`),RC$1(1988,`Zimbabwe`),Fu$1(),rs$1(1989,`td`),RC$1(1990,`zw`),Fu$1(),Hh$1(1991,`td`,10),Fu$1()()()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetFlag)}}function Bv(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,254),RC$1(2,`sui-flag`),Fu$1(),rs$1(3,`h4`,2),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,255)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiCountry`),Fu$1(),rs$1(20,`td`),RC$1(21,` The ISO code for the country e.g `),rs$1(22,`span`,256),RC$1(23,`ng`),Fu$1(),RC$1(24,` for Nigeria `),Fu$1(),rs$1(25,`td`)(26,`div`,257),RC$1(27,` string `),Fu$1()(),rs$1(28,`td`)(29,`div`,258),RC$1(30,` null `),Fu$1()()()()()())}var sa=(()=>{class n{constructor(o){this.snippetFlag=na,o.setTitle(`Flag | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-flags`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Flag`,`subHeader`,`A button indicates a possible user action`],[4,`docPageContent`],[`sui-header`,``],[3,`templateCode`],[`docDemo`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiSelectable`,``,`suiCelled`,``,`suiStriped`,``,`suiDefinition`,``,`suiCompact`,`compact`,1,`sortable`],[`suiTableHeaderCell`,``,`suiWidth`,`one`],[`href`,`https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2`],[`suiCountry`,`andorra`,`sui-flag`,``],[1,`disabled`],[`suiCountry`,`uae`,`sui-flag`,``],[`suiCountry`,`afghanistan`,`sui-flag`,``],[`suiCountry`,`antigua`,`sui-flag`,``],[`suiCountry`,`anguilla`,`sui-flag`,``],[`suiCountry`,`albania`,`sui-flag`,``],[`suiCountry`,`armenia`,`sui-flag`,``],[`suiCountry`,`netherlands antilles`,`sui-flag`,``],[`suiCountry`,`angola`,`sui-flag`,``],[`suiCountry`,`argentina`,`sui-flag`,``],[`suiCountry`,`american samoa`,`sui-flag`,``],[`suiCountry`,`austria`,`sui-flag`,``],[`suiCountry`,`australia`,`sui-flag`,``],[`suiCountry`,`aruba`,`sui-flag`,``],[`suiCountry`,`aland islands`,`sui-flag`,``],[`suiCountry`,`azerbaijan`,`sui-flag`,``],[`suiCountry`,`bosnia`,`sui-flag`,``],[`suiCountry`,`barbados`,`sui-flag`,``],[`suiCountry`,`bangladesh`,`sui-flag`,``],[`suiCountry`,`belgium`,`sui-flag`,``],[`suiCountry`,`burkina faso`,`sui-flag`,``],[`suiCountry`,`bulgaria`,`sui-flag`,``],[`suiCountry`,`bahrain`,`sui-flag`,``],[`suiCountry`,`burundi`,`sui-flag`,``],[`suiCountry`,`benin`,`sui-flag`,``],[`suiCountry`,`bermuda`,`sui-flag`,``],[`suiCountry`,`brunei`,`sui-flag`,``],[`suiCountry`,`bolivia`,`sui-flag`,``],[`suiCountry`,`brazil`,`sui-flag`,``],[`suiCountry`,`bahamas`,`sui-flag`,``],[`suiCountry`,`bhutan`,`sui-flag`,``],[`suiCountry`,`bouvet island`,`sui-flag`,``],[`suiCountry`,`botswana`,`sui-flag`,``],[`suiCountry`,`belarus`,`sui-flag`,``],[`suiCountry`,`belize`,`sui-flag`,``],[`suiCountry`,`canada`,`sui-flag`,``],[`suiCountry`,`cocos islands`,`sui-flag`,``],[`suiCountry`,`congo`,`sui-flag`,``],[`suiCountry`,`central african republic`,`sui-flag`,``],[`suiCountry`,`congo brazzaville`,`sui-flag`,``],[`suiCountry`,`switzerland`,`sui-flag`,``],[`suiCountry`,`cote divoire`,`sui-flag`,``],[`suiCountry`,`cook islands`,`sui-flag`,``],[`suiCountry`,`chile`,`sui-flag`,``],[`suiCountry`,`cameroon`,`sui-flag`,``],[`suiCountry`,`china`,`sui-flag`,``],[`suiCountry`,`colombia`,`sui-flag`,``],[`suiCountry`,`costa rica`,`sui-flag`,``],[`suiCountry`,`serbia`,`sui-flag`,``],[`suiCountry`,`cuba`,`sui-flag`,``],[`suiCountry`,`cape verde`,`sui-flag`,``],[`suiCountry`,`christmas island`,`sui-flag`,``],[`suiCountry`,`cyprus`,`sui-flag`,``],[`suiCountry`,`czech republic`,`sui-flag`,``],[`suiCountry`,`germany`,`sui-flag`,``],[`suiCountry`,`djibouti`,`sui-flag`,``],[`suiCountry`,`denmark`,`sui-flag`,``],[`suiCountry`,`dominica`,`sui-flag`,``],[`suiCountry`,`dominican republic`,`sui-flag`,``],[`suiCountry`,`algeria`,`sui-flag`,``],[`suiCountry`,`ecuador`,`sui-flag`,``],[`suiCountry`,`estonia`,`sui-flag`,``],[`suiCountry`,`egypt`,`sui-flag`,``],[`suiCountry`,`western sahara`,`sui-flag`,``],[`suiCountry`,`eritrea`,`sui-flag`,``],[`suiCountry`,`spain`,`sui-flag`,``],[`suiCountry`,`ethiopia`,`sui-flag`,``],[`suiCountry`,`european union`,`sui-flag`,``],[`suiCountry`,`finland`,`sui-flag`,``],[`suiCountry`,`fiji`,`sui-flag`,``],[`suiCountry`,`falkland islands`,`sui-flag`,``],[`suiCountry`,`micronesia`,`sui-flag`,``],[`suiCountry`,`faroe islands`,`sui-flag`,``],[`suiCountry`,`france`,`sui-flag`,``],[`suiCountry`,`gabon`,`sui-flag`,``],[`suiCountry`,`united kingdom`,`sui-flag`,``],[`suiCountry`,`england`,`sui-flag`,``],[`suiCountry`,`scotland`,`sui-flag`,``],[`suiCountry`,`wales`,`sui-flag`,``],[`suiCountry`,`grenada`,`sui-flag`,``],[`suiCountry`,`georgia`,`sui-flag`,``],[`suiCountry`,`french guiana`,`sui-flag`,``],[`suiCountry`,`ghana`,`sui-flag`,``],[`suiCountry`,`gibraltar`,`sui-flag`,``],[`suiCountry`,`greenland`,`sui-flag`,``],[`suiCountry`,`gambia`,`sui-flag`,``],[`suiCountry`,`guinea`,`sui-flag`,``],[`suiCountry`,`guadeloupe`,`sui-flag`,``],[`suiCountry`,`equatorial guinea`,`sui-flag`,``],[`suiCountry`,`greece`,`sui-flag`,``],[`suiCountry`,`sandwich islands`,`sui-flag`,``],[`suiCountry`,`guatemala`,`sui-flag`,``],[`suiCountry`,`guam`,`sui-flag`,``],[`suiCountry`,`guinea-bissau`,`sui-flag`,``],[`suiCountry`,`guyana`,`sui-flag`,``],[`suiCountry`,`hong kong`,`sui-flag`,``],[`suiCountry`,`heard island`,`sui-flag`,``],[`suiCountry`,`honduras`,`sui-flag`,``],[`suiCountry`,`croatia`,`sui-flag`,``],[`suiCountry`,`haiti`,`sui-flag`,``],[`suiCountry`,`hungary`,`sui-flag`,``],[`suiCountry`,`indonesia`,`sui-flag`,``],[`suiCountry`,`ireland`,`sui-flag`,``],[`suiCountry`,`israel`,`sui-flag`,``],[`suiCountry`,`india`,`sui-flag`,``],[`suiCountry`,`indian ocean territory`,`sui-flag`,``],[`suiCountry`,`iraq`,`sui-flag`,``],[`suiCountry`,`iran`,`sui-flag`,``],[`suiCountry`,`iceland`,`sui-flag`,``],[`suiCountry`,`italy`,`sui-flag`,``],[`suiCountry`,`jamaica`,`sui-flag`,``],[`suiCountry`,`jordan`,`sui-flag`,``],[`suiCountry`,`japan`,`sui-flag`,``],[`suiCountry`,`kenya`,`sui-flag`,``],[`suiCountry`,`kyrgyzstan`,`sui-flag`,``],[`suiCountry`,`cambodia`,`sui-flag`,``],[`suiCountry`,`kiribati`,`sui-flag`,``],[`suiCountry`,`comoros`,`sui-flag`,``],[`suiCountry`,`saint kitts and nevis`,`sui-flag`,``],[`suiCountry`,`north korea`,`sui-flag`,``],[`suiCountry`,`south korea`,`sui-flag`,``],[`suiCountry`,`kuwait`,`sui-flag`,``],[`suiCountry`,`cayman islands`,`sui-flag`,``],[`suiCountry`,`kazakhstan`,`sui-flag`,``],[`suiCountry`,`laos`,`sui-flag`,``],[`suiCountry`,`lebanon`,`sui-flag`,``],[`suiCountry`,`saint lucia`,`sui-flag`,``],[`suiCountry`,`liechtenstein`,`sui-flag`,``],[`suiCountry`,`sri lanka`,`sui-flag`,``],[`suiCountry`,`liberia`,`sui-flag`,``],[`suiCountry`,`lesotho`,`sui-flag`,``],[`suiCountry`,`lithuania`,`sui-flag`,``],[`suiCountry`,`luxembourg`,`sui-flag`,``],[`suiCountry`,`latvia`,`sui-flag`,``],[`suiCountry`,`libya`,`sui-flag`,``],[`suiCountry`,`morocco`,`sui-flag`,``],[`suiCountry`,`monaco`,`sui-flag`,``],[`suiCountry`,`moldova`,`sui-flag`,``],[`suiCountry`,`montenegro`,`sui-flag`,``],[`suiCountry`,`madagascar`,`sui-flag`,``],[`suiCountry`,`marshall islands`,`sui-flag`,``],[`suiCountry`,`macedonia`,`sui-flag`,``],[`suiCountry`,`mali`,`sui-flag`,``],[`suiCountry`,`burma`,`sui-flag`,``],[`suiCountry`,`mongolia`,`sui-flag`,``],[`suiCountry`,`macau`,`sui-flag`,``],[`suiCountry`,`northern mariana islands`,`sui-flag`,``],[`suiCountry`,`martinique`,`sui-flag`,``],[`suiCountry`,`mauritania`,`sui-flag`,``],[`suiCountry`,`montserrat`,`sui-flag`,``],[`suiCountry`,`malta`,`sui-flag`,``],[`suiCountry`,`mauritius`,`sui-flag`,``],[`suiCountry`,`maldives`,`sui-flag`,``],[`suiCountry`,`malawi`,`sui-flag`,``],[`suiCountry`,`mexico`,`sui-flag`,``],[`suiCountry`,`malaysia`,`sui-flag`,``],[`suiCountry`,`mozambique`,`sui-flag`,``],[`suiCountry`,`namibia`,`sui-flag`,``],[`suiCountry`,`new caledonia`,`sui-flag`,``],[`suiCountry`,`niger`,`sui-flag`,``],[`suiCountry`,`norfolk island`,`sui-flag`,``],[`suiCountry`,`nigeria`,`sui-flag`,``],[`suiCountry`,`nicaragua`,`sui-flag`,``],[`suiCountry`,`netherlands`,`sui-flag`,``],[`suiCountry`,`norway`,`sui-flag`,``],[`suiCountry`,`nepal`,`sui-flag`,``],[`suiCountry`,`nauru`,`sui-flag`,``],[`suiCountry`,`niue`,`sui-flag`,``],[`suiCountry`,`new zealand`,`sui-flag`,``],[`suiCountry`,`oman`,`sui-flag`,``],[`suiCountry`,`panama`,`sui-flag`,``],[`suiCountry`,`peru`,`sui-flag`,``],[`suiCountry`,`french polynesia`,`sui-flag`,``],[`suiCountry`,`new guinea`,`sui-flag`,``],[`suiCountry`,`philippines`,`sui-flag`,``],[`suiCountry`,`pakistan`,`sui-flag`,``],[`suiCountry`,`poland`,`sui-flag`,``],[`suiCountry`,`saint pierre`,`sui-flag`,``],[`suiCountry`,`pitcairn islands`,`sui-flag`,``],[`suiCountry`,`puerto rico`,`sui-flag`,``],[`suiCountry`,`palestine`,`sui-flag`,``],[`suiCountry`,`portugal`,`sui-flag`,``],[`suiCountry`,`palau`,`sui-flag`,``],[`suiCountry`,`paraguay`,`sui-flag`,``],[`suiCountry`,`qatar`,`sui-flag`,``],[`suiCountry`,`reunion`,`sui-flag`,``],[`suiCountry`,`romania`,`sui-flag`,``],[`suiCountry`,`russia`,`sui-flag`,``],[`suiCountry`,`rwanda`,`sui-flag`,``],[`suiCountry`,`saudi arabia`,`sui-flag`,``],[`suiCountry`,`solomon islands`,`sui-flag`,``],[`suiCountry`,`seychelles`,`sui-flag`,``],[`suiCountry`,`sudan`,`sui-flag`,``],[`suiCountry`,`sweden`,`sui-flag`,``],[`suiCountry`,`singapore`,`sui-flag`,``],[`suiCountry`,`saint helena`,`sui-flag`,``],[`suiCountry`,`slovenia`,`sui-flag`,``],[`suiCountry`,`jan mayen`,`sui-flag`,``],[`suiCountry`,`slovakia`,`sui-flag`,``],[`suiCountry`,`sierra leone`,`sui-flag`,``],[`suiCountry`,`san marino`,`sui-flag`,``],[`suiCountry`,`senegal`,`sui-flag`,``],[`suiCountry`,`somalia`,`sui-flag`,``],[`suiCountry`,`suriname`,`sui-flag`,``],[`suiCountry`,`sao tome`,`sui-flag`,``],[`suiCountry`,`el salvador`,`sui-flag`,``],[`suiCountry`,`syria`,`sui-flag`,``],[`suiCountry`,`swaziland`,`sui-flag`,``],[`suiCountry`,`caicos islands`,`sui-flag`,``],[`suiCountry`,`chad`,`sui-flag`,``],[`suiCountry`,`french territories`,`sui-flag`,``],[`suiCountry`,`togo`,`sui-flag`,``],[`suiCountry`,`thailand`,`sui-flag`,``],[`suiCountry`,`tajikistan`,`sui-flag`,``],[`suiCountry`,`tokelau`,`sui-flag`,``],[`suiCountry`,`timorleste`,`sui-flag`,``],[`suiCountry`,`turkmenistan`,`sui-flag`,``],[`suiCountry`,`tunisia`,`sui-flag`,``],[`suiCountry`,`tonga`,`sui-flag`,``],[`suiCountry`,`turkey`,`sui-flag`,``],[`suiCountry`,`trinidad`,`sui-flag`,``],[`suiCountry`,`tuvalu`,`sui-flag`,``],[`suiCountry`,`taiwan`,`sui-flag`,``],[`suiCountry`,`tanzania`,`sui-flag`,``],[`suiCountry`,`ukraine`,`sui-flag`,``],[`suiCountry`,`uganda`,`sui-flag`,``],[`suiCountry`,`us minor islands`,`sui-flag`,``],[`suiCountry`,`united states`,`sui-flag`,``],[`suiCountry`,`uruguay`,`sui-flag`,``],[`suiCountry`,`uzbekistan`,`sui-flag`,``],[`suiCountry`,`vatican city`,`sui-flag`,``],[`suiCountry`,`saint vincent`,`sui-flag`,``],[`suiCountry`,`venezuela`,`sui-flag`,``],[`suiCountry`,`british virgin islands`,`sui-flag`,``],[`suiCountry`,`us virgin islands`,`sui-flag`,``],[`suiCountry`,`vietnam`,`sui-flag`,``],[`suiCountry`,`vanuatu`,`sui-flag`,``],[`suiCountry`,`wallis and futuna`,`sui-flag`,``],[`suiCountry`,`samoa`,`sui-flag`,``],[`suiCountry`,`yemen`,`sui-flag`,``],[`suiCountry`,`mayotte`,`sui-flag`,``],[`suiCountry`,`south africa`,`sui-flag`,``],[`suiCountry`,`zambia`,`sui-flag`,``],[`suiCountry`,`zimbabwe`,`sui-flag`,``],[`sui-header`,``,`suiDividing`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,Av,1992,1,`div`,1)(2,Bv,31,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,Ve,fi$1,U$1,J$1,Ys$1,li$1,oa],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var da=`<div sui-grid
+     suiCentered
+     suiWidth="three">
+  <div suiGridColumn>
+    <div sui-segment>
+      <doc-wireframe type="paragraph"></doc-wireframe>
+
+      <div sui-rail
+           suiLocation="left">
+        <div sui-segment>
+          Left Rail Content
+        </div>
+      </div>
+      <div sui-rail
+           suiLocation="right">
+        <div sui-segment>
+          Right Rail Content
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var ma=`<div sui-segment>
+  <div sui-grid suiCentered>
+    <div suiGridColumn suiWidth="four">
+      <doc-wireframe type="image"></doc-wireframe>
+    </div>
+  </div>
+  <div sui-rail
+       suiInternal
+       suiLocation="left">
+    <div sui-segment>
+      Left Rail Content
+    </div>
+  </div>
+  <div sui-rail
+       suiInternal
+       suiLocation="right">
+    <div sui-segment>
+      Right Rail Content
+    </div>
+  </div>
+</div>
+`;var ra=`<div sui-grid
+     suiCentered
+     suiWidth="three">
+  <div suiGridColumn>
+    <div sui-segment>
+      <doc-wireframe type="paragraph"></doc-wireframe>
+
+      <div sui-rail
+           suiDividing
+           suiLocation="left">
+        <div sui-segment>
+          Left Rail Content
+        </div>
+      </div>
+      <div sui-rail
+           suiDividing
+           suiLocation="right">
+        <div sui-segment>
+          Right Rail Content
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var ua=`<div sui-grid
+     suiCentered
+     suiWidth="three">
+  <div suiGridColumn>
+    <div sui-segment>
+      <doc-wireframe type="paragraph"></doc-wireframe>
+
+      <div sui-rail
+           suiAttached
+           suiLocation="left">
+        <div sui-segment>
+          Left Rail Content
+        </div>
+      </div>
+      <div sui-rail
+           suiAttached
+           suiLocation="right">
+        <div sui-segment>
+          Right Rail Content
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var pa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-rail-basic-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-grid`,``,`suiCentered`,``,`suiWidth`,`three`],[`suiGridColumn`,``],[`sui-segment`,``],[`type`,`paragraph`],[`sui-rail`,``,`suiLocation`,`left`],[`sui-rail`,``,`suiLocation`,`right`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),Hh$1(3,`doc-wireframe`,3),rs$1(4,`div`,4)(5,`div`,2),RC$1(6,` Left Rail Content `),Fu$1()(),rs$1(7,`div`,5)(8,`div`,2),RC$1(9,` Right Rail Content `),Fu$1()()()()())},dependencies:[Dr$1,mi$1,vi$1,Qe,ze$1],encapsulation:2,changeDetection:1})}}return n})();var ca=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-rail-internal-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-segment`,``],[`sui-grid`,``,`suiCentered`,``],[`suiGridColumn`,``,`suiWidth`,`four`],[`type`,`image`],[`sui-rail`,``,`suiInternal`,``,`suiLocation`,`left`],[`sui-rail`,``,`suiInternal`,``,`suiLocation`,`right`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),Hh$1(3,`doc-wireframe`,3),Fu$1()(),rs$1(4,`div`,4)(5,`div`,0),RC$1(6,` Left Rail Content `),Fu$1()(),rs$1(7,`div`,5)(8,`div`,0),RC$1(9,` Right Rail Content `),Fu$1()()())},dependencies:[Dr$1,mi$1,vi$1,Qe,ze$1],encapsulation:2,changeDetection:1})}}return n})();var va=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-rail-dividing-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-grid`,``,`suiCentered`,``,`suiWidth`,`three`],[`suiGridColumn`,``],[`sui-segment`,``],[`type`,`paragraph`],[`sui-rail`,``,`suiDividing`,``,`suiLocation`,`left`],[`sui-rail`,``,`suiDividing`,``,`suiLocation`,`right`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),Hh$1(3,`doc-wireframe`,3),rs$1(4,`div`,4)(5,`div`,2),RC$1(6,` Left Rail Content `),Fu$1()(),rs$1(7,`div`,5)(8,`div`,2),RC$1(9,` Right Rail Content `),Fu$1()()()()())},dependencies:[Dr$1,mi$1,vi$1,Qe,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Sa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-rail-attached-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-grid`,``,`suiCentered`,``,`suiWidth`,`three`],[`suiGridColumn`,``],[`sui-segment`,``],[`type`,`paragraph`],[`sui-rail`,``,`suiAttached`,``,`suiLocation`,`left`],[`sui-rail`,``,`suiAttached`,``,`suiLocation`,`right`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),Hh$1(3,`doc-wireframe`,3),rs$1(4,`div`,4)(5,`div`,2),RC$1(6,` Left Rail Content `),Fu$1()(),rs$1(7,`div`,5)(8,`div`,2),RC$1(9,` Right Rail Content `),Fu$1()()()()())},dependencies:[Dr$1,mi$1,vi$1,Qe,ze$1],encapsulation:2,changeDetection:1})}}return n})();function Rv(n,p){n&1&&Hh$1(0,`doc-rail-basic-example`)}function Gv(n,p){n&1&&Hh$1(0,`doc-rail-internal-example`)}function qv(n,p){n&1&&Hh$1(0,`doc-rail-dividing-example`)}function jv(n,p){n&1&&Hh$1(0,`doc-rail-attached-example`)}function Vv(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Rail`),Fu$1(),rs$1(6,`p`),RC$1(7,`A rail can be presented on the left or right side of a container`),Fu$1(),Lh(8,Rv,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3)(10,`h3`,4),RC$1(11,`Internal`),Fu$1(),rs$1(12,`p`),RC$1(13,`Internal rails sit inside the segment. Leave enough room for both rails and the content between them.`),Fu$1(),Lh(14,Gv,1,0,`ng-template`,5),Fu$1(),rs$1(15,`doc-code-sample`,3)(16,`h3`,4),RC$1(17,`Dividing`),Fu$1(),rs$1(18,`p`),RC$1(19,`A rail can create a division between itself and a container`),Fu$1(),Lh(20,qv,1,0,`ng-template`,5),Fu$1(),Hh$1(21,`br`),rs$1(22,`h2`,2),RC$1(23,`Variations`),Fu$1(),rs$1(24,`doc-code-sample`,3)(25,`h3`,4),RC$1(26,`Attached`),Fu$1(),rs$1(27,`p`),RC$1(28,`A rail can appear attached to the main viewport`),Fu$1(),Lh(29,jv,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetBasic),HD(6),Bh(`templateCode`,o.snippetInternal),HD(6),Bh(`templateCode`,o.snippetDividing),HD(9),Bh(`templateCode`,o.snippetAttached)}}function Ov(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-rail`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,6)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiLocation`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the rail location. Allowed values could be `),rs$1(22,`span`,7),RC$1(23,`'left'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,7),RC$1(26,`'right'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,7),RC$1(29,`null`),Fu$1()(),rs$1(30,`td`)(31,`div`,8),RC$1(32,` string`),Fu$1()(),rs$1(33,`td`)(34,`div`,9),RC$1(35,` null`),Fu$1()()(),rs$1(36,`tr`)(37,`td`),RC$1(38,`suiSize`),Fu$1(),rs$1(39,`td`),RC$1(40,`Set the rail size. Allowed values could be `),rs$1(41,`span`,7),RC$1(42,`'mini'`),Fu$1(),RC$1(43,` | `),rs$1(44,`span`,7),RC$1(45,`'tiny'`),Fu$1(),RC$1(46,` | `),rs$1(47,`span`,7),RC$1(48,`'small'`),Fu$1(),RC$1(49,` | `),rs$1(50,`span`,7),RC$1(51,`'medium'`),Fu$1(),RC$1(52,` | `),rs$1(53,`span`,7),RC$1(54,`'big'`),Fu$1(),RC$1(55,` | `),rs$1(56,`span`,7),RC$1(57,`'huge'`),Fu$1(),RC$1(58,` | `),rs$1(59,`span`,7),RC$1(60,`'massive'`),Fu$1(),RC$1(61,` | `),rs$1(62,`span`,7),RC$1(63,`null`),Fu$1()(),rs$1(64,`td`)(65,`div`,8),RC$1(66,` string`),Fu$1()(),rs$1(67,`td`)(68,`div`,9),RC$1(69,` null`),Fu$1()()(),rs$1(70,`tr`)(71,`td`),RC$1(72,`suiCloseness`),Fu$1(),rs$1(73,`td`),RC$1(74,`Set the rail closeness to the parent container. Allowed values could be `),rs$1(75,`span`,7),RC$1(76,`'close'`),Fu$1(),RC$1(77,` | `),rs$1(78,`span`,7),RC$1(79,`'very close'`),Fu$1(),RC$1(80,` | `),rs$1(81,`span`,7),RC$1(82,`null`),Fu$1()(),rs$1(83,`td`)(84,`div`,8),RC$1(85,` string`),Fu$1()(),rs$1(86,`td`)(87,`div`,9),RC$1(88,` null`),Fu$1()()(),rs$1(89,`tr`)(90,`td`),RC$1(91,`suiInternal`),Fu$1(),rs$1(92,`td`),RC$1(93,`Determine if the rail is internal `),Fu$1(),rs$1(94,`td`)(95,`div`,8),RC$1(96,`boolean`),Fu$1()(),rs$1(97,`td`)(98,`div`,9),RC$1(99,`false`),Fu$1()()(),rs$1(100,`tr`)(101,`td`),RC$1(102,`suiDividing`),Fu$1(),rs$1(103,`td`),RC$1(104,`Determine if the rail has a dividing line between it and it's container `),Fu$1(),rs$1(105,`td`)(106,`div`,8),RC$1(107,`boolean`),Fu$1()(),rs$1(108,`td`)(109,`div`,9),RC$1(110,`false`),Fu$1()()(),rs$1(111,`tr`)(112,`td`),RC$1(113,`suiAttached`),Fu$1(),rs$1(114,`td`),RC$1(115,`Determine if the rail should be attached to the container `),Fu$1(),rs$1(116,`td`)(117,`div`,8),RC$1(118,`boolean`),Fu$1()(),rs$1(119,`td`)(120,`div`,9),RC$1(121,`false`),Fu$1()()()()()())}var ga=(()=>{class n{constructor(o){this.snippetBasic=da,this.snippetInternal=ma,this.snippetDividing=ra,this.snippetAttached=ua,o.setTitle(`Rail | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-rail`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Rail`,`subHeader`,`A rail is used to show accompanying content outside the boundaries of the main view of a site`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,Vv,30,4,`div`,1)(2,Ov,122,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,pa,ca,va,Sa],styles:[`.container[_ngcontent-%COMP%]{min-height:300px;width:960px}`],changeDetection:1})}}return n})();var xa=`<div sui-steps>
+  <div sui-step>
+    Shipping
+  </div>
+</div>
+`;var ha=`<div sui-steps>
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+    </div>
+  </div>
+</div>
+`;var fa=`<div sui-steps
+     suiOrdered>
+  <div sui-step
+       suiCompleted>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiCompleted>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Ea=`<div sui-steps
+     suiVertical>
+  <div sui-step
+       suiCompleted>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiCompleted>
+    <i sui-icon
+       suiIconType="credit card"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="info"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Ca=`<div sui-steps>
+  <div sui-step>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+</div>
+`;var ba=`<div sui-steps>
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+</div>
+`;var ya=`<div sui-steps>
+  <a sui-step
+     suiActive>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </a>
+  <a sui-step>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </a>
+</div>
+`;var Da=`<div sui-steps>
+  <div sui-step
+       suiLink>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiLink>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+</div>
+`;var Ia=`<div sui-steps>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+</div>
+`;var _a=`<div sui-steps>
+  <div sui-step
+       suiCompleted>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+</div>
+`;var La=`<div sui-steps
+     suiOrdered>
+  <div sui-step
+       suiCompleted>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+</div>
+`;var Ta=`<div sui-steps>
+  <div sui-step
+       disabled>
+    Billing
+  </div>
+</div>
+`;var wa=`<div sui-steps
+     suiTabletStackable>
+  <div sui-step>
+    <i sui-icon
+       suiIconType="plane"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="dollar"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Ma=`<div sui-grid
+     suiWidth="two">
+  <div suiGridColumn>
+    <div sui-steps
+         suiFluid
+         suiVertical>
+      <div sui-step
+           suiCompleted>
+        <i sui-icon
+           suiIconType="truck"></i>
+        <div suiStepContent>
+          <div suiStepTitle>Shipping</div>
+          <div suiStepDescription>Choose your shipping options</div>
+        </div>
+      </div>
+      <div sui-step
+           suiActive>
+        <i sui-icon
+           suiIconType="dollar"></i>
+        <div suiStepContent>
+          <div suiStepTitle>Billing</div>
+          <div suiStepDescription>Enter billing information</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiGridColumn>
+    <p>The steps take up the entire column width</p>
+  </div>
+</div>
+`;var Aa=`<div sui-steps
+     suiUnstackable>
+  <div sui-step>
+    <i sui-icon
+       suiIconType="plane"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="dollar"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Ba=`<div sui-steps
+     suiWidth="three"
+     suiAttached="top attached">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+<div sui-segment
+     suiAttached="attached">
+  <doc-wireframe type="paragraph"></doc-wireframe>
+</div>
+<div sui-steps
+     suiWidth="three"
+     suiAttached="bottom attached">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Pa=`<div sui-steps
+     suiWidth="three">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+    </div>
+  </div>
+</div>
+`;var Fa=`<div sui-steps
+     suiWidth="two">
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+    </div>
+  </div>
+</div>
+`;var za=`<div sui-steps
+     suiSize="mini">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="dollar"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Ha=`<div sui-steps
+     suiSize="tiny">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="dollar"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var ka=`<div sui-steps
+     suiSize="small">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+      <div suiStepDescription>Choose your shipping options</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="dollar"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+      <div suiStepDescription>Enter billing information</div>
+    </div>
+  </div>
+  <div sui-step
+       disabled>
+    <i sui-icon
+       suiIconType="info circle"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Confirm Order</div>
+      <div suiStepDescription>Verify order details</div>
+    </div>
+  </div>
+</div>
+`;var Ra=`<div sui-steps
+     suiSize="large">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+    </div>
+  </div>
+</div>
+`;var Ga=`<div sui-steps
+     suiSize="big">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+    </div>
+  </div>
+</div>
+`;var qa=`<div sui-steps
+     suiSize="huge">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+    </div>
+  </div>
+</div>
+`;var ja=`<div sui-steps
+     suiSize="massive">
+  <div sui-step>
+    <i sui-icon
+       suiIconType="truck"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Shipping</div>
+    </div>
+  </div>
+  <div sui-step
+       suiActive>
+    <i sui-icon
+       suiIconType="payment"></i>
+    <div suiStepContent>
+      <div suiStepTitle>Billing</div>
+    </div>
+  </div>
+</div>
+`;var Z=(()=>{class n{get classes(){return`description`}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`suiStepDescription`,``]],hostVars:2,hostBindings:function(l,s){l&2&&wC$1(s.classes)},exportAs:[`suiStepDescription`]})}}return n})();var N=(()=>{class n{get classes(){return`content`}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`suiStepContent`,``]],hostVars:2,hostBindings:function(l,s){l&2&&wC$1(s.classes)},exportAs:[`suiStepContent`]})}}return n})();var U=(()=>{class n{get classes(){return`title`}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`suiStepTitle`,``]],hostVars:2,hostBindings:function(l,s){l&2&&wC$1(s.classes)},exportAs:[`suiStepTitle`]})}}return n})();var j=(()=>{class n extends Un$1{get classes(){return[`ui`,this.suiSize,this.suiWidth,this.suiAttached,J.getPropClass(this.suiOrdered,`ordered`),J.getPropClass(this.suiFluid,`fluid`),J.getPropClass(this.suiVertical,`vertical`),J.getPropClass(this.suiUnstackable,`unstackable`),J.getPropClass(this.suiTabletStackable,`tablet stackable`),`steps`].join(` `)}constructor(){let o=g(Ie);super(o),this.suiWidth=null,this.suiAttached=null,this.suiSize=null,this.suiOrdered=!1,this.suiVertical=!1,this.suiFluid=!1,this.suiUnstackable=!1,this.suiTabletStackable=!1}static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`sui-steps`,``]],inputs:{suiWidth:`suiWidth`,suiAttached:`suiAttached`,suiSize:`suiSize`,suiOrdered:`suiOrdered`,suiVertical:`suiVertical`,suiFluid:`suiFluid`,suiUnstackable:`suiUnstackable`,suiTabletStackable:`suiTabletStackable`},exportAs:[`suiSteps`],features:[uo$1]})}}return KT([ve()],n.prototype,`suiOrdered`,void 0),KT([ve()],n.prototype,`suiVertical`,void 0),KT([ve()],n.prototype,`suiFluid`,void 0),KT([ve()],n.prototype,`suiUnstackable`,void 0),KT([ve()],n.prototype,`suiTabletStackable`,void 0),n})();var V=(()=>{class n extends Un$1{constructor(){super(...arguments),this.suiActive=!1,this.disabled=!1,this.suiCompleted=!1,this.suiLink=!1}get classes(){return[J.getPropClass(this.suiActive,`active`),J.getPropClass(this.disabled,`disabled`),J.getPropClass(this.suiCompleted,`completed`),J.getPropClass(this.suiLink,`link`),`step`].join(` `)}static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`sui-step`,``]],inputs:{suiActive:`suiActive`,disabled:`disabled`,suiCompleted:`suiCompleted`,suiLink:`suiLink`},exportAs:[`suiStep`],features:[uo$1]})}}return KT([ve()],n.prototype,`suiActive`,void 0),KT([ve()],n.prototype,`disabled`,void 0),KT([ve()],n.prototype,`suiCompleted`,void 0),KT([ve()],n.prototype,`suiLink`,void 0),n})();var Va=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[rl$1]})}}return n})();var Oa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-single-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` Shipping `),Fu$1()())},dependencies:[V,j],encapsulation:2,changeDetection:1})}}return n})();var Na=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-set-example`]],standalone:!1,decls:20,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Ua=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-ordered-example`]],standalone:!1,decls:19,vars:0,consts:[[`sui-steps`,``,`suiOrdered`,``],[`sui-step`,``,`suiCompleted`,``],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),RC$1(4,`Shipping`),Fu$1(),rs$1(5,`div`,4),RC$1(6,`Choose your shipping options`),Fu$1()()(),rs$1(7,`div`,1)(8,`div`,2)(9,`div`,3),RC$1(10,`Billing`),Fu$1(),rs$1(11,`div`,4),RC$1(12,`Enter billing information`),Fu$1()()(),rs$1(13,`div`,5)(14,`div`,2)(15,`div`,3),RC$1(16,`Confirm Order`),Fu$1(),rs$1(17,`div`,4),RC$1(18,`Verify order details`),Fu$1()()()())},dependencies:[V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Wa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-vertical-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-steps`,``,`suiVertical`,``],[`sui-step`,``,`suiCompleted`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-icon`,``,`suiIconType`,`credit card`],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`info`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,1),Hh$1(9,`i`,6),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,7),Hh$1(16,`i`,8),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Qa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-description-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),RC$1(4,`Shipping`),Fu$1(),rs$1(5,`div`,4),RC$1(6,`Choose your shipping options`),Fu$1()()()())},dependencies:[V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Ya=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-icon-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Ja=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-link-example`]],standalone:!1,decls:14,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`a`,6)(9,`div`,3)(10,`div`,4),RC$1(11,`Billing`),Fu$1(),rs$1(12,`div`,5),RC$1(13,`Enter billing information`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Xa=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-link-alt-example`]],standalone:!1,decls:14,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``,`suiLink`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,1)(9,`div`,3)(10,`div`,4),RC$1(11,`Billing`),Fu$1(),rs$1(12,`div`,5),RC$1(13,`Enter billing information`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Ka=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-active-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Billing`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Enter billing information`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var $a=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-completed-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``,`suiCompleted`,``],[`sui-icon`,``,`suiIconType`,`payment`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Billing`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Enter billing information`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var Za=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-completed-alt-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-steps`,``,`suiOrdered`,``],[`sui-step`,``,`suiCompleted`,``],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),RC$1(4,`Billing`),Fu$1(),rs$1(5,`div`,4),RC$1(6,`Enter billing information`),Fu$1()()()())},dependencies:[V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var el=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-disabled-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-steps`,``],[`sui-step`,``,`disabled`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` Billing `),Fu$1()())},dependencies:[V,j],encapsulation:2,changeDetection:1})}}return n})();var tl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-stackable-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-steps`,``,`suiTabletStackable`,``],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`plane`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`dollar`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info circle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Billing`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Enter billing information`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var il=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-fluid-example`]],standalone:!1,decls:20,vars:0,consts:[[`sui-grid`,``,`suiWidth`,`two`],[`suiGridColumn`,``],[`sui-steps`,``,`suiFluid`,``,`suiVertical`,``],[`sui-step`,``,`suiCompleted`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`dollar`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),Hh$1(4,`i`,4),rs$1(5,`div`,5)(6,`div`,6),RC$1(7,`Shipping`),Fu$1(),rs$1(8,`div`,7),RC$1(9,`Choose your shipping options`),Fu$1()()(),rs$1(10,`div`,8),Hh$1(11,`i`,9),rs$1(12,`div`,5)(13,`div`,6),RC$1(14,`Billing`),Fu$1(),rs$1(15,`div`,7),RC$1(16,`Enter billing information`),Fu$1()()()()(),rs$1(17,`div`,1)(18,`p`),RC$1(19,`The steps take up the entire column width`),Fu$1()()())},dependencies:[we,mi$1,vi$1,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var nl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-unstackable-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-steps`,``,`suiUnstackable`,``],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`plane`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`dollar`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info circle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var al=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-attached-example`]],standalone:!1,decls:46,vars:0,consts:[[`sui-steps`,``,`suiWidth`,`three`,`suiAttached`,`top attached`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info circle`],[`sui-segment`,``,`suiAttached`,`attached`],[`type`,`paragraph`],[`sui-steps`,``,`suiWidth`,`three`,`suiAttached`,`bottom attached`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()(),rs$1(22,`div`,10),Hh$1(23,`doc-wireframe`,11),Fu$1(),rs$1(24,`div`,12)(25,`div`,1),Hh$1(26,`i`,2),rs$1(27,`div`,3)(28,`div`,4),RC$1(29,`Shipping`),Fu$1(),rs$1(30,`div`,5),RC$1(31,`Choose your shipping options`),Fu$1()()(),rs$1(32,`div`,6),Hh$1(33,`i`,7),rs$1(34,`div`,3)(35,`div`,4),RC$1(36,`Billing`),Fu$1(),rs$1(37,`div`,5),RC$1(38,`Enter billing information`),Fu$1()()(),rs$1(39,`div`,8),Hh$1(40,`i`,9),rs$1(41,`div`,3)(42,`div`,4),RC$1(43,`Confirm Order`),Fu$1(),rs$1(44,`div`,5),RC$1(45,`Verify order details`),Fu$1()()()())},dependencies:[Dr$1,we,V,j,U,N,Z,ze$1],encapsulation:2,changeDetection:1})}}return n})();var ll=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-evenly-divided-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-steps`,``,`suiWidth`,`three`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1()()(),rs$1(6,`div`,5),Hh$1(7,`i`,6),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Billing`),Fu$1()()(),rs$1(11,`div`,7),Hh$1(12,`i`,8),rs$1(13,`div`,3)(14,`div`,4),RC$1(15,`Confirm Order`),Fu$1()()()())},dependencies:[we,V,j,U,N],encapsulation:2,changeDetection:1})}}return n})();var ol=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-evenly-divided-alt-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-steps`,``,`suiWidth`,`two`],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`],[`suiStepContent`,``],[`suiStepTitle`,``],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Billing`),Fu$1()()(),rs$1(6,`div`,5),Hh$1(7,`i`,6),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Confirm Order`),Fu$1()()()())},dependencies:[we,V,j,U,N],encapsulation:2,changeDetection:1})}}return n})();var sl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-mini-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-steps`,``,`suiSize`,`mini`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`dollar`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info circle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var dl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-tiny-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-steps`,``,`suiSize`,`tiny`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`dollar`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info circle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var ml=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-small-example`]],standalone:!1,decls:22,vars:0,consts:[[`sui-steps`,``,`suiSize`,`small`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`suiStepDescription`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`dollar`],[`sui-step`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`info circle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1(),rs$1(6,`div`,5),RC$1(7,`Choose your shipping options`),Fu$1()()(),rs$1(8,`div`,6),Hh$1(9,`i`,7),rs$1(10,`div`,3)(11,`div`,4),RC$1(12,`Billing`),Fu$1(),rs$1(13,`div`,5),RC$1(14,`Enter billing information`),Fu$1()()(),rs$1(15,`div`,8),Hh$1(16,`i`,9),rs$1(17,`div`,3)(18,`div`,4),RC$1(19,`Confirm Order`),Fu$1(),rs$1(20,`div`,5),RC$1(21,`Verify order details`),Fu$1()()()())},dependencies:[we,V,j,U,N,Z],encapsulation:2,changeDetection:1})}}return n})();var rl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-large-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-steps`,``,`suiSize`,`large`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1()()(),rs$1(6,`div`,5),Hh$1(7,`i`,6),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Billing`),Fu$1()()()())},dependencies:[we,V,j,U,N],encapsulation:2,changeDetection:1})}}return n})();var ul=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-big-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-steps`,``,`suiSize`,`big`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1()()(),rs$1(6,`div`,5),Hh$1(7,`i`,6),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Billing`),Fu$1()()()())},dependencies:[we,V,j,U,N],encapsulation:2,changeDetection:1})}}return n})();var pl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-huge-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-steps`,``,`suiSize`,`huge`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1()()(),rs$1(6,`div`,5),Hh$1(7,`i`,6),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Billing`),Fu$1()()()())},dependencies:[we,V,j,U,N],encapsulation:2,changeDetection:1})}}return n})();var cl=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-step-size-massive-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-steps`,``,`suiSize`,`massive`],[`sui-step`,``],[`sui-icon`,``,`suiIconType`,`truck`],[`suiStepContent`,``],[`suiStepTitle`,``],[`sui-step`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`payment`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Shipping`),Fu$1()()(),rs$1(6,`div`,5),Hh$1(7,`i`,6),rs$1(8,`div`,3)(9,`div`,4),RC$1(10,`Billing`),Fu$1()()()())},dependencies:[we,V,j,U,N],encapsulation:2,changeDetection:1})}}return n})();function xS(n,p){n&1&&Hh$1(0,`doc-step-single-example`)}function hS(n,p){n&1&&Hh$1(0,`doc-step-set-example`)}function fS(n,p){n&1&&Hh$1(0,`doc-step-ordered-example`)}function ES(n,p){n&1&&Hh$1(0,`doc-step-vertical-example`)}function CS(n,p){n&1&&Hh$1(0,`doc-step-description-example`)}function bS(n,p){n&1&&Hh$1(0,`doc-step-icon-example`)}function yS(n,p){n&1&&Hh$1(0,`doc-step-link-example`)}function DS(n,p){n&1&&Hh$1(0,`doc-step-link-alt-example`)}function IS(n,p){n&1&&Hh$1(0,`doc-step-active-example`)}function _S(n,p){n&1&&Hh$1(0,`doc-step-completed-example`)}function LS(n,p){n&1&&Hh$1(0,`doc-step-completed-alt-example`)}function TS(n,p){n&1&&Hh$1(0,`doc-step-disabled-example`)}function wS(n,p){n&1&&Hh$1(0,`doc-step-stackable-example`)}function MS(n,p){n&1&&Hh$1(0,`doc-step-fluid-example`)}function AS(n,p){n&1&&Hh$1(0,`doc-step-unstackable-example`)}function BS(n,p){n&1&&Hh$1(0,`doc-step-attached-example`)}function PS(n,p){n&1&&Hh$1(0,`doc-step-evenly-divided-example`)}function FS(n,p){n&1&&Hh$1(0,`doc-step-evenly-divided-alt-example`)}function zS(n,p){n&1&&Hh$1(0,`doc-step-size-mini-example`)}function HS(n,p){n&1&&Hh$1(0,`doc-step-size-tiny-example`)}function kS(n,p){n&1&&Hh$1(0,`doc-step-size-small-example`)}function RS(n,p){n&1&&Hh$1(0,`doc-step-size-large-example`)}function GS(n,p){n&1&&Hh$1(0,`doc-step-size-big-example`)}function qS(n,p){n&1&&Hh$1(0,`doc-step-size-huge-example`)}function jS(n,p){n&1&&Hh$1(0,`doc-step-size-massive-example`)}function VS(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Step`),Fu$1(),rs$1(6,`p`),RC$1(7,`A single step`),Fu$1(),Lh(8,xS,1,0,`ng-template`,5),Fu$1(),Hh$1(9,`br`),rs$1(10,`h2`,2),RC$1(11,`Groups`),Fu$1(),rs$1(12,`doc-code-sample`,3)(13,`h3`,4),RC$1(14,`Steps`),Fu$1(),rs$1(15,`p`),RC$1(16,`A set of steps`),Fu$1(),Hh$1(17,`br`),rs$1(18,`div`,6),Hh$1(19,`i`,7),rs$1(20,`div`,8)(21,`h3`,9),RC$1(22,`Responsive Element`),Fu$1(),rs$1(23,`p`),RC$1(24,`Steps will automatically stack on mobile. To make steps automatically stack for tablet use the `),rs$1(25,`code`),RC$1(26,`tablet stackable`),Fu$1(),RC$1(27,` variation.`),Fu$1()()(),Lh(28,hS,1,0,`ng-template`,5),Fu$1(),rs$1(29,`doc-code-sample`,3)(30,`h3`,4),RC$1(31,`Ordered`),Fu$1(),rs$1(32,`p`),RC$1(33,`A step can show a ordered sequence of steps`),Fu$1(),Lh(34,fS,1,0,`ng-template`,5),Fu$1(),rs$1(35,`doc-code-sample`,3)(36,`h3`,4),RC$1(37,`Vertical`),Fu$1(),rs$1(38,`p`),RC$1(39,`A step can be displayed stacked vertically`),Fu$1(),Lh(40,ES,1,0,`ng-template`,5),Fu$1(),Hh$1(41,`br`),rs$1(42,`h2`,2),RC$1(43,`Content`),Fu$1(),rs$1(44,`doc-code-sample`,3)(45,`h3`,4),RC$1(46,`Description`),Fu$1(),rs$1(47,`p`),RC$1(48,`A step can contain a description`),Fu$1(),Lh(49,CS,1,0,`ng-template`,5),Fu$1(),rs$1(50,`doc-code-sample`,3)(51,`h3`,4),RC$1(52,`Icon`),Fu$1(),rs$1(53,`p`),RC$1(54,`A step can contain an icon`),Fu$1(),Lh(55,bS,1,0,`ng-template`,5),Fu$1(),rs$1(56,`doc-code-sample`,3)(57,`h3`,4),RC$1(58,`Link`),Fu$1(),rs$1(59,`p`),RC$1(60,`A step can link`),Fu$1(),Lh(61,yS,1,0,`ng-template`,5),Fu$1(),rs$1(62,`doc-code-sample`,3),Lh(63,DS,1,0,`ng-template`,5),Fu$1(),Hh$1(64,`br`),rs$1(65,`h2`,2),RC$1(66,`States`),Fu$1(),rs$1(67,`doc-code-sample`,3)(68,`h3`,4),RC$1(69,`Active`),Fu$1(),rs$1(70,`p`),RC$1(71,`A step can be highlighted as active`),Fu$1(),Lh(72,IS,1,0,`ng-template`,5),Fu$1(),rs$1(73,`doc-code-sample`,3)(74,`h3`,4),RC$1(75,`Completed`),Fu$1(),rs$1(76,`p`),RC$1(77,`A step can show that a user has completed it`),Fu$1(),Lh(78,_S,1,0,`ng-template`,5),Fu$1(),rs$1(79,`doc-code-sample`,3),Lh(80,LS,1,0,`ng-template`,5),Fu$1(),rs$1(81,`doc-code-sample`,3)(82,`h3`,4),RC$1(83,`Disabled`),Fu$1(),rs$1(84,`p`),RC$1(85,`A step can show that it cannot be selected`),Fu$1(),Lh(86,TS,1,0,`ng-template`,5),Fu$1(),Hh$1(87,`br`),rs$1(88,`h2`,2),RC$1(89,`Variations`),Fu$1(),rs$1(90,`doc-code-sample`,3)(91,`h3`,4),RC$1(92,`Stackable`),Fu$1(),rs$1(93,`p`),RC$1(94,`A step can stack vertically only on smaller screens`),Fu$1(),Lh(95,wS,1,0,`ng-template`,5),Fu$1(),rs$1(96,`doc-code-sample`,3)(97,`h3`,4),RC$1(98,`Fluid`),Fu$1(),rs$1(99,`p`),RC$1(100,`A fluid step takes up the width of its container`),Fu$1(),Lh(101,MS,1,0,`ng-template`,5),Fu$1(),rs$1(102,`doc-code-sample`,3)(103,`h3`,4),RC$1(104,`Unstackable`),Fu$1(),rs$1(105,`p`),RC$1(106,`A step can prevent itself from stacking on mobile`),Fu$1(),Lh(107,AS,1,0,`ng-template`,5),Fu$1(),rs$1(108,`doc-code-sample`,3)(109,`h3`,4),RC$1(110,`Attached`),Fu$1(),rs$1(111,`p`),RC$1(112,`Steps can be attached to other elements`),Fu$1(),Lh(113,BS,1,0,`ng-template`,5),Fu$1(),rs$1(114,`doc-code-sample`,3)(115,`h3`,4),RC$1(116,`Evenly Divided`),Fu$1(),rs$1(117,`p`),RC$1(118,`Steps can be divided evenly inside their parent`),Fu$1(),Lh(119,PS,1,0,`ng-template`,5),Fu$1(),rs$1(120,`doc-code-sample`,3),Lh(121,FS,1,0,`ng-template`,5),Fu$1(),rs$1(122,`doc-code-sample`,3)(123,`h3`,4),RC$1(124,`Size`),Fu$1(),rs$1(125,`p`),RC$1(126,`Steps can have different sizes`),Fu$1(),Lh(127,zS,1,0,`ng-template`,5),Fu$1(),rs$1(128,`doc-code-sample`,3),Lh(129,HS,1,0,`ng-template`,5),Fu$1(),rs$1(130,`doc-code-sample`,3),Lh(131,kS,1,0,`ng-template`,5),Fu$1(),rs$1(132,`doc-code-sample`,3),Lh(133,RS,1,0,`ng-template`,5),Fu$1(),rs$1(134,`doc-code-sample`,3),Lh(135,GS,1,0,`ng-template`,5),Fu$1(),rs$1(136,`doc-code-sample`,3),Lh(137,qS,1,0,`ng-template`,5),Fu$1(),rs$1(138,`doc-code-sample`,3),Lh(139,jS,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetSingle),HD(9),Bh(`templateCode`,o.snippetSet),HD(17),Bh(`templateCode`,o.snippetOrdered),HD(6),Bh(`templateCode`,o.snippetVertical),HD(9),Bh(`templateCode`,o.snippetDescription),HD(6),Bh(`templateCode`,o.snippetIcon),HD(6),Bh(`templateCode`,o.snippetLink),HD(6),Bh(`templateCode`,o.snippetLinkAlt),HD(5),Bh(`templateCode`,o.snippetActive),HD(6),Bh(`templateCode`,o.snippetCompleted),HD(6),Bh(`templateCode`,o.snippetCompletedAlt),HD(2),Bh(`templateCode`,o.snippetDisabled),HD(9),Bh(`templateCode`,o.snippetStackable),HD(6),Bh(`templateCode`,o.snippetFluid),HD(6),Bh(`templateCode`,o.snippetUnstackable),HD(6),Bh(`templateCode`,o.snippetAttached),HD(6),Bh(`templateCode`,o.snippetEvenlyDivided),HD(6),Bh(`templateCode`,o.snippetEvenlyDividedAlt),HD(2),Bh(`templateCode`,o.snippetSizeMini),HD(6),Bh(`templateCode`,o.snippetSizeTiny),HD(2),Bh(`templateCode`,o.snippetSizeSmall),HD(2),Bh(`templateCode`,o.snippetSizeLarge),HD(2),Bh(`templateCode`,o.snippetSizeBig),HD(2),Bh(`templateCode`,o.snippetSizeHuge),HD(2),Bh(`templateCode`,o.snippetSizeMassive)}}function OS(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-step`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,10)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiActive`),Fu$1(),rs$1(20,`td`),RC$1(21,`Determine if the step is active `),Fu$1(),rs$1(22,`td`)(23,`div`,11),RC$1(24,`boolean`),Fu$1()(),rs$1(25,`td`)(26,`div`,12),RC$1(27,`false`),Fu$1()()(),rs$1(28,`tr`)(29,`td`),RC$1(30,`disabled`),Fu$1(),rs$1(31,`td`),RC$1(32,`Determine if the step is disabled `),Fu$1(),rs$1(33,`td`)(34,`div`,11),RC$1(35,`boolean`),Fu$1()(),rs$1(36,`td`)(37,`div`,12),RC$1(38,`false`),Fu$1()()(),rs$1(39,`tr`)(40,`td`),RC$1(41,`suiCompleted`),Fu$1(),rs$1(42,`td`),RC$1(43,`Determine if the step is completed `),Fu$1(),rs$1(44,`td`)(45,`div`,11),RC$1(46,`boolean`),Fu$1()(),rs$1(47,`td`)(48,`div`,12),RC$1(49,`false`),Fu$1()()(),rs$1(50,`tr`)(51,`td`),RC$1(52,`suiLink`),Fu$1(),rs$1(53,`td`),RC$1(54,`Determine if the step is a link `),Fu$1(),rs$1(55,`td`)(56,`div`,11),RC$1(57,`boolean`),Fu$1()(),rs$1(58,`td`)(59,`div`,12),RC$1(60,`false`),Fu$1()()()()(),Hh$1(61,`br`),rs$1(62,`h2`,2),RC$1(63,`sui-steps`),Fu$1(),rs$1(64,`h4`,4),RC$1(65,`Properties`),Fu$1(),rs$1(66,`table`,10)(67,`thead`)(68,`tr`)(69,`th`),RC$1(70,`Property`),Fu$1(),rs$1(71,`th`),RC$1(72,`Description`),Fu$1(),rs$1(73,`th`),RC$1(74,`Type`),Fu$1(),rs$1(75,`th`),RC$1(76,`Default`),Fu$1()()(),rs$1(77,`tbody`)(78,`tr`)(79,`td`),RC$1(80,`suiWidth`),Fu$1(),rs$1(81,`td`),RC$1(82,`Set the steps content width. Allowed values could be `),rs$1(83,`span`,13),RC$1(84,`one`),Fu$1(),RC$1(85,` | `),rs$1(86,`span`,13),RC$1(87,`two`),Fu$1(),RC$1(88,` | `),rs$1(89,`span`,13),RC$1(90,`three`),Fu$1(),RC$1(91,` | `),rs$1(92,`span`,13),RC$1(93,`four`),Fu$1(),RC$1(94,` | `),rs$1(95,`span`,13),RC$1(96,`five`),Fu$1(),RC$1(97,` | `),rs$1(98,`span`,13),RC$1(99,`six`),Fu$1(),RC$1(100,` | `),rs$1(101,`span`,13),RC$1(102,`seven`),Fu$1(),RC$1(103,` | `),rs$1(104,`span`,13),RC$1(105,`eight`),Fu$1(),RC$1(106,` | `),rs$1(107,`span`,13),RC$1(108,`nine`),Fu$1(),RC$1(109,` | `),rs$1(110,`span`,13),RC$1(111,`ten`),Fu$1(),RC$1(112,` | `),rs$1(113,`span`,13),RC$1(114,`eleven`),Fu$1(),RC$1(115,` | `),rs$1(116,`span`,13),RC$1(117,`twelve`),Fu$1(),RC$1(118,` | `),rs$1(119,`span`,13),RC$1(120,`thirteen`),Fu$1(),RC$1(121,` | `),rs$1(122,`span`,13),RC$1(123,`fourteen`),Fu$1(),RC$1(124,`| `),rs$1(125,`span`,13),RC$1(126,`fifteen`),Fu$1(),RC$1(127,` | `),rs$1(128,`span`,13),RC$1(129,`sixteen`),Fu$1(),RC$1(130,` | `),rs$1(131,`span`,13),RC$1(132,`null`),Fu$1()(),rs$1(133,`td`)(134,`div`,11),RC$1(135,` string`),Fu$1()(),rs$1(136,`td`)(137,`div`,12),RC$1(138,` null`),Fu$1()()(),rs$1(139,`tr`)(140,`td`),RC$1(141,`suiAttached`),Fu$1(),rs$1(142,`td`),RC$1(143,`Set the steps attachment position. Allowed values could be `),rs$1(144,`span`,13),RC$1(145,`top attached`),Fu$1(),RC$1(146,` | `),rs$1(147,`span`,13),RC$1(148,`bottom attached`),Fu$1(),RC$1(149,` | `),rs$1(150,`span`,13),RC$1(151,`null`),Fu$1()(),rs$1(152,`td`)(153,`div`,11),RC$1(154,` string`),Fu$1()(),rs$1(155,`td`)(156,`div`,12),RC$1(157,` null`),Fu$1()()(),rs$1(158,`tr`)(159,`td`),RC$1(160,`suiSize`),Fu$1(),rs$1(161,`td`),RC$1(162,`Set the steps size. Allowed values could be `),rs$1(163,`span`,13),RC$1(164,`mini`),Fu$1(),RC$1(165,` | `),rs$1(166,`span`,13),RC$1(167,`tiny`),Fu$1(),RC$1(168,` | `),rs$1(169,`span`,13),RC$1(170,`small`),Fu$1(),RC$1(171,` | `),rs$1(172,`span`,13),RC$1(173,`medium`),Fu$1(),RC$1(174,` | `),rs$1(175,`span`,13),RC$1(176,`big`),Fu$1(),RC$1(177,` | `),rs$1(178,`span`,13),RC$1(179,`huge`),Fu$1(),RC$1(180,` | `),rs$1(181,`span`,13),RC$1(182,`massive`),Fu$1(),RC$1(183,` | `),rs$1(184,`span`,13),RC$1(185,`null`),Fu$1()(),rs$1(186,`td`)(187,`div`,11),RC$1(188,` string`),Fu$1()(),rs$1(189,`td`)(190,`div`,12),RC$1(191,` null`),Fu$1()()(),rs$1(192,`tr`)(193,`td`),RC$1(194,`suiOrdered`),Fu$1(),rs$1(195,`td`),RC$1(196,`Determine if the steps are ordered `),Fu$1(),rs$1(197,`td`)(198,`div`,11),RC$1(199,`boolean`),Fu$1()(),rs$1(200,`td`)(201,`div`,12),RC$1(202,`false`),Fu$1()()(),rs$1(203,`tr`)(204,`td`),RC$1(205,`suiVertical`),Fu$1(),rs$1(206,`td`),RC$1(207,`Determine if the steps are vertical `),Fu$1(),rs$1(208,`td`)(209,`div`,11),RC$1(210,`boolean`),Fu$1()(),rs$1(211,`td`)(212,`div`,12),RC$1(213,`false`),Fu$1()()(),rs$1(214,`tr`)(215,`td`),RC$1(216,`suiFluid`),Fu$1(),rs$1(217,`td`),RC$1(218,`Determine if the steps are fluid `),Fu$1(),rs$1(219,`td`)(220,`div`,11),RC$1(221,`boolean`),Fu$1()(),rs$1(222,`td`)(223,`div`,12),RC$1(224,`false`),Fu$1()()(),rs$1(225,`tr`)(226,`td`),RC$1(227,`suiUnstackable`),Fu$1(),rs$1(228,`td`),RC$1(229,`Determine if the steps are unstackable `),Fu$1(),rs$1(230,`td`)(231,`div`,11),RC$1(232,`boolean`),Fu$1()(),rs$1(233,`td`)(234,`div`,12),RC$1(235,`false`),Fu$1()()(),rs$1(236,`tr`)(237,`td`),RC$1(238,`suiTabletStackable`),Fu$1(),rs$1(239,`td`),RC$1(240,`Determine if the steps are tablet stackable `),Fu$1(),rs$1(241,`td`)(242,`div`,11),RC$1(243,`boolean`),Fu$1()(),rs$1(244,`td`)(245,`div`,12),RC$1(246,`false`),Fu$1()()()()(),Hh$1(247,`br`),rs$1(248,`h2`,2),RC$1(249,`suiStepContent`),Fu$1(),rs$1(250,`h4`,4),RC$1(251,`Properties`),Fu$1(),rs$1(252,`table`,10)(253,`thead`)(254,`tr`)(255,`th`),RC$1(256,`Property`),Fu$1(),rs$1(257,`th`),RC$1(258,`Description`),Fu$1(),rs$1(259,`th`),RC$1(260,`Type`),Fu$1(),rs$1(261,`th`),RC$1(262,`Default`),Fu$1()()(),Hh$1(263,`tbody`),rs$1(264,`tfoot`,14)(265,`tr`)(266,`th`,15)(267,`div`,16),RC$1(268,`No properties for this directive`),Fu$1()()()()(),Hh$1(269,`br`),rs$1(270,`h2`,2),RC$1(271,`suiStepTitle`),Fu$1(),rs$1(272,`h4`,4),RC$1(273,`Properties`),Fu$1(),rs$1(274,`table`,10)(275,`thead`)(276,`tr`)(277,`th`),RC$1(278,`Property`),Fu$1(),rs$1(279,`th`),RC$1(280,`Description`),Fu$1(),rs$1(281,`th`),RC$1(282,`Type`),Fu$1(),rs$1(283,`th`),RC$1(284,`Default`),Fu$1()()(),Hh$1(285,`tbody`),rs$1(286,`tfoot`,14)(287,`tr`)(288,`th`,15)(289,`div`,16),RC$1(290,`No properties for this directive`),Fu$1()()()()(),Hh$1(291,`br`),rs$1(292,`h2`,2),RC$1(293,`suiStepDescription`),Fu$1(),rs$1(294,`h4`,4),RC$1(295,`Properties`),Fu$1(),rs$1(296,`table`,10)(297,`thead`)(298,`tr`)(299,`th`),RC$1(300,`Property`),Fu$1(),rs$1(301,`th`),RC$1(302,`Description`),Fu$1(),rs$1(303,`th`),RC$1(304,`Type`),Fu$1(),rs$1(305,`th`),RC$1(306,`Default`),Fu$1()()(),Hh$1(307,`tbody`),rs$1(308,`tfoot`,14)(309,`tr`)(310,`th`,15)(311,`div`,16),RC$1(312,`No properties for this directive`),Fu$1()()()()()())}var vl=(()=>{class n{constructor(o){this.snippetSingle=xa,this.snippetSet=ha,this.snippetOrdered=fa,this.snippetVertical=Ea,this.snippetDescription=Ca,this.snippetIcon=ba,this.snippetLink=ya,this.snippetLinkAlt=Da,this.snippetActive=Ia,this.snippetCompleted=_a,this.snippetCompletedAlt=La,this.snippetDisabled=Ta,this.snippetStackable=wa,this.snippetFluid=Ma,this.snippetUnstackable=Aa,this.snippetAttached=Ba,this.snippetEvenlyDivided=Pa,this.snippetEvenlyDividedAlt=Fa,this.snippetSizeMini=za,this.snippetSizeTiny=Ha,this.snippetSizeSmall=ka,this.snippetSizeLarge=Ra,this.snippetSizeBig=Ga,this.snippetSizeHuge=qa,this.snippetSizeMassive=ja,o.setTitle(`Step | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-steps`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Step`,`subHeader`,`A step shows the completion status of an activity in a series of activities`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``,`suiIcon`,``,`suiState`,`positive`,1,`ignored`],[`sui-icon`,``,`suiIconType`,`mobile`],[`suiMessageContent`,``],[`suiMessageHeader`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`],[`sui-label`,``],[1,`full-width`],[`colspan`,`4`],[2,`text-align`,`center`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,VS,140,25,`div`,1)(2,OS,313,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,we,fi$1,U$1,Ys$1,li$1,ri$1,ai$1,Oa,Na,Ua,Wa,Qa,Ya,Ja,Xa,Ka,$a,Za,el,tl,il,nl,al,ll,ol,sl,dl,ml,rl,ul,pl,cl],encapsulation:2,changeDetection:1})}}return n})();var Sl=`<div sui-input>
+  <input type="text" placeholder="Search..."/>
+</div>
+`;var gl=`<div sui-input
+     suiFocus>
+  <input type="text" placeholder="Search..."/>
+</div>
+`;var xl=`<div sui-input
+     suiLoading
+     suiIcon="left icon">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon
+     suiIconType="search"></i>
+</div>
+`;var hl=`<div sui-input
+     suiLoading
+     suiIcon="icon">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon
+     suiIconType="search"></i>
+</div>
+`;var fl=`<div sui-input
+     disabled>
+  <input type="text" placeholder="Search..."/>
+</div>
+`;var El=`<div sui-input
+     disabled
+     suiIcon="icon">
+  <i sui-icon
+     suiIconType="search"></i>
+  <input type="text" placeholder="Search..."/>
+</div>
+`;var Cl=`<div sui-input>
+  <input disabled type="text" placeholder="Search..."/>
+</div>
+`;var bl=`<div sui-input
+     suiError>
+  <input type="text" placeholder="Search..."/>
+</div>
+`;var yl=`<div sui-input
+     suiIcon="icon">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon
+     suiIconType="search"></i>
+</div>
+`;var Dl=`<div sui-input
+     suiIcon="left icon">
+  <input type="text" placeholder="Search users..."/>
+  <i sui-icon
+     suiIconType="users"></i>
+</div>
+`;var Il=`<div sui-input
+     suiIcon="icon">
+  <input type="text" placeholder="Search users..."/>
+  <i sui-icon
+     suiIconType="circular search link"></i>
+</div>
+`;var _l=`<div sui-input
+     suiIcon="icon">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon
+     suiInverted
+     suiIconType="circular search link"></i>
+</div>
+`;var Ll=`<div sui-input
+     suiLabeled="labeled">
+  <div sui-label>
+    http://
+  </div>
+  <input type="text" placeholder="mysite.com"/>
+</div>
+`;var Tl=`<div sui-input
+     suiLabeled="right labeled">
+  <input type="text" placeholder="Find domain"/>
+  <div sui-label
+       sui-dropdown>
+    <div class="text">.com</div>
+    <i sui-icon
+       suiIconType="dropdown"></i>
+    <div suiDropdownMenu>
+      <div suiDropdownMenuItem>.com</div>
+      <div suiDropdownMenuItem>.net</div>
+      <div suiDropdownMenuItem>.org</div>
+    </div>
+  </div>
+</div>
+`;var wl=`<div sui-input
+     suiLabeled="right labeled">
+  <input type="text" placeholder="Enter weight.."/>
+  <div sui-label
+       suiBasic>
+    kg
+  </div>
+</div>
+`;var Ml=`<div sui-input
+     suiLabeled="right labeled">
+  <label sui-label
+         for="amount">
+    $
+  </label>
+  <input id="amount" type="text" placeholder="Amount"/>
+  <div sui-label
+       suiBasic>
+    .00
+  </div>
+</div>
+`;var Al=`<div sui-input
+     suiIcon="left icon"
+     suiLabeled="right labeled">
+  <i sui-icon
+     suiIconType="tags"></i>
+  <input type="text" placeholder="Enter tags"/>
+  <div sui-label
+       suiTag>
+    Add Tag
+  </div>
+</div>
+`;var Bl=`<div sui-input
+     suiLabeled="left corner labeled">
+  <input type="text" placeholder="Search..."/>
+  <div sui-label
+       suiCorner="left">
+    <i sui-icon
+       suiIconType="asterisk"></i>
+  </div>
+</div>
+`;var Pl=`<div sui-input
+     suiLabeled="corner labeled">
+  <input type="text" placeholder="Search..."/>
+  <div sui-label
+       suiCorner="left">
+    <i sui-icon
+       suiIconType="asterisk"></i>
+  </div>
+</div>
+`;var Fl=`<div sui-input
+     suiAction="action">
+  <input type="text" placeholder="Search..."/>
+  <button sui-button>Search</button>
+</div>
+`;var zl=`<div sui-input
+     suiAction="left action">
+  <button sui-button
+          suiIcon
+          suiColour="teal"
+          suiLabeled="labeled">
+    <i sui-icon
+       suiIconType="cart"></i>
+    Checkout
+  </button>
+  <input type="text" value="$52.03"/>
+</div>
+`;var Hl=`<div sui-input
+     suiIcon="left icon"
+     suiAction="right action">
+  <i sui-icon
+     suiIconType="search"></i>
+  <input type="text" placeholder="Search..."/>
+  <div sui-button
+       suiBasic
+       sui-dropdown
+       suiFloating>
+    <div class="text">This Page</div>
+    <i sui-icon
+       suiIconType="dropdown"></i>
+    <div suiDropdownMenu>
+      <div suiDropdownMenuItem>This Organization</div>
+      <div suiDropdownMenuItem>Entire Site</div>
+    </div>
+  </div>
+</div>
+`;var kl=`<div sui-input
+     suiAction="action">
+  <input type="text" placeholder="Search..."/>
+  <sui-select
+      suiCompact
+      suiPlaceholder="All"
+      [suiOptions]="options"
+      [(ngModel)]="selectedOption">
+  </sui-select>
+  <div sui-button>
+    Search
+  </div>
+</div>
+`;var Rl=`<div sui-input
+     suiAction="action">
+  <input type="text" value="http://ww.short.url/c0opq"/>
+  <button sui-button
+          suiIcon
+          suiColour="teal"
+          suiLabeled="right labeled">
+    <i sui-icon
+       suiIconType="copy"></i>
+    Copy
+  </button>
+</div>
+`;var Gl=`<div sui-input
+     suiAction="action">
+  <input type="text" placeholder="Search..."/>
+  <button sui-button
+          suiIcon>
+    <i sui-icon
+       suiIconType="search"></i>
+  </button>
+</div>
+`;var ql=`<div sui-input
+     suiTransparent>
+  <input type="text" placeholder="Search..."/>
+</div>
+`;var jl=`<div sui-input
+     suiIcon="icon"
+     suiTransparent>
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Vl=`<div sui-input
+     suiIcon="icon"
+     suiTransparent
+     suiIconPosition="left">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Ol=`<div sui-segment
+     suiInverted>
+  <div sui-input
+       suiInverted>
+    <input type="text" placeholder="Search..."/>
+  </div>
+  <div sui-divider
+       suiInverted></div>
+  <div sui-input
+       suiInverted
+       suiIcon="left icon">
+    <input type="text" placeholder="Search..."/>
+    <i sui-icon suiIconType="search"></i>
+  </div>
+  <div sui-divider
+       suiInverted></div>
+  <div sui-input
+       suiIcon="icon"
+       suiInverted
+       suiTransparent>
+    <input type="text" placeholder="Search..."/>
+    <i sui-icon suiIconType="search"></i>
+  </div>
+</div>
+`;var Nl=`<div sui-input
+     suiFluid
+     suiIcon="icon">
+  <input type="text" placeholder="Search a very wide input..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+
+<br/>
+
+<div sui-input
+     suiFluid
+     suiAction="action">
+  <input type="text" placeholder="Search..."/>
+  <button sui-button>Search</button>
+</div>
+`;var Ul=`<div sui-input
+     suiIcon="icon"
+     suiSize="mini">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Wl=`<div sui-input
+     suiIcon="icon"
+     suiSize="small">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Ql=`<div sui-input
+     suiIcon="icon"
+     suiSize="large">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Yl=`<div sui-input
+     suiIcon="icon"
+     suiSize="big">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Jl=`<div sui-input
+     suiIcon="icon"
+     suiSize="huge">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var Xl=`<div sui-input
+     suiIcon="icon"
+     suiSize="massive">
+  <input type="text" placeholder="Search..."/>
+  <i sui-icon suiIconType="search"></i>
+</div>
+`;var _=class{constructor(){this.selectedOption=`articles`,this.options=[{value:`all`,text:`All`},{value:`articles`,text:`Articles`},{value:`products`,text:`Products`}]}};var Kl=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-standard-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-input`,``],[`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),Fu$1())},dependencies:[ke],encapsulation:2,changeDetection:1})}}return n})();var $l=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-focus-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-input`,``,`suiFocus`,``],[`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),Fu$1())},dependencies:[ke],encapsulation:2,changeDetection:1})}}return n})();var Zl=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-loading-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiLoading`,``,`suiIcon`,`left icon`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var eo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-loading-right-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiLoading`,``,`suiIcon`,`icon`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var to=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-disabled-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-input`,``,`disabled`,``],[`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),Fu$1())},dependencies:[ke],encapsulation:2,changeDetection:1})}}return n})();var io=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-disabled-icon-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`disabled`,``,`suiIcon`,`icon`],[`sui-icon`,``,`suiIconType`,`search`],[`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1)(2,`input`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var no=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-disabled-input-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-input`,``],[`disabled`,``,`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),Fu$1())},dependencies:[ke],encapsulation:2,changeDetection:1})}}return n})();var ao=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-error-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-input`,``,`suiError`,``],[`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),Fu$1())},dependencies:[ke],encapsulation:2,changeDetection:1})}}return n})();var lo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-icon-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var oo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-icon-position-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`left icon`],[`type`,`text`,`placeholder`,`Search users...`],[`sui-icon`,``,`suiIconType`,`users`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var so=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-icon-circular-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`],[`type`,`text`,`placeholder`,`Search users...`],[`sui-icon`,``,`suiIconType`,`circular search link`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var mo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-icon-circular-inverted-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiInverted`,``,`suiIconType`,`circular search link`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var ro=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-labeled-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-input`,``,`suiLabeled`,`labeled`],[`sui-label`,``],[`type`,`text`,`placeholder`,`mysite.com`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` http:// `),Fu$1(),Hh$1(3,`input`,2),Fu$1())},dependencies:[fi$1,ke],encapsulation:2,changeDetection:1})}}return n})();var uo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-right-labeled-example`]],standalone:!1,features:[uo$1],decls:13,vars:0,consts:[[`sui-input`,``,`suiLabeled`,`right labeled`],[`type`,`text`,`placeholder`,`Find domain`],[`sui-label`,``,`sui-dropdown`,``],[1,`text`],[`sui-icon`,``,`suiIconType`,`dropdown`],[`suiDropdownMenu`,``],[`suiDropdownMenuItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`div`,2)(3,`div`,3),RC$1(4,`.com`),Fu$1(),Hh$1(5,`i`,4),rs$1(6,`div`,5)(7,`div`,6),RC$1(8,`.com`),Fu$1(),rs$1(9,`div`,6),RC$1(10,`.net`),Fu$1(),rs$1(11,`div`,6),RC$1(12,`.org`),Fu$1()()()())},dependencies:[we,fi$1,ke,qe,me,ze],encapsulation:2,changeDetection:1})}}return n})();var po=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-basic-labeled-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-input`,``,`suiLabeled`,`right labeled`],[`type`,`text`,`placeholder`,`Enter weight..`],[`sui-label`,``,`suiBasic`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`div`,2),RC$1(3,` kg `),Fu$1()())},dependencies:[fi$1,ke],encapsulation:2,changeDetection:1})}}return n})();var co=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-combined-labeled-example`]],standalone:!1,features:[uo$1],decls:6,vars:0,consts:[[`sui-input`,``,`suiLabeled`,`right labeled`],[`sui-label`,``,`for`,`amount`],[`id`,`amount`,`type`,`text`,`placeholder`,`Amount`],[`sui-label`,``,`suiBasic`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`label`,1),RC$1(2,` $ `),Fu$1(),Hh$1(3,`input`,2),rs$1(4,`div`,3),RC$1(5,` .00 `),Fu$1()())},dependencies:[fi$1,ke],encapsulation:2,changeDetection:1})}}return n})();var vo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-angled-labeled-example`]],standalone:!1,features:[uo$1],decls:5,vars:0,consts:[[`sui-input`,``,`suiIcon`,`left icon`,`suiLabeled`,`right labeled`],[`sui-icon`,``,`suiIconType`,`tags`],[`type`,`text`,`placeholder`,`Enter tags`],[`sui-label`,``,`suiTag`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1)(2,`input`,2),rs$1(3,`div`,3),RC$1(4,` Add Tag `),Fu$1()())},dependencies:[we,fi$1,ke],encapsulation:2,changeDetection:1})}}return n})();var So=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-left-corner-labeled-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-input`,``,`suiLabeled`,`left corner labeled`],[`type`,`text`,`placeholder`,`Search...`],[`sui-label`,``,`suiCorner`,`left`],[`sui-icon`,``,`suiIconType`,`asterisk`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`div`,2),Hh$1(3,`i`,3),Fu$1()())},dependencies:[we,fi$1,ke],encapsulation:2,changeDetection:1})}}return n})();var go=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-corner-labeled-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-input`,``,`suiLabeled`,`corner labeled`],[`type`,`text`,`placeholder`,`Search...`],[`sui-label`,``,`suiCorner`,`left`],[`sui-icon`,``,`suiIconType`,`asterisk`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`div`,2),Hh$1(3,`i`,3),Fu$1()())},dependencies:[we,fi$1,ke],encapsulation:2,changeDetection:1})}}return n})();var xo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-action-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-input`,``,`suiAction`,`action`],[`type`,`text`,`placeholder`,`Search...`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`button`,2),RC$1(3,`Search`),Fu$1()())},dependencies:[ke,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var ho=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-left-action-example`]],standalone:!1,features:[uo$1],decls:5,vars:0,consts:[[`sui-input`,``,`suiAction`,`left action`],[`sui-button`,``,`suiIcon`,``,`suiColour`,`teal`,`suiLabeled`,`labeled`],[`sui-icon`,``,`suiIconType`,`cart`],[`type`,`text`,`value`,`$52.03`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),Hh$1(2,`i`,2),RC$1(3,` Checkout `),Fu$1(),Hh$1(4,`input`,3),Fu$1())},dependencies:[we,ke,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var fo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-right-action-example`]],standalone:!1,features:[uo$1],decls:12,vars:0,consts:[[`sui-input`,``,`suiIcon`,`left icon`,`suiAction`,`right action`],[`sui-icon`,``,`suiIconType`,`search`],[`type`,`text`,`placeholder`,`Search...`],[`sui-button`,``,`suiBasic`,``,`sui-dropdown`,``,`suiFloating`,``],[1,`text`],[`sui-icon`,``,`suiIconType`,`dropdown`],[`suiDropdownMenu`,``],[`suiDropdownMenuItem`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1)(2,`input`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`This Page`),Fu$1(),Hh$1(6,`i`,5),rs$1(7,`div`,6)(8,`div`,7),RC$1(9,`This Organization`),Fu$1(),rs$1(10,`div`,7),RC$1(11,`Entire Site`),Fu$1()()()())},dependencies:[we,ke,Ii$1,qe,me,ze],encapsulation:2,changeDetection:1})}}return n})();var Eo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-combined-action-example`]],standalone:!1,features:[uo$1],decls:5,vars:2,consts:[[`sui-input`,``,`suiAction`,`action`],[`type`,`text`,`placeholder`,`Search...`],[`suiCompact`,``,`suiPlaceholder`,`All`,3,`ngModelChange`,`suiOptions`,`ngModel`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`sui-select`,2),NE$1(),hg(`ngModelChange`,function(Ue){return FC$1(s.selectedOption,Ue)||(s.selectedOption=Ue),Ue}),Fu$1(),rs$1(3,`div`,3),RC$1(4,` Search `),Fu$1()()),l&2&&(HD(2),Bh(`suiOptions`,s.options),pg(`ngModel`,s.selectedOption),xE$1())},dependencies:[ui$1,Mn$1,ke,Ii$1,Oe],encapsulation:2,changeDetection:1})}}return n})();var Co=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-right-label-action-example`]],standalone:!1,features:[uo$1],decls:5,vars:0,consts:[[`sui-input`,``,`suiAction`,`action`],[`type`,`text`,`value`,`http://ww.short.url/c0opq`],[`sui-button`,``,`suiIcon`,``,`suiColour`,`teal`,`suiLabeled`,`right labeled`],[`sui-icon`,``,`suiIconType`,`copy`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`button`,2),Hh$1(3,`i`,3),RC$1(4,` Copy `),Fu$1()())},dependencies:[we,ke,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var bo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-icon-action-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-input`,``,`suiAction`,`action`],[`type`,`text`,`placeholder`,`Search...`],[`sui-button`,``,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),rs$1(2,`button`,2),Hh$1(3,`i`,3),Fu$1()())},dependencies:[we,ke,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var yo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-transparent-example`]],standalone:!1,features:[uo$1],decls:2,vars:0,consts:[[`sui-input`,``,`suiTransparent`,``],[`type`,`text`,`placeholder`,`Search...`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1),Fu$1())},dependencies:[ke],encapsulation:2,changeDetection:1})}}return n})();var Do=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-icon-transparent-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiTransparent`,``],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var Io=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-left-icon-transparent-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiTransparent`,``,`suiIconPosition`,`left`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var _o=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-inverted-example`]],standalone:!1,features:[uo$1],decls:11,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-input`,``,`suiInverted`,``],[`type`,`text`,`placeholder`,`Search...`],[`sui-divider`,``,`suiInverted`,``],[`sui-input`,``,`suiInverted`,``,`suiIcon`,`left icon`],[`sui-icon`,``,`suiIconType`,`search`],[`sui-input`,``,`suiIcon`,`icon`,`suiInverted`,``,`suiTransparent`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`input`,2),Fu$1(),Hh$1(3,`div`,3),rs$1(4,`div`,4),Hh$1(5,`input`,2)(6,`i`,5),Fu$1(),Hh$1(7,`div`,3),rs$1(8,`div`,6),Hh$1(9,`input`,2)(10,`i`,5),Fu$1()())},dependencies:[we,ke,_i$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Lo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-fluid-example`]],standalone:!1,features:[uo$1],decls:8,vars:0,consts:[[`sui-input`,``,`suiFluid`,``,`suiIcon`,`icon`],[`type`,`text`,`placeholder`,`Search a very wide input...`],[`sui-icon`,``,`suiIconType`,`search`],[`sui-input`,``,`suiFluid`,``,`suiAction`,`action`],[`type`,`text`,`placeholder`,`Search...`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1(),Hh$1(3,`br`),rs$1(4,`div`,3),Hh$1(5,`input`,4),rs$1(6,`button`,5),RC$1(7,`Search`),Fu$1()())},dependencies:[we,ke,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var To=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-mini-size-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiSize`,`mini`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var wo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-small-size-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiSize`,`small`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var Mo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-large-size-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiSize`,`large`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var Ao=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-big-size-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiSize`,`big`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var Bo=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-huge-size-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiSize`,`huge`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();var Po=(()=>{class n extends _{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input-massive-size-example`]],standalone:!1,features:[uo$1],decls:3,vars:0,consts:[[`sui-input`,``,`suiIcon`,`icon`,`suiSize`,`massive`],[`type`,`text`,`placeholder`,`Search...`],[`sui-icon`,``,`suiIconType`,`search`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`input`,1)(2,`i`,2),Fu$1())},dependencies:[we,ke],encapsulation:2,changeDetection:1})}}return n})();function wg(n,p){n&1&&Hh$1(0,`doc-input-standard-example`)}function Mg(n,p){n&1&&Hh$1(0,`doc-input-focus-example`)}function Ag(n,p){n&1&&Hh$1(0,`doc-input-loading-example`)}function Bg(n,p){n&1&&Hh$1(0,`doc-input-loading-right-example`)}function Pg(n,p){n&1&&Hh$1(0,`doc-input-disabled-example`)}function Fg(n,p){n&1&&Hh$1(0,`doc-input-disabled-icon-example`)}function zg(n,p){n&1&&Hh$1(0,`doc-input-disabled-input-example`)}function Hg(n,p){n&1&&Hh$1(0,`doc-input-error-example`)}function kg(n,p){n&1&&Hh$1(0,`doc-input-icon-example`)}function Rg(n,p){n&1&&Hh$1(0,`doc-input-icon-position-example`)}function Gg(n,p){n&1&&Hh$1(0,`doc-input-icon-circular-example`)}function qg(n,p){n&1&&Hh$1(0,`doc-input-icon-circular-inverted-example`)}function jg(n,p){n&1&&Hh$1(0,`doc-input-labeled-example`)}function Vg(n,p){n&1&&Hh$1(0,`doc-input-right-labeled-example`)}function Og(n,p){n&1&&Hh$1(0,`doc-input-basic-labeled-example`)}function Ng(n,p){n&1&&Hh$1(0,`doc-input-combined-labeled-example`)}function Ug(n,p){n&1&&Hh$1(0,`doc-input-angled-labeled-example`)}function Wg(n,p){n&1&&Hh$1(0,`doc-input-left-corner-labeled-example`)}function Qg(n,p){n&1&&Hh$1(0,`doc-input-corner-labeled-example`)}function Yg(n,p){n&1&&Hh$1(0,`doc-input-action-example`)}function Jg(n,p){n&1&&Hh$1(0,`doc-input-left-action-example`)}function Xg(n,p){n&1&&Hh$1(0,`doc-input-right-action-example`)}function Kg(n,p){n&1&&Hh$1(0,`doc-input-combined-action-example`)}function $g(n,p){n&1&&Hh$1(0,`doc-input-right-label-action-example`)}function Zg(n,p){n&1&&Hh$1(0,`doc-input-icon-action-example`)}function ex(n,p){n&1&&Hh$1(0,`doc-input-transparent-example`)}function tx(n,p){n&1&&Hh$1(0,`doc-input-icon-transparent-example`)}function ix(n,p){n&1&&Hh$1(0,`doc-input-left-icon-transparent-example`)}function nx(n,p){n&1&&Hh$1(0,`doc-input-inverted-example`)}function ax(n,p){n&1&&Hh$1(0,`doc-input-fluid-example`)}function lx(n,p){n&1&&Hh$1(0,`doc-input-mini-size-example`)}function ox(n,p){n&1&&Hh$1(0,`doc-input-small-size-example`)}function sx(n,p){n&1&&Hh$1(0,`doc-input-large-size-example`)}function dx(n,p){n&1&&Hh$1(0,`doc-input-big-size-example`)}function mx(n,p){n&1&&Hh$1(0,`doc-input-huge-size-example`)}function rx(n,p){n&1&&Hh$1(0,`doc-input-massive-size-example`)}function ux(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Input`),Fu$1(),rs$1(6,`p`),RC$1(7,`A standard input`),Fu$1(),Lh(8,wg,1,0,`ng-template`,5),Fu$1(),Hh$1(9,`br`),rs$1(10,`h2`,2),RC$1(11,`States`),Fu$1(),rs$1(12,`doc-code-sample`,3)(13,`h3`,4),RC$1(14,`Focus`),Fu$1(),rs$1(15,`p`),RC$1(16,`An input field can show a user is currently interacting with it`),Fu$1(),Lh(17,Mg,1,0,`ng-template`,5),Fu$1(),rs$1(18,`doc-code-sample`,3)(19,`h3`,4),RC$1(20,`Loading`),Fu$1(),rs$1(21,`p`),RC$1(22,`An icon input field can show that it is currently loading data`),Fu$1(),rs$1(23,`div`,6),RC$1(24,` Loading inputs automatically modify the input's icon on loading state to show loading indication `),Fu$1(),Hh$1(25,`br`),Lh(26,Ag,1,0,`ng-template`,5),Fu$1(),rs$1(27,`doc-code-sample`,3),Lh(28,Bg,1,0,`ng-template`,5),Fu$1(),rs$1(29,`doc-code-sample`,3)(30,`h3`,4),RC$1(31,`Disabled`),Fu$1(),rs$1(32,`p`),RC$1(33,`An input field can show that it is disabled`),Fu$1(),Lh(34,Pg,1,0,`ng-template`,5),Fu$1(),rs$1(35,`doc-code-sample`,3),Lh(36,Fg,1,0,`ng-template`,5),Fu$1(),rs$1(37,`doc-code-sample`,3),Lh(38,zg,1,0,`ng-template`,5),Fu$1(),rs$1(39,`doc-code-sample`,3)(40,`h3`,4),RC$1(41,`Error`),Fu$1(),rs$1(42,`p`),RC$1(43,`An input field can show the data contains errors`),Fu$1(),Lh(44,Hg,1,0,`ng-template`,5),Fu$1(),Hh$1(45,`br`),rs$1(46,`h2`,2),RC$1(47,`Variations`),Fu$1(),rs$1(48,`doc-code-sample`,3)(49,`h3`,4),RC$1(50,`Icon`),Fu$1(),rs$1(51,`p`),RC$1(52,`An input can be formatted with an icon`),Fu$1(),rs$1(53,`div`,6),RC$1(54,` Input icons do not receive `),rs$1(55,`b`)(56,`code`),RC$1(57,`pointer-events`),Fu$1()(),RC$1(58,` unless a `),rs$1(59,`b`)(60,`code`),RC$1(61,`link icon`),Fu$1()(),RC$1(62,` is used. `),Fu$1(),Hh$1(63,`br`),Lh(64,kg,1,0,`ng-template`,5),Fu$1(),rs$1(65,`doc-code-sample`,3),Lh(66,Rg,1,0,`ng-template`,5),Fu$1(),rs$1(67,`doc-code-sample`,3),Lh(68,Gg,1,0,`ng-template`,5),Fu$1(),rs$1(69,`doc-code-sample`,3),Lh(70,qg,1,0,`ng-template`,5),Fu$1(),rs$1(71,`doc-code-sample`,3)(72,`h3`,4),RC$1(73,`Labeled`),Fu$1(),rs$1(74,`p`),RC$1(75,`An input can be formatted with a label`),Fu$1(),Lh(76,jg,1,0,`ng-template`,5),Fu$1(),rs$1(77,`doc-code-sample`,3),Lh(78,Vg,1,0,`ng-template`,5),Fu$1(),rs$1(79,`doc-code-sample`,3),Lh(80,Og,1,0,`ng-template`,5),Fu$1(),rs$1(81,`doc-code-sample`,3),Lh(82,Ng,1,0,`ng-template`,5),Fu$1(),rs$1(83,`doc-code-sample`,3),Lh(84,Ug,1,0,`ng-template`,5),Fu$1(),rs$1(85,`doc-code-sample`,3),Lh(86,Wg,1,0,`ng-template`,5),Fu$1(),rs$1(87,`doc-code-sample`,3),Lh(88,Qg,1,0,`ng-template`,5),Fu$1(),rs$1(89,`doc-code-sample`,3)(90,`h3`,4),RC$1(91,`Action`),Fu$1(),rs$1(92,`p`),RC$1(93,`An input can be formatted to alert the user to an action they may perform`),Fu$1(),Lh(94,Yg,1,0,`ng-template`,5),Fu$1(),rs$1(95,`doc-code-sample`,3),Lh(96,Jg,1,0,`ng-template`,5),Fu$1(),rs$1(97,`doc-code-sample`,3),Lh(98,Xg,1,0,`ng-template`,5),Fu$1(),rs$1(99,`doc-code-sample`,3),Lh(100,Kg,1,0,`ng-template`,5),Fu$1(),rs$1(101,`doc-code-sample`,3),Lh(102,$g,1,0,`ng-template`,5),Fu$1(),rs$1(103,`doc-code-sample`,3),Lh(104,Zg,1,0,`ng-template`,5),Fu$1(),rs$1(105,`doc-code-sample`,3)(106,`h3`,4),RC$1(107,`Transparent`),Fu$1(),rs$1(108,`p`),RC$1(109,`A transparent input has no background`),Fu$1(),Lh(110,ex,1,0,`ng-template`,5),Fu$1(),rs$1(111,`doc-code-sample`,3),Lh(112,tx,1,0,`ng-template`,5),Fu$1(),rs$1(113,`doc-code-sample`,3),Lh(114,ix,1,0,`ng-template`,5),Fu$1(),rs$1(115,`doc-code-sample`,3)(116,`h3`,4),RC$1(117,`Inverted`),Fu$1(),rs$1(118,`p`),RC$1(119,`An input can be formatted to appear on dark backgrounds`),Fu$1(),Lh(120,nx,1,0,`ng-template`,5),Fu$1(),rs$1(121,`doc-code-sample`,3)(122,`h3`,4),RC$1(123,`Fluid`),Fu$1(),rs$1(124,`p`),RC$1(125,`An input can take the size of its container`),Fu$1(),Lh(126,ax,1,0,`ng-template`,5),Fu$1(),rs$1(127,`doc-code-sample`,3)(128,`h3`,4),RC$1(129,`Size`),Fu$1(),rs$1(130,`p`),RC$1(131,`An input can vary in sizer`),Fu$1(),rs$1(132,`div`,7),RC$1(133,` Inputs will automatically size themselves unless you manually declare a width `),Fu$1(),Hh$1(134,`br`),Lh(135,lx,1,0,`ng-template`,5),Fu$1(),rs$1(136,`doc-code-sample`,3),Lh(137,ox,1,0,`ng-template`,5),Fu$1(),rs$1(138,`doc-code-sample`,3),Lh(139,sx,1,0,`ng-template`,5),Fu$1(),rs$1(140,`doc-code-sample`,3),Lh(141,dx,1,0,`ng-template`,5),Fu$1(),rs$1(142,`doc-code-sample`,3),Lh(143,mx,1,0,`ng-template`,5),Fu$1(),rs$1(144,`doc-code-sample`,3),Lh(145,rx,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetStandard),HD(9),Bh(`templateCode`,o.snippetFocus),HD(6),Bh(`templateCode`,o.snippetLoading),HD(9),Bh(`templateCode`,o.snippetLoadingRight),HD(2),Bh(`templateCode`,o.snippetDisabled),HD(6),Bh(`templateCode`,o.snippetDisabledIcon),HD(2),Bh(`templateCode`,o.snippetDisabledInput),HD(2),Bh(`templateCode`,o.snippetError),HD(9),Bh(`templateCode`,o.snippetIcon),HD(17),Bh(`templateCode`,o.snippetIconPosition),HD(2),Bh(`templateCode`,o.snippetIconCircular),HD(2),Bh(`templateCode`,o.snippetIconCircularInverted),HD(2),Bh(`templateCode`,o.snippetLabeled),HD(6),Bh(`templateCode`,o.snippetRightLabeled),HD(2),Bh(`templateCode`,o.snippetBasicLabeled),HD(2),Bh(`templateCode`,o.snippetCombinedLabeled),HD(2),Bh(`templateCode`,o.snippetAngledLabeled),HD(2),Bh(`templateCode`,o.snippetLeftCornerLabeled),HD(2),Bh(`templateCode`,o.snippetCornerLabeled),HD(2),Bh(`templateCode`,o.snippetAction),HD(6),Bh(`templateCode`,o.snippetLeftAction),HD(2),Bh(`templateCode`,o.snippetRightAction),HD(2),Bh(`templateCode`,o.snippetCombinedAction),HD(2),Bh(`templateCode`,o.snippetRightLabeledAction),HD(2),Bh(`templateCode`,o.snippetIconAction),HD(2),Bh(`templateCode`,o.snippetTransparent),HD(6),Bh(`templateCode`,o.snippetIconTransparent),HD(2),Bh(`templateCode`,o.snippetLeftIconTransparent),HD(2),Bh(`templateCode`,o.snippetInverted),HD(6),Bh(`templateCode`,o.snippetFluid),HD(6),Bh(`templateCode`,o.snippetMiniSize),HD(9),Bh(`templateCode`,o.snippetSmallSize),HD(2),Bh(`templateCode`,o.snippetLargeSize),HD(2),Bh(`templateCode`,o.snippetBigSize),HD(2),Bh(`templateCode`,o.snippetHugeSize),HD(2),Bh(`templateCode`,o.snippetMassiveSize)}}function px(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-input`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,8)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiFluid`),Fu$1(),rs$1(20,`td`),RC$1(21,` Determine if the input should fill the width of it's parent container `),Fu$1(),rs$1(22,`td`)(23,`div`,9),RC$1(24,` boolean `),Fu$1()(),rs$1(25,`td`)(26,`div`,10),RC$1(27,` false `),Fu$1()()(),rs$1(28,`tr`)(29,`td`),RC$1(30,`suiTransparent`),Fu$1(),rs$1(31,`td`),RC$1(32,` Determine if the input has a background or not `),Fu$1(),rs$1(33,`td`)(34,`div`,9),RC$1(35,` boolean `),Fu$1()(),rs$1(36,`td`)(37,`div`,10),RC$1(38,` false `),Fu$1()()(),rs$1(39,`tr`)(40,`td`),RC$1(41,`suiInverted`),Fu$1(),rs$1(42,`td`),RC$1(43,` Determine if the input has its colours inverted `),Fu$1(),rs$1(44,`td`)(45,`div`,9),RC$1(46,` boolean `),Fu$1()(),rs$1(47,`td`)(48,`div`,10),RC$1(49,` false `),Fu$1()()(),rs$1(50,`tr`)(51,`td`),RC$1(52,`suiFocus`),Fu$1(),rs$1(53,`td`),RC$1(54,` Determine if the input is currently being interacted with `),Fu$1(),rs$1(55,`td`)(56,`div`,9),RC$1(57,` boolean `),Fu$1()(),rs$1(58,`td`)(59,`div`,10),RC$1(60,` false `),Fu$1()()(),rs$1(61,`tr`)(62,`td`),RC$1(63,`suiLoading`),Fu$1(),rs$1(64,`td`),RC$1(65,` Determine if the input is currently loading data `),Fu$1(),rs$1(66,`td`)(67,`div`,9),RC$1(68,` boolean `),Fu$1()(),rs$1(69,`td`)(70,`div`,10),RC$1(71,` false `),Fu$1()()(),rs$1(72,`tr`)(73,`td`),RC$1(74,`suiError`),Fu$1(),rs$1(75,`td`),RC$1(76,` Determine if data in the input element contains errors `),Fu$1(),rs$1(77,`td`)(78,`div`,9),RC$1(79,` boolean `),Fu$1()(),rs$1(80,`td`)(81,`div`,10),RC$1(82,` false `),Fu$1()()(),rs$1(83,`tr`)(84,`td`),RC$1(85,`disabled`),Fu$1(),rs$1(86,`td`),RC$1(87,` Determine if the input is disabled or not `),Fu$1(),rs$1(88,`td`)(89,`div`,9),RC$1(90,` boolean `),Fu$1()(),rs$1(91,`td`)(92,`div`,10),RC$1(93,` false `),Fu$1()()(),rs$1(94,`tr`)(95,`td`),RC$1(96,`suiSize`),Fu$1(),rs$1(97,`td`),RC$1(98,`Determine the input size. Allowed values could be `),rs$1(99,`span`,11),RC$1(100,`'mini'`),Fu$1(),RC$1(101,` | `),rs$1(102,`span`,11),RC$1(103,`'tiny'`),Fu$1(),RC$1(104,` | `),rs$1(105,`span`,11),RC$1(106,`'small'`),Fu$1(),RC$1(107,` | `),rs$1(108,`span`,11),RC$1(109,`'medium'`),Fu$1(),RC$1(110,` | `),rs$1(111,`span`,11),RC$1(112,`'big'`),Fu$1(),RC$1(113,` | `),rs$1(114,`span`,11),RC$1(115,`'huge'`),Fu$1(),RC$1(116,` | `),rs$1(117,`span`,11),RC$1(118,`'massive'`),Fu$1(),RC$1(119,` | `),rs$1(120,`span`,11),RC$1(121,`null`),Fu$1()(),rs$1(122,`td`)(123,`div`,9),RC$1(124,` string `),Fu$1()(),rs$1(125,`td`)(126,`div`,10),RC$1(127,` null `),Fu$1()()(),rs$1(128,`tr`)(129,`td`),RC$1(130,`suiAction`),Fu$1(),rs$1(131,`td`),RC$1(132,`Determine the formatting of the action element(s) on an input. Allowed values could be `),rs$1(133,`span`,11),RC$1(134,`'action'`),Fu$1(),RC$1(135,` | `),rs$1(136,`span`,11),RC$1(137,`'left action'`),Fu$1(),RC$1(138,` | `),rs$1(139,`span`,11),RC$1(140,`'right action'`),Fu$1(),RC$1(141,` | `),rs$1(142,`span`,11),RC$1(143,`null`),Fu$1()(),rs$1(144,`td`)(145,`div`,9),RC$1(146,` string `),Fu$1()(),rs$1(147,`td`)(148,`div`,10),RC$1(149,` null `),Fu$1()()(),rs$1(150,`tr`)(151,`td`),RC$1(152,`suiLabeled`),Fu$1(),rs$1(153,`td`),RC$1(154,`Determine the formatting of an input label. Allowed values could be `),rs$1(155,`span`,11),RC$1(156,`'labeled'`),Fu$1(),RC$1(157,` | `),rs$1(158,`span`,11),RC$1(159,`'left labeled'`),Fu$1(),RC$1(160,` | `),rs$1(161,`span`,11),RC$1(162,`'right labeled'`),Fu$1(),RC$1(163,` | `),rs$1(164,`span`,11),RC$1(165,`'corner labeled'`),Fu$1(),RC$1(166,` | `),rs$1(167,`span`,11),RC$1(168,`null`),Fu$1()(),rs$1(169,`td`)(170,`div`,9),RC$1(171,` string `),Fu$1()(),rs$1(172,`td`)(173,`div`,10),RC$1(174,` null `),Fu$1()()(),rs$1(175,`tr`)(176,`td`),RC$1(177,`suiIcon`),Fu$1(),rs$1(178,`td`),RC$1(179,`Determine the formatting of an input icon. Allowed values could be `),rs$1(180,`span`,11),RC$1(181,`'icon'`),Fu$1(),RC$1(182,` | `),rs$1(183,`span`,11),RC$1(184,`'left icon'`),Fu$1(),RC$1(185,` | `),rs$1(186,`span`,11),RC$1(187,`null`),Fu$1()(),rs$1(188,`td`)(189,`div`,9),RC$1(190,` string `),Fu$1()(),rs$1(191,`td`)(192,`div`,10),RC$1(193,` null `),Fu$1()()()()()())}var Fo=(()=>{class n{constructor(o){this.snippetStandard=Sl,this.snippetFocus=gl,this.snippetLoading=xl,this.snippetLoadingRight=hl,this.snippetDisabled=fl,this.snippetDisabledIcon=El,this.snippetDisabledInput=Cl,this.snippetError=bl,this.snippetIcon=yl,this.snippetIconPosition=Dl,this.snippetIconCircular=Il,this.snippetIconCircularInverted=_l,this.snippetLabeled=Ll,this.snippetRightLabeled=Tl,this.snippetBasicLabeled=wl,this.snippetCombinedLabeled=Ml,this.snippetAngledLabeled=Al,this.snippetLeftCornerLabeled=Bl,this.snippetCornerLabeled=Pl,this.snippetAction=Fl,this.snippetLeftAction=zl,this.snippetRightAction=Hl,this.snippetCombinedAction=kl,this.snippetRightLabeledAction=Rl,this.snippetIconAction=Gl,this.snippetTransparent=ql,this.snippetIconTransparent=jl,this.snippetLeftIconTransparent=Vl,this.snippetInverted=Ol,this.snippetFluid=Nl,this.snippetMiniSize=Ul,this.snippetSmallSize=Wl,this.snippetLargeSize=Ql,this.snippetBigSize=Yl,this.snippetHugeSize=Jl,this.snippetMassiveSize=Xl,this.selectedOption=`articles`,this.options=[{value:`all`,text:`All`},{value:`articles`,text:`Articles`},{value:`products`,text:`Products`}],o.setTitle(`Input | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-input`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Input`,`subHeader`,`An input is a field used to elicit a response from a user`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`],[`sui-label`,``]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,ux,146,36,`div`,1)(2,px,194,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,Kl,$l,Zl,eo,to,io,no,ao,lo,oo,so,mo,ro,uo,po,co,vo,So,go,xo,ho,fo,Eo,Co,bo,yo,Do,Io,_o,Lo,To,wo,Mo,Ao,Bo,Po],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var zo=`<div sui-label>
+  <i sui-icon suiIconType="mail icon"></i> 23
+</div>
+`;var Ho=`<a sui-label suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/joe.jpg">
+  Joe
+</a>
+<a sui-label suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+  Elliot
+</a>
+<a sui-label suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+  Stevie
+</a>
+`;var ko=`<a sui-label suiImage='true' suiColour='blue'>
+  <img src="https://semantic-ui.com/images/avatar/small/veronika.jpg">
+  Veronika
+  <div class="detail">Friend</div>
+</a>
+<a sui-label suiImage='true' suiColour='teal'>
+  <img src="https://semantic-ui.com/images/avatar/small/jenny.jpg">
+  Veronika
+  <div class="detail">Student</div>
+</a>
+<a sui-label suiColour="yellow" suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/christian.jpg">
+  Helen
+  <div class="detail">Co-worker</div>
+</a>
+`;var Ro=`<div sui-label suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/ade.jpg">
+  Adrienne
+  <i sui-icon suiIconType="delete icon"></i>
+</div>
+<div sui-label suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/zoe.jpg">
+  Zoe
+  <i sui-icon suiIconType="delete icon"></i>
+</div>
+<div sui-label suiImage='true'>
+  <img src="https://semantic-ui.com/images/avatar/small/nan.jpg">
+  Nan
+  <i sui-icon suiIconType="delete icon"></i>
+</div>
+`;var Go=`<form sui-form>
+  <div suiFormField>
+    <input type="text" placeholder="First name">
+    <div sui-label suiPointing="above">
+      Please enter a value
+    </div>
+  </div>
+  <div sui-divider></div>
+  <div suiFormField>
+    <div sui-label suiPointing='below'>
+      Please enter a value
+    </div>
+    <input type="text" placeholder="Last name">
+  </div>
+  <div sui-divider></div>
+  <div suiFormField suiInline='true'>
+    <input type="text" placeholder="Username">
+    <div sui-label suiPointing='left'>
+      That name is taken!
+    </div>
+  </div>
+  <div sui-divider></div>
+  <div suiFormField suiInline='true'>
+    <div sui-label suiPointing='right'>
+      Your password must be 6 characters or more
+    </div>
+    <input type="password" placeholder="Password">
+  </div>
+</form>
+`;var qo=`<form sui-form>
+  <div suiFormField>
+    <input type="text" placeholder="First name">
+    <div sui-label suiPointing="above" suiColour='red' suiBasic='true'>
+      Please enter a value
+    </div>
+  </div>
+  <div sui-divider></div>
+  <div suiFormField>
+    <div sui-label suiPointing='below' suiColour='red' suiBasic='true'>
+      Please enter a value
+    </div>
+    <input type="text" placeholder="Last name">
+  </div>
+  <div sui-divider></div>
+  <div suiFormField suiInline='true'>
+    <input type="text" placeholder="Username">
+    <div sui-label suiPointing='left' suiColour='red' suiBasic='true'>
+      That name is taken!
+    </div>
+  </div>
+  <div sui-divider></div>
+  <div suiFormField suiInline='true'>
+    <div sui-label suiPointing='right' suiColour='red' suiBasic='true'>
+      Your password must be 6 characters or more
+    </div>
+    <input type="password" placeholder="Password">
+  </div>
+</form>
+`;var jo=`<div sui-grid suiWidth="two" suiStackable>
+  <div suiGridColumn>
+    <div sui-image suiFluid>
+      <a sui-label suiCorner='left'>
+        <i sui-icon suiIconType="heart icon"></i>
+      </a>
+      <img src="assets/images/wireframes/image.png" alt="">
+    </div>
+  </div>
+  <div suiGridColumn>
+    <div sui-image suiFluid>
+      <a sui-label suiCorner='right' suiColour='red'>
+        <i sui-icon suiIconType="save icon"></i>
+      </a>
+      <img src="assets/images/wireframes/image.png" alt="">
+    </div>
+  </div>
+</div>
+`;var Vo=`<a sui-label suiTag='true'>New</a>
+<a sui-label suiTag='true' suiColour="red">Upcoming</a>
+<a sui-label suiTag='true' suiColour="teal">Featured</a>
+`;var Oo=`<div sui-grid suiWidth="two" suiStackable>
+  <div suiGridColumn>
+    <div sui-segment suiRaised>
+      <a suiColour="red" sui-label suiRibbon="left">Overview</a>
+      <span>Account Details</span>
+      <div sui-placeholder>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine suiLength="medium"></div>
+          <div suiPlaceholderLine suiLength="medium"></div>
+        </div>
+      </div>
+      <p></p>
+      <a suiColour="blue" sui-label suiRibbon="left">Community</a> User Reviews
+      <div sui-placeholder>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine suiLength="medium"></div>
+          <div suiPlaceholderLine suiLength="medium"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiGridColumn>
+    <div sui-segment>
+      <a suiColour="orange" sui-label suiRibbon="right">Specs</a>
+      <div sui-placeholder>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine suiLength="medium"></div>
+          <div suiPlaceholderLine suiLength="medium"></div>
+        </div>
+      </div>
+      <a suiColour="teal" sui-label suiRibbon="right">Reviews</a>
+      <div sui-placeholder>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine suiLength="medium"></div>
+          <div suiPlaceholderLine suiLength="medium"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var No=`<div sui-grid suiWidth="two" suiStackable>
+  <div suiGridColumn>
+    <div sui-image suiFluid>
+      <div suiColour="black" sui-label suiRibbon="left">
+        <i sui-icon suiIconType="hotel icon"></i> Hotel
+      </div>
+      <img src="assets/images/wireframes/image.png" alt="">
+    </div>
+  </div>
+  <div suiGridColumn>
+    <div sui-image suiFluid>
+      <div suiColour="blue" sui-label suiRibbon="left">
+        <i sui-icon suiIconType="spoon icon"></i> Food
+      </div>
+      <img src="assets/images/wireframes/image.png" alt="">
+    </div>
+  </div>
+</div>
+`;var Uo=`<div sui-grid suiWidth="three" suiStackable>
+  <div suiGridRow>
+    <div suiGridColumn>
+      <div sui-segment>
+        <div sui-label suiAttached="top">HTML</div>
+        <div sui-placeholder>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div suiGridColumn>
+      <div sui-segment>
+        <div sui-label suiAttached="bottom">CSS</div>
+        <div sui-placeholder>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div suiGridColumn>
+      <div sui-segment>
+        <div sui-label suiAttached="top right">Code</div>
+        <div sui-placeholder>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiGridRow>
+    <div suiGridColumn>
+      <div sui-segment>
+        <div sui-label suiAttached="top left">View</div>
+        <div sui-placeholder>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div suiGridColumn>
+      <div sui-segment>
+        <div sui-label suiAttached="bottom left">User View</div>
+        <div sui-placeholder>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div suiGridColumn>
+      <div sui-segment>
+        <div sui-label suiAttached="bottom right">Admin View</div>
+        <div sui-placeholder>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+          <div suiPlaceholderParagraph>
+            <div suiPlaceholderLine suiLength="long"></div>
+            <div suiPlaceholderLine suiLength="long"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var Wo=`<div sui-list suiDivided suiSelection>
+  <a suiListItem>
+    <div sui-label suiColour="red" suiHorizontal>Fruit</div>
+    Kumquats
+  </a>
+  <a suiListItem>
+    <div sui-label suiColour="purple" suiHorizontal>Candy</div>
+    Ice Cream
+  </a>
+  <a suiListItem>
+    <div sui-label suiColour="red" suiHorizontal>Fruit</div>
+    Orange
+  </a>
+  <a suiListItem>
+    <div sui-label suiHorizontal>Dog</div>
+    Poodle
+  </a>
+</div>
+`;var Qo=`<div sui-menu suiCompact>
+  <a suiMenuItem>
+    <i sui-icon suiIconType="mail icon"></i> Messages
+    <div suiColour="red" sui-label suiFloating>22</div>
+  </a>
+  <a suiMenuItem>
+    <i sui-icon suiIconType="users icon"></i> Friends
+    <div suiColour="teal" sui-label suiFloating>22</div>
+  </a>
+</div>
+`;var Yo=`<div sui-label> Dogs
+  <div class="detail">214</div>
+</div>
+`;var Jo=`<div sui-label>
+  <i sui-icon suiIconType="mail icon"></i> Mail
+</div>
+<div sui-label>
+  Tag
+  <i sui-icon suiIconType="delete icon"></i>
+</div>
+`;var Xo=`<a sui-label>
+  <img src="https://semantic-ui.com/images/avatar/small/stevie.jpg">
+  Stevie
+</a>
+`;var Ko=`<div sui-label>
+  <i sui-icon suiIconType="mail icon"></i> 23
+</div>
+<div sui-label>
+  <i sui-icon suiIconType="mail icon"></i> 23
+  <a class="detail">View Mail</a>
+</div>
+`;var $o=`<a sui-label suiColour="red" suiCircular>1</a>
+<a sui-label suiColour="orange" suiCircular>2</a>
+<a sui-label suiColour="yellow" suiCircular>3</a>
+<a sui-label suiColour="olive" suiCircular>4</a>
+<a sui-label suiColour="green" suiCircular>5</a>
+<a sui-label suiColour="teal" suiCircular>6</a>
+<a sui-label suiColour="blue" suiCircular>7</a>
+<a sui-label suiColour="violet" suiCircular>8</a>
+<a sui-label suiColour="purple" suiCircular>9</a>
+<a sui-label suiColour="pink" suiCircular>10</a>
+<a sui-label suiColour="brown" suiCircular>11</a>
+<a sui-label suiColour="grey" suiCircular>12</a>
+<a sui-label suiColour="black" suiCircular>13</a>
+`;var Zo=`<a sui-label suiEmpty suiCircular suiColour="red"></a>
+<a sui-label suiEmpty suiCircular suiColour="orange"></a>
+<a sui-label suiEmpty suiCircular suiColour="yellow"></a>
+<a sui-label suiEmpty suiCircular suiColour="olive"></a>
+<a sui-label suiEmpty suiCircular suiColour="green"></a>
+<a sui-label suiEmpty suiCircular suiColour="teal"></a>
+<a sui-label suiEmpty suiCircular suiColour="blue"></a>
+<a sui-label suiEmpty suiCircular suiColour="violet"></a>
+<a sui-label suiEmpty suiCircular suiColour="purple"></a>
+<a sui-label suiEmpty suiCircular suiColour="pink"></a>
+<a sui-label suiEmpty suiCircular suiColour="brown"></a>
+<a sui-label suiEmpty suiCircular suiColour="grey"></a>
+<a sui-label suiEmpty suiCircular suiColour="black"></a>
+`;var es=`<a sui-label suiBasic>Basic</a>
+<a sui-label suiBasic suiPointing="above">Pointing</a>
+<a sui-label suiImage suiBasic>
+  <img src="https://semantic-ui.com/images/avatar/small/elliot.jpg">
+  Elliot
+</a>
+<a sui-label suiBasic suiPointing="above" suiColour="red">Red Pointing</a>
+<a sui-label suiBasic suiColour="blue">Blue</a>
+`;var ts=`<a sui-label suiColour="red">Red</a>
+<a sui-label suiColour="orange">Orange</a>
+<a sui-label suiColour="yellow">Yellow</a>
+<a sui-label suiColour="olive">Olive</a>
+<a sui-label suiColour="green">Green</a>
+<a sui-label suiColour="teal">Teal</a>
+<a sui-label suiColour="blue">Blue</a>
+<a sui-label suiColour="violet">Violet</a>
+<a sui-label suiColour="purple">Purple</a>
+<a sui-label suiColour="pink">Pink</a>
+<a sui-label suiColour="brown">Brown</a>
+<a sui-label suiColour="grey">Grey</a>
+<a sui-label suiColour="black">Black</a>
+`;var is=`<a sui-label suiSize="mini">Mini</a>
+<a sui-label suiSize="tiny">Tiny</a>
+<a sui-label suiSize="small">Small</a>
+<a sui-label suiSize="medium">Medium</a>
+<a sui-label suiSize="large">Large</a>
+<a sui-label suiSize="big">Big</a>
+<a sui-label suiSize="huge">Huge</a>
+<a sui-label suiSize="massive">Massive</a>
+`;var ns=`<div sui-labels suiSize="huge">
+  <div sui-label>
+    Fun
+  </div>
+  <div sui-label>
+    Happy
+  </div>
+  <div sui-label>
+    Smart
+  </div>
+  <div sui-label>
+    Witty
+  </div>
+</div>
+`;var as=`<div sui-labels suiColour="blue">
+  <div sui-label>
+    Fun
+    <i sui-icon suiIconType="delete icon"></i>
+  </div>
+  <div sui-label>
+    Happy
+    <a class="detail">22</a>
+  </div>
+  <div sui-label>
+    Smart
+  </div>
+  <div sui-label>
+    Witty
+  </div>
+</div>
+`;var ls=`<div sui-labels suiTag>
+  <a sui-label>
+    $10.00
+  </a>
+  <a sui-label>
+    $19.99
+  </a>
+  <a sui-label>
+    $24.99
+  </a>
+  <a sui-label>
+    $30.99
+  </a>
+  <a sui-label>
+    $10.25
+  </a>
+</div>
+`;var os=`<div sui-labels suiCircular>
+  <a sui-label>
+    11
+  </a>
+  <a sui-label>
+    22
+  </a>
+  <a sui-label>
+    33
+  </a>
+  <a sui-label>
+    44
+  </a>
+  <a sui-label>
+    141
+  </a>
+</div>
+`;var ds=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-std-label-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-label`,``],[`sui-icon`,``,`suiIconType`,`mail icon`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1),RC$1(2,` 23
+`),Fu$1())},dependencies:[we,fi$1],encapsulation:2,changeDetection:1})}}return n})();var ms=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-img-label-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-label`,``,`suiImage`,`true`],[`src`,`https://semantic-ui.com/images/avatar/small/joe.jpg`],[`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`],[`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),Hh$1(1,`img`,1),RC$1(2,` Joe
+`),Fu$1(),rs$1(3,`a`,0),Hh$1(4,`img`,2),RC$1(5,` Elliot
+`),Fu$1(),rs$1(6,`a`,0),Hh$1(7,`img`,3),RC$1(8,` Stevie
+`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var rs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-img-label2-example`]],standalone:!1,decls:15,vars:0,consts:[[`sui-label`,``,`suiImage`,`true`,`suiColour`,`blue`],[`src`,`https://semantic-ui.com/images/avatar/small/veronika.jpg`],[1,`detail`],[`sui-label`,``,`suiImage`,`true`,`suiColour`,`teal`],[`src`,`https://semantic-ui.com/images/avatar/small/jenny.jpg`],[`sui-label`,``,`suiColour`,`yellow`,`suiImage`,`true`],[`src`,`https://semantic-ui.com/images/avatar/small/christian.jpg`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),Hh$1(1,`img`,1),RC$1(2,` Veronika `),rs$1(3,`div`,2),RC$1(4,`Friend`),Fu$1()(),rs$1(5,`a`,3),Hh$1(6,`img`,4),RC$1(7,` Veronika `),rs$1(8,`div`,2),RC$1(9,`Student`),Fu$1()(),rs$1(10,`a`,5),Hh$1(11,`img`,6),RC$1(12,` Helen `),rs$1(13,`div`,2),RC$1(14,`Co-worker`),Fu$1()())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var us=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-img-label3-example`]],standalone:!1,decls:12,vars:0,consts:[[`sui-label`,``,`suiImage`,`true`],[`src`,`https://semantic-ui.com/images/avatar/small/ade.jpg`],[`sui-icon`,``,`suiIconType`,`delete icon`],[`src`,`https://semantic-ui.com/images/avatar/small/zoe.jpg`],[`src`,`https://semantic-ui.com/images/avatar/small/nan.jpg`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`img`,1),RC$1(2,` Adrienne `),Hh$1(3,`i`,2),Fu$1(),rs$1(4,`div`,0),Hh$1(5,`img`,3),RC$1(6,` Zoe `),Hh$1(7,`i`,2),Fu$1(),rs$1(8,`div`,0),Hh$1(9,`img`,4),RC$1(10,` Nan `),Hh$1(11,`i`,2),Fu$1())},dependencies:[we,fi$1],encapsulation:2,changeDetection:1})}}return n})();var ps=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-pointing-label-example`]],standalone:!1,decls:20,vars:0,consts:[[`sui-form`,``],[`suiFormField`,``],[`type`,`text`,`placeholder`,`First name`],[`sui-label`,``,`suiPointing`,`above`],[`sui-divider`,``],[`sui-label`,``,`suiPointing`,`below`],[`type`,`text`,`placeholder`,`Last name`],[`suiFormField`,``,`suiInline`,`true`],[`type`,`text`,`placeholder`,`Username`],[`sui-label`,``,`suiPointing`,`left`],[`sui-label`,``,`suiPointing`,`right`],[`type`,`password`,`placeholder`,`Password`]],template:function(l,s){l&1&&(rs$1(0,`form`,0)(1,`div`,1),Hh$1(2,`input`,2),rs$1(3,`div`,3),RC$1(4,` Please enter a value `),Fu$1()(),Hh$1(5,`div`,4),rs$1(6,`div`,1)(7,`div`,5),RC$1(8,` Please enter a value `),Fu$1(),Hh$1(9,`input`,6),Fu$1(),Hh$1(10,`div`,4),rs$1(11,`div`,7),Hh$1(12,`input`,8),rs$1(13,`div`,9),RC$1(14,` That name is taken! `),Fu$1()(),Hh$1(15,`div`,4),rs$1(16,`div`,7)(17,`div`,10),RC$1(18,` Your password must be 6 characters or more `),Fu$1(),Hh$1(19,`input`,11),Fu$1()())},dependencies:[hi$1,di$1,xe,Ni$1,wi$1,fi$1,_i$1],encapsulation:2,changeDetection:1})}}return n})();var cs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-pointing-label2-example`]],standalone:!1,decls:20,vars:0,consts:[[`sui-form`,``],[`suiFormField`,``],[`type`,`text`,`placeholder`,`First name`],[`sui-label`,``,`suiPointing`,`above`,`suiColour`,`red`,`suiBasic`,`true`],[`sui-divider`,``],[`sui-label`,``,`suiPointing`,`below`,`suiColour`,`red`,`suiBasic`,`true`],[`type`,`text`,`placeholder`,`Last name`],[`suiFormField`,``,`suiInline`,`true`],[`type`,`text`,`placeholder`,`Username`],[`sui-label`,``,`suiPointing`,`left`,`suiColour`,`red`,`suiBasic`,`true`],[`sui-label`,``,`suiPointing`,`right`,`suiColour`,`red`,`suiBasic`,`true`],[`type`,`password`,`placeholder`,`Password`]],template:function(l,s){l&1&&(rs$1(0,`form`,0)(1,`div`,1),Hh$1(2,`input`,2),rs$1(3,`div`,3),RC$1(4,` Please enter a value `),Fu$1()(),Hh$1(5,`div`,4),rs$1(6,`div`,1)(7,`div`,5),RC$1(8,` Please enter a value `),Fu$1(),Hh$1(9,`input`,6),Fu$1(),Hh$1(10,`div`,4),rs$1(11,`div`,7),Hh$1(12,`input`,8),rs$1(13,`div`,9),RC$1(14,` That name is taken! `),Fu$1()(),Hh$1(15,`div`,4),rs$1(16,`div`,7)(17,`div`,10),RC$1(18,` Your password must be 6 characters or more `),Fu$1(),Hh$1(19,`input`,11),Fu$1()())},dependencies:[hi$1,di$1,xe,Ni$1,wi$1,fi$1,_i$1],encapsulation:2,changeDetection:1})}}return n})();var vs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-corner-label-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-grid`,``,`suiWidth`,`two`,`suiStackable`,``],[`suiGridColumn`,``],[`sui-image`,``,`suiFluid`,``],[`sui-label`,``,`suiCorner`,`left`],[`sui-icon`,``,`suiIconType`,`heart icon`],[`src`,`assets/images/wireframes/image.png`,`alt`,``],[`sui-label`,``,`suiCorner`,`right`,`suiColour`,`red`],[`sui-icon`,``,`suiIconType`,`save icon`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`a`,3),Hh$1(4,`i`,4),Fu$1(),Hh$1(5,`img`,5),Fu$1()(),rs$1(6,`div`,1)(7,`div`,2)(8,`a`,6),Hh$1(9,`i`,7),Fu$1(),Hh$1(10,`img`,5),Fu$1()()())},dependencies:[we,mi$1,vi$1,fi$1,z],encapsulation:2,changeDetection:1})}}return n})();var Ss=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-tag-label-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-label`,``,`suiTag`,`true`],[`sui-label`,``,`suiTag`,`true`,`suiColour`,`red`],[`sui-label`,``,`suiTag`,`true`,`suiColour`,`teal`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),RC$1(1,`New`),Fu$1(),rs$1(2,`a`,1),RC$1(3,`Upcoming`),Fu$1(),rs$1(4,`a`,2),RC$1(5,`Featured`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var gs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-ribbon-label-example`]],standalone:!1,decls:33,vars:0,consts:[[`sui-grid`,``,`suiWidth`,`two`,`suiStackable`,``],[`suiGridColumn`,``],[`sui-segment`,``,`suiRaised`,``],[`suiColour`,`red`,`sui-label`,``,`suiRibbon`,`left`],[`sui-placeholder`,``],[`suiPlaceholderParagraph`,``],[`suiPlaceholderLine`,``,`suiLength`,`medium`],[`suiColour`,`blue`,`sui-label`,``,`suiRibbon`,`left`],[`sui-segment`,``],[`suiColour`,`orange`,`sui-label`,``,`suiRibbon`,`right`],[`suiColour`,`teal`,`sui-label`,``,`suiRibbon`,`right`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`a`,3),RC$1(4,`Overview`),Fu$1(),rs$1(5,`span`),RC$1(6,`Account Details`),Fu$1(),rs$1(7,`div`,4)(8,`div`,5),Hh$1(9,`div`,6)(10,`div`,6),Fu$1()(),Hh$1(11,`p`),rs$1(12,`a`,7),RC$1(13,`Community`),Fu$1(),RC$1(14,` User Reviews `),rs$1(15,`div`,4)(16,`div`,5),Hh$1(17,`div`,6)(18,`div`,6),Fu$1()()()(),rs$1(19,`div`,1)(20,`div`,8)(21,`a`,9),RC$1(22,`Specs`),Fu$1(),rs$1(23,`div`,4)(24,`div`,5),Hh$1(25,`div`,6)(26,`div`,6),Fu$1()(),rs$1(27,`a`,10),RC$1(28,`Reviews`),Fu$1(),rs$1(29,`div`,4)(30,`div`,5),Hh$1(31,`div`,6)(32,`div`,6),Fu$1()()()()())},dependencies:[mi$1,vi$1,fi$1,ze$1,tt,Ye,Ze],encapsulation:2,changeDetection:1})}}return n})();var xs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-ribbon-label2-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-grid`,``,`suiWidth`,`two`,`suiStackable`,``],[`suiGridColumn`,``],[`sui-image`,``,`suiFluid`,``],[`suiColour`,`black`,`sui-label`,``,`suiRibbon`,`left`],[`sui-icon`,``,`suiIconType`,`hotel icon`],[`src`,`assets/images/wireframes/image.png`,`alt`,``],[`suiColour`,`blue`,`sui-label`,``,`suiRibbon`,`left`],[`sui-icon`,``,`suiIconType`,`spoon icon`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),Hh$1(4,`i`,4),RC$1(5,` Hotel `),Fu$1(),Hh$1(6,`img`,5),Fu$1()(),rs$1(7,`div`,1)(8,`div`,2)(9,`div`,6),Hh$1(10,`i`,7),RC$1(11,` Food `),Fu$1(),Hh$1(12,`img`,5),Fu$1()()())},dependencies:[we,mi$1,vi$1,fi$1,z],encapsulation:2,changeDetection:1})}}return n})();var hs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-attached-label-example`]],standalone:!1,decls:69,vars:0,consts:[[`sui-grid`,``,`suiWidth`,`three`,`suiStackable`,``],[`suiGridRow`,``],[`suiGridColumn`,``],[`sui-segment`,``],[`sui-label`,``,`suiAttached`,`top`],[`sui-placeholder`,``],[`suiPlaceholderParagraph`,``],[`suiPlaceholderLine`,``,`suiLength`,`long`],[`sui-label`,``,`suiAttached`,`bottom`],[`sui-label`,``,`suiAttached`,`top right`],[`sui-label`,``,`suiAttached`,`top left`],[`sui-label`,``,`suiAttached`,`bottom left`],[`sui-label`,``,`suiAttached`,`bottom right`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3)(4,`div`,4),RC$1(5,`HTML`),Fu$1(),rs$1(6,`div`,5)(7,`div`,6),Hh$1(8,`div`,7)(9,`div`,7),Fu$1(),rs$1(10,`div`,6),Hh$1(11,`div`,7)(12,`div`,7),Fu$1()()()(),rs$1(13,`div`,2)(14,`div`,3)(15,`div`,8),RC$1(16,`CSS`),Fu$1(),rs$1(17,`div`,5)(18,`div`,6),Hh$1(19,`div`,7)(20,`div`,7),Fu$1(),rs$1(21,`div`,6),Hh$1(22,`div`,7)(23,`div`,7),Fu$1()()()(),rs$1(24,`div`,2)(25,`div`,3)(26,`div`,9),RC$1(27,`Code`),Fu$1(),rs$1(28,`div`,5)(29,`div`,6),Hh$1(30,`div`,7)(31,`div`,7),Fu$1(),rs$1(32,`div`,6),Hh$1(33,`div`,7)(34,`div`,7),Fu$1()()()()(),rs$1(35,`div`,1)(36,`div`,2)(37,`div`,3)(38,`div`,10),RC$1(39,`View`),Fu$1(),rs$1(40,`div`,5)(41,`div`,6),Hh$1(42,`div`,7)(43,`div`,7),Fu$1(),rs$1(44,`div`,6),Hh$1(45,`div`,7)(46,`div`,7),Fu$1()()()(),rs$1(47,`div`,2)(48,`div`,3)(49,`div`,11),RC$1(50,`User View`),Fu$1(),rs$1(51,`div`,5)(52,`div`,6),Hh$1(53,`div`,7)(54,`div`,7),Fu$1(),rs$1(55,`div`,6),Hh$1(56,`div`,7)(57,`div`,7),Fu$1()()()(),rs$1(58,`div`,2)(59,`div`,3)(60,`div`,12),RC$1(61,`Admin View`),Fu$1(),rs$1(62,`div`,5)(63,`div`,6),Hh$1(64,`div`,7)(65,`div`,7),Fu$1(),rs$1(66,`div`,6),Hh$1(67,`div`,7)(68,`div`,7),Fu$1()()()()()())},dependencies:[mi$1,vi$1,zs$1,fi$1,ze$1,tt,Ye,Ze],encapsulation:2,changeDetection:1})}}return n})();var fs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-horizontal-label-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-list`,``,`suiDivided`,``,`suiSelection`,``],[`suiListItem`,``],[`sui-label`,``,`suiColour`,`red`,`suiHorizontal`,``],[`sui-label`,``,`suiColour`,`purple`,`suiHorizontal`,``],[`sui-label`,``,`suiHorizontal`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1)(2,`div`,2),RC$1(3,`Fruit`),Fu$1(),RC$1(4,` Kumquats `),Fu$1(),rs$1(5,`a`,1)(6,`div`,3),RC$1(7,`Candy`),Fu$1(),RC$1(8,` Ice Cream `),Fu$1(),rs$1(9,`a`,1)(10,`div`,2),RC$1(11,`Fruit`),Fu$1(),RC$1(12,` Orange `),Fu$1(),rs$1(13,`a`,1)(14,`div`,4),RC$1(15,`Dog`),Fu$1(),RC$1(16,` Poodle `),Fu$1()())},dependencies:[C,b,fi$1],encapsulation:2,changeDetection:1})}}return n})();var Es=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-floating-label-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-menu`,``,`suiCompact`,``],[`suiMenuItem`,``],[`sui-icon`,``,`suiIconType`,`mail icon`],[`suiColour`,`red`,`sui-label`,``,`suiFloating`,``],[`sui-icon`,``,`suiIconType`,`users icon`],[`suiColour`,`teal`,`sui-label`,``,`suiFloating`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),Hh$1(2,`i`,2),RC$1(3,` Messages `),rs$1(4,`div`,3),RC$1(5,`22`),Fu$1()(),rs$1(6,`a`,1),Hh$1(7,`i`,4),RC$1(8,` Friends `),rs$1(9,`div`,5),RC$1(10,`22`),Fu$1()()())},dependencies:[we,Ft,Tt,fi$1],encapsulation:2,changeDetection:1})}}return n})();var Cs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-detail-label-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-label`,``],[1,`detail`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,` Dogs `),rs$1(2,`div`,1),RC$1(3,`214`),Fu$1()())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var bs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-icon-label-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-label`,``],[`sui-icon`,``,`suiIconType`,`mail icon`],[`sui-icon`,``,`suiIconType`,`delete icon`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1),RC$1(2,` Mail
+`),Fu$1(),rs$1(3,`div`,0),RC$1(4,` Tag `),Hh$1(5,`i`,2),Fu$1())},dependencies:[we,fi$1],encapsulation:2,changeDetection:1})}}return n})();var ys=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-img-label4-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-label`,``],[`src`,`https://semantic-ui.com/images/avatar/small/stevie.jpg`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),Hh$1(1,`img`,1),RC$1(2,` Stevie
+`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var Ds=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-std-link-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-label`,``],[`sui-icon`,``,`suiIconType`,`mail icon`],[1,`detail`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`i`,1),RC$1(2,` 23
+`),Fu$1(),rs$1(3,`div`,0),Hh$1(4,`i`,1),RC$1(5,` 23 `),rs$1(6,`a`,2),RC$1(7,`View Mail`),Fu$1()())},dependencies:[we,fi$1],encapsulation:2,changeDetection:1})}}return n})();var Is=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-circular-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-label`,``,`suiColour`,`red`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`orange`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`yellow`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`olive`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`green`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`teal`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`blue`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`violet`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`purple`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`pink`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`brown`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`grey`,`suiCircular`,``],[`sui-label`,``,`suiColour`,`black`,`suiCircular`,``]],template:function(l,s){l&1&&(rs$1(0,`a`,0),RC$1(1,`1`),Fu$1(),rs$1(2,`a`,1),RC$1(3,`2`),Fu$1(),rs$1(4,`a`,2),RC$1(5,`3`),Fu$1(),rs$1(6,`a`,3),RC$1(7,`4`),Fu$1(),rs$1(8,`a`,4),RC$1(9,`5`),Fu$1(),rs$1(10,`a`,5),RC$1(11,`6`),Fu$1(),rs$1(12,`a`,6),RC$1(13,`7`),Fu$1(),rs$1(14,`a`,7),RC$1(15,`8`),Fu$1(),rs$1(16,`a`,8),RC$1(17,`9`),Fu$1(),rs$1(18,`a`,9),RC$1(19,`10`),Fu$1(),rs$1(20,`a`,10),RC$1(21,`11`),Fu$1(),rs$1(22,`a`,11),RC$1(23,`12`),Fu$1(),rs$1(24,`a`,12),RC$1(25,`13`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var _s=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-coloured-empty-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`red`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`orange`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`yellow`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`olive`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`green`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`teal`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`blue`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`violet`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`purple`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`pink`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`brown`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`grey`],[`sui-label`,``,`suiEmpty`,``,`suiCircular`,``,`suiColour`,`black`]],template:function(l,s){l&1&&Hh$1(0,`a`,0)(1,`a`,1)(2,`a`,2)(3,`a`,3)(4,`a`,4)(5,`a`,5)(6,`a`,6)(7,`a`,7)(8,`a`,8)(9,`a`,9)(10,`a`,10)(11,`a`,11)(12,`a`,12)},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var Ls=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-basic-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-label`,``,`suiBasic`,``],[`sui-label`,``,`suiBasic`,``,`suiPointing`,`above`],[`sui-label`,``,`suiImage`,``,`suiBasic`,``],[`src`,`https://semantic-ui.com/images/avatar/small/elliot.jpg`],[`sui-label`,``,`suiBasic`,``,`suiPointing`,`above`,`suiColour`,`red`],[`sui-label`,``,`suiBasic`,``,`suiColour`,`blue`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),RC$1(1,`Basic`),Fu$1(),rs$1(2,`a`,1),RC$1(3,`Pointing`),Fu$1(),rs$1(4,`a`,2),Hh$1(5,`img`,3),RC$1(6,` Elliot
+`),Fu$1(),rs$1(7,`a`,4),RC$1(8,`Red Pointing`),Fu$1(),rs$1(9,`a`,5),RC$1(10,`Blue`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var Ts=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-coloured-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-label`,``,`suiColour`,`red`],[`sui-label`,``,`suiColour`,`orange`],[`sui-label`,``,`suiColour`,`yellow`],[`sui-label`,``,`suiColour`,`olive`],[`sui-label`,``,`suiColour`,`green`],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`blue`],[`sui-label`,``,`suiColour`,`violet`],[`sui-label`,``,`suiColour`,`purple`],[`sui-label`,``,`suiColour`,`pink`],[`sui-label`,``,`suiColour`,`brown`],[`sui-label`,``,`suiColour`,`grey`],[`sui-label`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),RC$1(1,`Red`),Fu$1(),rs$1(2,`a`,1),RC$1(3,`Orange`),Fu$1(),rs$1(4,`a`,2),RC$1(5,`Yellow`),Fu$1(),rs$1(6,`a`,3),RC$1(7,`Olive`),Fu$1(),rs$1(8,`a`,4),RC$1(9,`Green`),Fu$1(),rs$1(10,`a`,5),RC$1(11,`Teal`),Fu$1(),rs$1(12,`a`,6),RC$1(13,`Blue`),Fu$1(),rs$1(14,`a`,7),RC$1(15,`Violet`),Fu$1(),rs$1(16,`a`,8),RC$1(17,`Purple`),Fu$1(),rs$1(18,`a`,9),RC$1(19,`Pink`),Fu$1(),rs$1(20,`a`,10),RC$1(21,`Brown`),Fu$1(),rs$1(22,`a`,11),RC$1(23,`Grey`),Fu$1(),rs$1(24,`a`,12),RC$1(25,`Black`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var ws=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-size-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-label`,``,`suiSize`,`mini`],[`sui-label`,``,`suiSize`,`tiny`],[`sui-label`,``,`suiSize`,`small`],[`sui-label`,``,`suiSize`,`medium`],[`sui-label`,``,`suiSize`,`large`],[`sui-label`,``,`suiSize`,`big`],[`sui-label`,``,`suiSize`,`huge`],[`sui-label`,``,`suiSize`,`massive`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),RC$1(1,`Mini`),Fu$1(),rs$1(2,`a`,1),RC$1(3,`Tiny`),Fu$1(),rs$1(4,`a`,2),RC$1(5,`Small`),Fu$1(),rs$1(6,`a`,3),RC$1(7,`Medium`),Fu$1(),rs$1(8,`a`,4),RC$1(9,`Large`),Fu$1(),rs$1(10,`a`,5),RC$1(11,`Big`),Fu$1(),rs$1(12,`a`,6),RC$1(13,`Huge`),Fu$1(),rs$1(14,`a`,7),RC$1(15,`Massive`),Fu$1())},dependencies:[fi$1],encapsulation:2,changeDetection:1})}}return n})();var Ms=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-group-size-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-labels`,``,`suiSize`,`huge`],[`sui-label`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` Fun `),Fu$1(),rs$1(3,`div`,1),RC$1(4,` Happy `),Fu$1(),rs$1(5,`div`,1),RC$1(6,` Smart `),Fu$1(),rs$1(7,`div`,1),RC$1(8,` Witty `),Fu$1()())},dependencies:[fi$1,Ms$1],encapsulation:2,changeDetection:1})}}return n})();var As=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-group-colour-example`]],standalone:!1,decls:12,vars:0,consts:[[`sui-labels`,``,`suiColour`,`blue`],[`sui-label`,``],[`sui-icon`,``,`suiIconType`,`delete icon`],[1,`detail`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,` Fun `),Hh$1(3,`i`,2),Fu$1(),rs$1(4,`div`,1),RC$1(5,` Happy `),rs$1(6,`a`,3),RC$1(7,`22`),Fu$1()(),rs$1(8,`div`,1),RC$1(9,` Smart `),Fu$1(),rs$1(10,`div`,1),RC$1(11,` Witty `),Fu$1()())},dependencies:[we,fi$1,Ms$1],encapsulation:2,changeDetection:1})}}return n})();var Bs=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-group-tag-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-labels`,``,`suiTag`,``],[`sui-label`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),RC$1(2,` $10.00 `),Fu$1(),rs$1(3,`a`,1),RC$1(4,` $19.99 `),Fu$1(),rs$1(5,`a`,1),RC$1(6,` $24.99 `),Fu$1(),rs$1(7,`a`,1),RC$1(8,` $30.99 `),Fu$1(),rs$1(9,`a`,1),RC$1(10,` $10.25 `),Fu$1()())},dependencies:[fi$1,Ms$1],encapsulation:2,changeDetection:1})}}return n})();var Ps=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-label-label-group-circular-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-labels`,``,`suiCircular`,``],[`sui-label`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`a`,1),RC$1(2,` 11 `),Fu$1(),rs$1(3,`a`,1),RC$1(4,` 22 `),Fu$1(),rs$1(5,`a`,1),RC$1(6,` 33 `),Fu$1(),rs$1(7,`a`,1),RC$1(8,` 44 `),Fu$1(),rs$1(9,`a`,1),RC$1(10,` 141 `),Fu$1()())},dependencies:[fi$1,Ms$1],encapsulation:2,changeDetection:1})}}return n})();function qx(n,p){n&1&&Hh$1(0,`doc-label-std-label-example`)}function jx(n,p){n&1&&Hh$1(0,`doc-label-img-label-example`)}function Vx(n,p){n&1&&Hh$1(0,`doc-label-img-label2-example`)}function Ox(n,p){n&1&&Hh$1(0,`doc-label-img-label3-example`)}function Nx(n,p){n&1&&Hh$1(0,`doc-label-pointing-label-example`)}function Ux(n,p){n&1&&Hh$1(0,`doc-label-pointing-label2-example`)}function Wx(n,p){n&1&&Hh$1(0,`doc-label-corner-label-example`)}function Qx(n,p){n&1&&Hh$1(0,`doc-label-tag-label-example`)}function Yx(n,p){n&1&&Hh$1(0,`doc-label-ribbon-label-example`)}function Jx(n,p){n&1&&Hh$1(0,`doc-label-ribbon-label2-example`)}function Xx(n,p){n&1&&Hh$1(0,`doc-label-attached-label-example`)}function Kx(n,p){n&1&&Hh$1(0,`doc-label-horizontal-label-example`)}function $x(n,p){n&1&&Hh$1(0,`doc-label-floating-label-example`)}function Zx(n,p){n&1&&Hh$1(0,`doc-label-detail-label-example`)}function eh(n,p){n&1&&Hh$1(0,`doc-label-icon-label-example`)}function th(n,p){n&1&&Hh$1(0,`doc-label-img-label4-example`)}function ih(n,p){n&1&&Hh$1(0,`doc-label-std-link-example`)}function nh(n,p){n&1&&Hh$1(0,`doc-label-label-circular-example`)}function ah(n,p){n&1&&Hh$1(0,`doc-label-label-coloured-empty-example`)}function lh(n,p){n&1&&Hh$1(0,`doc-label-label-basic-example`)}function oh(n,p){n&1&&Hh$1(0,`doc-label-label-coloured-example`)}function sh(n,p){n&1&&Hh$1(0,`doc-label-label-size-example`)}function dh(n,p){n&1&&Hh$1(0,`doc-label-label-group-size-example`)}function mh(n,p){n&1&&Hh$1(0,`doc-label-label-group-colour-example`)}function rh(n,p){n&1&&Hh$1(0,`doc-label-label-group-tag-example`)}function uh(n,p){n&1&&Hh$1(0,`doc-label-label-group-circular-example`)}function ph(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),Hh$1(3,`br`),rs$1(4,`doc-code-sample`,3)(5,`h3`,4),RC$1(6,`Label`),Fu$1(),rs$1(7,`p`),RC$1(8,`A label`),Fu$1(),Lh(9,qx,1,0,`ng-template`,5),Fu$1(),rs$1(10,`doc-code-sample`,3)(11,`h3`,4),RC$1(12,`Image`),Fu$1(),rs$1(13,`p`),RC$1(14,`A label can be formatted to emphasize an image`),Fu$1(),Lh(15,jx,1,0,`ng-template`,5),Fu$1(),rs$1(16,`doc-code-sample`,3),Lh(17,Vx,1,0,`ng-template`,5),Fu$1(),rs$1(18,`doc-code-sample`,3),Lh(19,Ox,1,0,`ng-template`,5),Fu$1(),rs$1(20,`doc-code-sample`,3)(21,`h3`,4),RC$1(22,`Pointing`),Fu$1(),rs$1(23,`p`),RC$1(24,`A label can point to content next to it`),Fu$1(),Lh(25,Nx,1,0,`ng-template`,5),Fu$1(),rs$1(26,`doc-code-sample`,3),Lh(27,Ux,1,0,`ng-template`,5),Fu$1(),rs$1(28,`doc-code-sample`,3)(29,`h3`,4),RC$1(30,`Corner`),Fu$1(),rs$1(31,`p`),RC$1(32,`A label can position itself in the corner of an element`),Fu$1(),Lh(33,Wx,1,0,`ng-template`,5),Fu$1(),rs$1(34,`doc-code-sample`,3)(35,`h3`,4),RC$1(36,`Tag`),Fu$1(),rs$1(37,`p`),RC$1(38,`A label can appear as a tag`),Fu$1(),Lh(39,Qx,1,0,`ng-template`,5),Fu$1(),rs$1(40,`doc-code-sample`,3)(41,`h3`,4),RC$1(42,`Ribbon`),Fu$1(),rs$1(43,`p`),RC$1(44,`A label can appear as a ribbon attaching itself to an element.`),Fu$1(),Lh(45,Yx,1,0,`ng-template`,5),Fu$1(),rs$1(46,`doc-code-sample`,3),Lh(47,Jx,1,0,`ng-template`,5),Fu$1(),rs$1(48,`doc-code-sample`,3)(49,`h3`,4),RC$1(50,`Attached`),Fu$1(),rs$1(51,`p`),RC$1(52,`Place the label first inside a segment. Use top or bottom to span the full edge, or add left or right to attach it to a corner.`),Fu$1(),Lh(53,Xx,1,0,`ng-template`,5),Fu$1(),rs$1(54,`doc-code-sample`,3)(55,`h3`,4),RC$1(56,`Horizontal`),Fu$1(),rs$1(57,`p`),RC$1(58,`A horizontal label is formatted to label content along-side it horizontally`),Fu$1(),Lh(59,Kx,1,0,`ng-template`,5),Fu$1(),rs$1(60,`doc-code-sample`,3)(61,`h3`,4),RC$1(62,`Floating`),Fu$1(),rs$1(63,`p`),RC$1(64,`A label can float above another element.`),Fu$1(),Lh(65,$x,1,0,`ng-template`,5),Fu$1(),Hh$1(66,`br`),rs$1(67,`h2`,2),RC$1(68,`Content`),Fu$1(),Hh$1(69,`br`),rs$1(70,`doc-code-sample`,3)(71,`h3`,4),RC$1(72,`Detail`),Fu$1(),rs$1(73,`p`),RC$1(74,`A label can contain a detail`),Fu$1(),Lh(75,Zx,1,0,`ng-template`,5),Fu$1(),rs$1(76,`doc-code-sample`,3)(77,`h3`,4),RC$1(78,`Icon`),Fu$1(),rs$1(79,`p`),RC$1(80,`A label can include an icon`),Fu$1(),Lh(81,eh,1,0,`ng-template`,5),Fu$1(),rs$1(82,`doc-code-sample`,3)(83,`h3`,4),RC$1(84,`Image`),Fu$1(),rs$1(85,`p`),RC$1(86,`A label can include an image`),Fu$1(),Lh(87,th,1,0,`ng-template`,5),Fu$1(),rs$1(88,`doc-code-sample`,3)(89,`h3`,4),RC$1(90,`Link`),Fu$1(),rs$1(91,`p`),RC$1(92,`A label can be a link or contain an item that links`),Fu$1(),Lh(93,ih,1,0,`ng-template`,5),Fu$1(),Hh$1(94,`br`),rs$1(95,`h2`,2),RC$1(96,`Variations`),Fu$1(),Hh$1(97,`br`),rs$1(98,`doc-code-sample`,3)(99,`h3`,4),RC$1(100,`Circular`),Fu$1(),rs$1(101,`p`),RC$1(102,`A label can be circular`),Fu$1(),Lh(103,nh,1,0,`ng-template`,5),Fu$1(),rs$1(104,`doc-code-sample`,3),Lh(105,ah,1,0,`ng-template`,5),Fu$1(),rs$1(106,`doc-code-sample`,3)(107,`h3`,4),RC$1(108,`Basic`),Fu$1(),rs$1(109,`p`),RC$1(110,`A label can reduce its complexity`),Fu$1(),Lh(111,lh,1,0,`ng-template`,5),Fu$1(),rs$1(112,`doc-code-sample`,3)(113,`h3`,4),RC$1(114,`Coloured`),Fu$1(),rs$1(115,`p`),RC$1(116,`A label can have different colours`),Fu$1(),Lh(117,oh,1,0,`ng-template`,5),Fu$1(),rs$1(118,`doc-code-sample`,3)(119,`h3`,4),RC$1(120,`Size`),Fu$1(),rs$1(121,`p`),RC$1(122,`A label can be small or large`),Fu$1(),Lh(123,sh,1,0,`ng-template`,5),Fu$1(),Hh$1(124,`br`),rs$1(125,`h2`,2),RC$1(126,`Groups`),Fu$1(),Hh$1(127,`br`),rs$1(128,`doc-code-sample`,3)(129,`h3`,4),RC$1(130,`Group Size`),Fu$1(),rs$1(131,`p`),RC$1(132,`Labels can share sizes together`),Fu$1(),Lh(133,dh,1,0,`ng-template`,5),Fu$1(),rs$1(134,`doc-code-sample`,3)(135,`h3`,4),RC$1(136,`Coloured Group`),Fu$1(),rs$1(137,`p`),RC$1(138,`Labels can share colours together`),Fu$1(),Lh(139,mh,1,0,`ng-template`,5),Fu$1(),rs$1(140,`doc-code-sample`,3)(141,`h3`,4),RC$1(142,`Tag Group`),Fu$1(),rs$1(143,`p`),RC$1(144,`Labels can share tag formatting`),Fu$1(),Lh(145,rh,1,0,`ng-template`,5),Fu$1(),rs$1(146,`doc-code-sample`,3)(147,`h3`,4),RC$1(148,`Circular Group`),Fu$1(),rs$1(149,`p`),RC$1(150,`Labels can share shapes`),Fu$1(),Lh(151,uh,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(4),Bh(`templateCode`,o.snippetStd),HD(6),Bh(`templateCode`,o.snippetImg),HD(6),Bh(`templateCode`,o.snippetImg2),HD(2),Bh(`templateCode`,o.snippetImg3),HD(2),Bh(`templateCode`,o.snippetPointing),HD(6),Bh(`templateCode`,o.snippetPointing2),HD(2),Bh(`templateCode`,o.snippetCorner),HD(6),Bh(`templateCode`,o.snippetTag),HD(6),Bh(`templateCode`,o.snippetRibbon),HD(6),Bh(`templateCode`,o.snippetRibbon2),HD(2),Bh(`templateCode`,o.snippetAttached),HD(6),Bh(`templateCode`,o.snippetHorizontal),HD(6),Bh(`templateCode`,o.snippetFloating),HD(10),Bh(`templateCode`,o.snippetDetail),HD(6),Bh(`templateCode`,o.snippetIcon),HD(6),Bh(`templateCode`,o.snippetImage4),HD(6),Bh(`templateCode`,o.snippetLink),HD(10),Bh(`templateCode`,o.snippetCircular),HD(6),Bh(`templateCode`,o.snippetColouredEmpty),HD(2),Bh(`templateCode`,o.snippetBasic),HD(6),Bh(`templateCode`,o.snippetColoured),HD(6),Bh(`templateCode`,o.snippetSize),HD(10),Bh(`templateCode`,o.snippetGroupSize),HD(6),Bh(`templateCode`,o.snippetGroupColour),HD(6),Bh(`templateCode`,o.snippetGroupTag),HD(6),Bh(`templateCode`,o.snippetGroupCircular)}}function ch(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-label`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,6)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiPointing`),Fu$1(),rs$1(20,`td`),RC$1(21,`Determines the position of the label relative to the applied element. Allowed values could be `),rs$1(22,`span`,7),RC$1(23,`above`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,7),RC$1(26,`below`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,7),RC$1(29,`left`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,7),RC$1(32,`right`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,7),RC$1(35,`null`),Fu$1()(),rs$1(36,`td`)(37,`div`,8),RC$1(38,` string `),Fu$1()(),rs$1(39,`td`)(40,`div`,9),RC$1(41,` null `),Fu$1()()(),rs$1(42,`tr`)(43,`td`),RC$1(44,`suiCorner`),Fu$1(),rs$1(45,`td`),RC$1(46,` Position the label at the corner of an element `),rs$1(47,`span`,7),RC$1(48,`right`),Fu$1(),RC$1(49,` | `),rs$1(50,`span`,7),RC$1(51,`left`),Fu$1(),RC$1(52,` | `),rs$1(53,`span`,7),RC$1(54,`null`),Fu$1()(),rs$1(55,`td`)(56,`div`,8),RC$1(57,` string `),Fu$1()(),rs$1(58,`td`)(59,`div`,9),RC$1(60,` null `),Fu$1()()(),rs$1(61,`tr`)(62,`td`),RC$1(63,`suiRibbon`),Fu$1(),rs$1(64,`td`),RC$1(65,` Attach a label which appears as a ribbon to an element `),rs$1(66,`span`,7),RC$1(67,`right`),Fu$1(),RC$1(68,` | `),rs$1(69,`span`,7),RC$1(70,`left`),Fu$1(),RC$1(71,` | `),rs$1(72,`span`,7),RC$1(73,`null`),Fu$1()(),rs$1(74,`td`)(75,`div`,8),RC$1(76,` string `),Fu$1()(),rs$1(77,`td`)(78,`div`,9),RC$1(79,` null `),Fu$1()()(),rs$1(80,`tr`)(81,`td`),RC$1(82,`suiSize`),Fu$1(),rs$1(83,`td`),RC$1(84,`Set the label size. Allowed values could be `),rs$1(85,`span`,7),RC$1(86,`mini`),Fu$1(),RC$1(87,` | `),rs$1(88,`span`,7),RC$1(89,`tiny`),Fu$1(),RC$1(90,` | `),rs$1(91,`span`,7),RC$1(92,`small`),Fu$1(),RC$1(93,` | `),rs$1(94,`span`,7),RC$1(95,`medium`),Fu$1(),RC$1(96,` | `),rs$1(97,`span`,7),RC$1(98,`big`),Fu$1(),RC$1(99,` | `),rs$1(100,`span`,7),RC$1(101,`huge`),Fu$1(),RC$1(102,` | `),rs$1(103,`span`,7),RC$1(104,`massive`),Fu$1(),RC$1(105,` | `),rs$1(106,`span`,7),RC$1(107,`null`),Fu$1()(),rs$1(108,`td`)(109,`div`,8),RC$1(110,` string `),Fu$1()(),rs$1(111,`td`)(112,`div`,9),RC$1(113,` null `),Fu$1()()(),rs$1(114,`tr`)(115,`td`),RC$1(116,`suiColour`),Fu$1(),rs$1(117,`td`),RC$1(118,`Set the label colour. Allowed values could be `),rs$1(119,`span`,7),RC$1(120,`red`),Fu$1(),RC$1(121,` | `),rs$1(122,`span`,7),RC$1(123,`orange`),Fu$1(),RC$1(124,` | `),rs$1(125,`span`,7),RC$1(126,`yellow`),Fu$1(),RC$1(127,` | `),rs$1(128,`span`,7),RC$1(129,`olive`),Fu$1(),RC$1(130,` | `),rs$1(131,`span`,7),RC$1(132,`green`),Fu$1(),RC$1(133,` | `),rs$1(134,`span`,7),RC$1(135,`teal`),Fu$1(),RC$1(136,` | `),rs$1(137,`span`,7),RC$1(138,`blue`),Fu$1(),RC$1(139,` | `),rs$1(140,`span`,7),RC$1(141,`violet`),Fu$1(),RC$1(142,` | `),rs$1(143,`span`,7),RC$1(144,`purple`),Fu$1(),RC$1(145,` | `),rs$1(146,`span`,7),RC$1(147,`pink`),Fu$1(),RC$1(148,` | `),rs$1(149,`span`,7),RC$1(150,`brown`),Fu$1(),RC$1(151,` | `),rs$1(152,`span`,7),RC$1(153,`grey`),Fu$1(),RC$1(154,` | `),rs$1(155,`span`,7),RC$1(156,`black`),Fu$1(),RC$1(157,` | `),rs$1(158,`span`,7),RC$1(159,`null`),Fu$1()(),rs$1(160,`td`)(161,`div`,8),RC$1(162,` string `),Fu$1()(),rs$1(163,`td`)(164,`div`,9),RC$1(165,` null `),Fu$1()()(),rs$1(166,`tr`)(167,`td`),RC$1(168,`suiFloating`),Fu$1(),rs$1(169,`td`),RC$1(170,`Set the label float position. `),Fu$1(),rs$1(171,`td`)(172,`div`,8),RC$1(173,` boolean `),Fu$1()(),rs$1(174,`td`)(175,`div`,9),RC$1(176,` false `),Fu$1()()(),rs$1(177,`tr`)(178,`td`),RC$1(179,`suiAttached`),Fu$1(),rs$1(180,`td`),RC$1(181,`Set the label attachment. Allowed values could be `),rs$1(182,`span`,7),RC$1(183,`top`),Fu$1(),RC$1(184,` | `),rs$1(185,`span`,7),RC$1(186,`bottom`),Fu$1(),RC$1(187,` | `),rs$1(188,`span`,7),RC$1(189,`top right`),Fu$1(),RC$1(190,` | `),rs$1(191,`span`,7),RC$1(192,`bottom right`),Fu$1(),RC$1(193,` | `),rs$1(194,`span`,7),RC$1(195,`top left`),Fu$1(),RC$1(196,` | `),rs$1(197,`span`,7),RC$1(198,`bottom left`),Fu$1(),RC$1(199,` | `),rs$1(200,`span`,7),RC$1(201,`null`),Fu$1()(),rs$1(202,`td`)(203,`div`,8),RC$1(204,` string `),Fu$1()(),rs$1(205,`td`)(206,`div`,9),RC$1(207,` null `),Fu$1()()(),rs$1(208,`tr`)(209,`td`),RC$1(210,`suiImage`),Fu$1(),rs$1(211,`td`),RC$1(212,`Apply image style to label`),Fu$1(),rs$1(213,`td`)(214,`div`,8),RC$1(215,` boolean `),Fu$1()(),rs$1(216,`td`)(217,`div`,9),RC$1(218,` false `),Fu$1()()(),rs$1(219,`tr`)(220,`td`),RC$1(221,`suiBasic`),Fu$1(),rs$1(222,`td`),RC$1(223,`Apply basic style to label`),Fu$1(),rs$1(224,`td`)(225,`div`,8),RC$1(226,` boolean `),Fu$1()(),rs$1(227,`td`)(228,`div`,9),RC$1(229,` false `),Fu$1()()(),rs$1(230,`tr`)(231,`td`),RC$1(232,`suiTag`),Fu$1(),rs$1(233,`td`),RC$1(234,`Format a label to appear as a tag.`),Fu$1(),rs$1(235,`td`)(236,`div`,8),RC$1(237,` boolean `),Fu$1()(),rs$1(238,`td`)(239,`div`,9),RC$1(240,` false `),Fu$1()()(),rs$1(241,`tr`)(242,`td`),RC$1(243,`suiCircular`),Fu$1(),rs$1(244,`td`),RC$1(245,`Apply circular style to label`),Fu$1(),rs$1(246,`td`)(247,`div`,8),RC$1(248,` boolean `),Fu$1()(),rs$1(249,`td`)(250,`div`,9),RC$1(251,` false `),Fu$1()()(),rs$1(252,`tr`)(253,`td`),RC$1(254,`suiHorizontal`),Fu$1(),rs$1(255,`td`),RC$1(256,`Formats content alongside the label horizontally`),Fu$1(),rs$1(257,`td`)(258,`div`,8),RC$1(259,` boolean `),Fu$1()(),rs$1(260,`td`)(261,`div`,9),RC$1(262,` false `),Fu$1()()()()(),rs$1(263,`h2`,2),RC$1(264,`sui-labels`),Fu$1(),rs$1(265,`h4`,4),RC$1(266,`Properties`),Fu$1(),rs$1(267,`table`,6)(268,`thead`)(269,`tr`)(270,`th`),RC$1(271,`Property`),Fu$1(),rs$1(272,`th`),RC$1(273,`Description`),Fu$1(),rs$1(274,`th`),RC$1(275,`Type`),Fu$1(),rs$1(276,`th`),RC$1(277,`Default`),Fu$1()()(),rs$1(278,`tbody`)(279,`tr`)(280,`td`),RC$1(281,`suiSize`),Fu$1(),rs$1(282,`td`),RC$1(283,`Set the label size. Allowed values could be `),rs$1(284,`span`,7),RC$1(285,`mini`),Fu$1(),RC$1(286,` | `),rs$1(287,`span`,7),RC$1(288,`tiny`),Fu$1(),RC$1(289,` | `),rs$1(290,`span`,7),RC$1(291,`small`),Fu$1(),RC$1(292,` | `),rs$1(293,`span`,7),RC$1(294,`medium`),Fu$1(),RC$1(295,` | `),rs$1(296,`span`,7),RC$1(297,`big`),Fu$1(),RC$1(298,` | `),rs$1(299,`span`,7),RC$1(300,`huge`),Fu$1(),RC$1(301,` | `),rs$1(302,`span`,7),RC$1(303,`massive`),Fu$1(),RC$1(304,` | `),rs$1(305,`span`,7),RC$1(306,`null`),Fu$1()(),rs$1(307,`td`)(308,`div`,8),RC$1(309,` string `),Fu$1()(),rs$1(310,`td`)(311,`div`,9),RC$1(312,` null `),Fu$1()()(),rs$1(313,`tr`)(314,`td`),RC$1(315,`suiColour`),Fu$1(),rs$1(316,`td`),RC$1(317,`Set the label colour. Allowed values could be `),rs$1(318,`span`,7),RC$1(319,`red`),Fu$1(),RC$1(320,` | `),rs$1(321,`span`,7),RC$1(322,`orange`),Fu$1(),RC$1(323,` | `),rs$1(324,`span`,7),RC$1(325,`yellow`),Fu$1(),RC$1(326,` | `),rs$1(327,`span`,7),RC$1(328,`olive`),Fu$1(),RC$1(329,` | `),rs$1(330,`span`,7),RC$1(331,`green`),Fu$1(),RC$1(332,` | `),rs$1(333,`span`,7),RC$1(334,`teal`),Fu$1(),RC$1(335,` | `),rs$1(336,`span`,7),RC$1(337,`blue`),Fu$1(),RC$1(338,` | `),rs$1(339,`span`,7),RC$1(340,`violet`),Fu$1(),RC$1(341,` | `),rs$1(342,`span`,7),RC$1(343,`purple`),Fu$1(),RC$1(344,` | `),rs$1(345,`span`,7),RC$1(346,`pink`),Fu$1(),RC$1(347,` | `),rs$1(348,`span`,7),RC$1(349,`brown`),Fu$1(),RC$1(350,` | `),rs$1(351,`span`,7),RC$1(352,`grey`),Fu$1(),RC$1(353,` | `),rs$1(354,`span`,7),RC$1(355,`black`),Fu$1(),RC$1(356,` | `),rs$1(357,`span`,7),RC$1(358,`null`),Fu$1()(),rs$1(359,`td`)(360,`div`,8),RC$1(361,` string `),Fu$1()(),rs$1(362,`td`)(363,`div`,9),RC$1(364,` null `),Fu$1()()(),rs$1(365,`tr`)(366,`td`),RC$1(367,`suiTag`),Fu$1(),rs$1(368,`td`),RC$1(369,`Format a label to appear as a tag.`),Fu$1(),rs$1(370,`td`)(371,`div`,8),RC$1(372,` boolean `),Fu$1()(),rs$1(373,`td`)(374,`div`,9),RC$1(375,` false `),Fu$1()()(),rs$1(376,`tr`)(377,`td`),RC$1(378,`suiCircular`),Fu$1(),rs$1(379,`td`),RC$1(380,`Apply circular style to label`),Fu$1(),rs$1(381,`td`)(382,`div`,8),RC$1(383,` boolean `),Fu$1()(),rs$1(384,`td`)(385,`div`,9),RC$1(386,` false `),Fu$1()()()()()())}var Fs=(()=>{class n{constructor(o){this.snippetStd=zo,this.snippetImg=Ho,this.snippetImg2=ko,this.snippetImg3=Ro,this.snippetPointing=Go,this.snippetPointing2=qo,this.snippetCorner=jo,this.snippetTag=Vo,this.snippetRibbon=Oo,this.snippetRibbon2=No,this.snippetAttached=Uo,this.snippetHorizontal=Wo,this.snippetFloating=Qo,this.snippetDetail=Yo,this.snippetIcon=Jo,this.snippetImage4=Xo,this.snippetLink=Ko,this.snippetCircular=$o,this.snippetColouredEmpty=Zo,this.snippetBasic=es,this.snippetColoured=ts,this.snippetSize=is,this.snippetGroupSize=ns,this.snippetGroupColour=as,this.snippetGroupTag=ls,this.snippetGroupCircular=os,o.setTitle(`Label | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-labels`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Label`,`subHeader`,`A label displays content classification`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,ph,152,26,`div`,1)(2,ch,387,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,ds,ms,rs,us,ps,cs,vs,Ss,gs,xs,hs,fs,Es,Cs,bs,ys,Ds,Is,_s,Ls,Ts,ws,Ms,As,Bs,Ps],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var zs=`<img sui-image
+     suiSize="small"
+     src="https://semantic-ui.com/images/wireframe/image.png">
+`;var Hs=`<div sui-image
+     suiSize="small">
+  <img src="https://semantic-ui.com/images/wireframe/image.png">
+</div>
+`;var ks=`<div sui-image
+     suiSize="small">
+  <svg width="150" height="150">
+    <image xlink:href="https://semantic-ui.com/images/wireframe/image.png" x="0" y="0" width="100%"
+           height="100%"></image>
+  </svg>
+</div>
+`;var Rs=`<a sui-image
+   suiSize="medium"
+   href="https://google.com">
+  <img src="https://semantic-ui.com/images/wireframe/image-text.png">
+</a>
+`;var Gs=`<img sui-image
+     suiHidden
+     src="https://semantic-ui.com/images/wireframe/image.png">
+`;var qs=`<img sui-image
+     disabled
+     suiSize="medium"
+     src="https://semantic-ui.com/images/wireframe/image.png">
+`;var js=`<img sui-image
+     suiAvatar
+     src="https://semantic-ui.com/images/wireframe/square-image.png">
+<span>Username</span>
+`;var Vs=`<img sui-image
+     suiBordered
+     suiSize="medium"
+     src="https://semantic-ui.com/images/wireframe/white-image.png">
+`;var Os=`<img sui-image
+     suiFluid
+     src="https://semantic-ui.com/images/wireframe/image.png">
+`;var Ns=`<img sui-image
+     suiRounded
+     suiSize="medium"
+     src="https://semantic-ui.com/images/wireframe/square-image.png">
+`;var Us=`<img sui-image
+     suiCircular
+     suiSize="medium"
+     src="https://semantic-ui.com/images/wireframe/square-image.png">
+`;var Ws=`<img sui-image
+     suiSize="tiny"
+     suiAlignment="top aligned"
+     src="https://semantic-ui.com/images/wireframe/square-image.png">
+<span>Top Aligned</span>
+<div sui-divider></div>
+<img sui-image
+     suiSize="tiny"
+     suiAlignment="middle aligned"
+     src="https://semantic-ui.com/images/wireframe/square-image.png">
+<span>Middle Aligned</span>
+<div sui-divider></div>
+<img sui-image
+     suiSize="tiny"
+     suiAlignment="bottom aligned"
+     src="https://semantic-ui.com/images/wireframe/square-image.png">
+<span>Bottom Aligned</span>
+`;var Qs=`<div sui-segment>
+  <img sui-image
+       suiCentered
+       suiSize="medium"
+       src="https://semantic-ui.com/images/wireframe/image.png">
+  <p>Te eum doming eirmod, nominati pertinacia argumentum ad his. Ex eam alia facete scriptorem, est autem
+    aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque
+    electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.</p>
+  <p>Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo.
+    Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide
+    phaedrum, vim vivendum maiestatis in.</p>
+  <img sui-image
+       suiCentered
+       suiSize="small"
+       src="https://semantic-ui.com/images/wireframe/text-image.png">
+  <p>Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no
+    illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te
+    eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum
+    postulant per id.</p>
+</div>
+`;var Ys=`<div sui-segment>
+  <p>
+    Te eum doming eirmod, nominati pertinacia <img sui-image suiSize="mini" suiSpaced="spaced"
+                                                   src="https://semantic-ui.com/images/wireframe/image.png">
+    argumentum ad his. Ex eam alia facete scriptorem, est autem aliquip detraxit at. Usu ocurreret referrentur
+    at, cu epicurei appellantur vix. Cum ea laoreet recteque electram, eos choro alterum definiebas in. Vim
+    dolorum definiebas an. Mei ex natum rebum iisque.</p>
+</div>
+`;var Js=`<p><img sui-image suiSize="mini" suiSpaced="right spaced"
+        src="https://semantic-ui.com/images/wireframe/image.png">Audiam quaerendum eu sea, pro omittam
+  definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo. Vis sint solet expetenda ne, his te
+  phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide phaedrum, vim vivendum maiestatis in.
+</p>
+<p>Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no illum
+  aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te eam, wisi
+  everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum postulant per
+  id.<img sui-image suiSize="mini" suiSpaced="left spaced"
+          src="https://semantic-ui.com/images/wireframe/image.png"></p>
+`;var Xs=`<div sui-segment>
+  <img sui-image suiSize="small" suiFloated="left floated"
+       src="https://semantic-ui.com/images/wireframe/text-image.png">
+  <p>Te eum doming eirmod, nominati pertinacia argumentum ad his. Ex eam alia facete scriptorem, est autem
+    aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque
+    electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.</p>
+  <img sui-image suiSize="small" suiFloated="right floated"
+       src="https://semantic-ui.com/images/wireframe/text-image.png">
+  <p>Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo.
+    Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide
+    phaedrum, vim vivendum maiestatis in.</p>
+  <p>Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no
+    illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te
+    eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum
+    postulant per id.</p>
+</div>
+`;var Ks=`<table sui-table
+       suiDefinition>
+  <thead>
+  <tr>
+    <th>Class Name</th>
+    <th>Size</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>Mini</td>
+    <td>35px</td>
+  </tr>
+  <tr>
+    <td>Tiny</td>
+    <td>80px</td>
+  </tr>
+  <tr>
+    <td>Small</td>
+    <td>150px</td>
+  </tr>
+  <tr>
+    <td>Medium</td>
+    <td>300px</td>
+  </tr>
+  <tr>
+    <td>Large</td>
+    <td>450px</td>
+  </tr>
+  <tr>
+    <td>Big</td>
+    <td>600px</td>
+  </tr>
+  <tr>
+    <td>Huge</td>
+    <td>800px</td>
+  </tr>
+  <tr>
+    <td>Massive</td>
+    <td>960px</td>
+  </tr>
+  </tbody>
+</table>
+<div class="image-sizes">
+  <img sui-image suiSize="mini" src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image suiSize="tiny" src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image suiSize="small" src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image suiSize="medium" src="https://semantic-ui.com/images/wireframe/image.png">
+</div>
+`;var $s=`<div sui-images
+     suiSize="tiny">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+</div>
+`;var Zs=`<div sui-images
+     suiSize="small">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+  <img sui-image src="https://semantic-ui.com/images/wireframe/image.png">
+</div>
+`;var ed=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-basic-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`suiSize`,`small`,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var td=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-basic-inner-img-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-image`,``,`suiSize`,`small`],[`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`img`,1),Fu$1())},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var id=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-basic-inner-svg-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-image`,``,`suiSize`,`small`],[`width`,`150`,`height`,`150`],[0,`xlink`,`href`,`https://semantic-ui.com/images/wireframe/image.png`,`x`,`0`,`y`,`0`,`width`,`100%`,`height`,`100%`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Zd$1(),rs$1(1,`svg`,1),Hh$1(2,`image`,2),Fu$1()())},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var nd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-image-link-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-image`,``,`suiSize`,`medium`,`href`,`https://google.com`],[`src`,`https://semantic-ui.com/images/wireframe/image-text.png`]],template:function(l,s){l&1&&(rs$1(0,`a`,0),Hh$1(1,`img`,1),Fu$1())},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var ad=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-hidden-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`suiHidden`,``,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var ld=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-disabled-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`disabled`,``,`suiSize`,`medium`,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var od=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-avatar-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-image`,``,`suiAvatar`,``,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`]],template:function(l,s){l&1&&(Hh$1(0,`img`,0),rs$1(1,`span`),RC$1(2,`Username`),Fu$1())},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var sd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-bordered-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`suiBordered`,``,`suiSize`,`medium`,`src`,`https://semantic-ui.com/images/wireframe/white-image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var dd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-fluid-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`suiFluid`,``,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var md=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-rounded-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`suiRounded`,``,`suiSize`,`medium`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var rd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-circular-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-image`,``,`suiCircular`,``,`suiSize`,`medium`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`]],template:function(l,s){l&1&&Hh$1(0,`img`,0)},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var ud=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-vertical-aligned-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-image`,``,`suiSize`,`tiny`,`suiAlignment`,`top aligned`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`],[`sui-divider`,``],[`sui-image`,``,`suiSize`,`tiny`,`suiAlignment`,`middle aligned`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`],[`sui-image`,``,`suiSize`,`tiny`,`suiAlignment`,`bottom aligned`,`src`,`https://semantic-ui.com/images/wireframe/square-image.png`]],template:function(l,s){l&1&&(Hh$1(0,`img`,0),rs$1(1,`span`),RC$1(2,`Top Aligned`),Fu$1(),Hh$1(3,`div`,1)(4,`img`,2),rs$1(5,`span`),RC$1(6,`Middle Aligned`),Fu$1(),Hh$1(7,`div`,1)(8,`img`,3),rs$1(9,`span`),RC$1(10,`Bottom Aligned`),Fu$1())},dependencies:[z,_i$1],encapsulation:2,changeDetection:1})}}return n})();var pd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-centered-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``],[`sui-image`,``,`suiCentered`,``,`suiSize`,`medium`,`src`,`https://semantic-ui.com/images/wireframe/image.png`],[`sui-image`,``,`suiCentered`,``,`suiSize`,`small`,`src`,`https://semantic-ui.com/images/wireframe/text-image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`img`,1),rs$1(2,`p`),RC$1(3,`Te eum doming eirmod, nominati pertinacia argumentum ad his. Ex eam alia facete scriptorem, est autem aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.`),Fu$1(),rs$1(4,`p`),RC$1(5,`Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo. Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide phaedrum, vim vivendum maiestatis in.`),Fu$1(),Hh$1(6,`img`,2),rs$1(7,`p`),RC$1(8,`Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum postulant per id.`),Fu$1()())},dependencies:[z,ze$1],encapsulation:2,changeDetection:1})}}return n})();var cd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-spaced-example`]],standalone:!1,decls:5,vars:0,consts:[[`sui-segment`,``],[`sui-image`,``,`suiSize`,`mini`,`suiSpaced`,`spaced`,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,` Te eum doming eirmod, nominati pertinacia `),Hh$1(3,`img`,1),RC$1(4,` argumentum ad his. Ex eam alia facete scriptorem, est autem aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.`),Fu$1()())},dependencies:[z,ze$1],encapsulation:2,changeDetection:1})}}return n})();var vd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-spaced-alt-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-image`,``,`suiSize`,`mini`,`suiSpaced`,`right spaced`,`src`,`https://semantic-ui.com/images/wireframe/image.png`],[`sui-image`,``,`suiSize`,`mini`,`suiSpaced`,`left spaced`,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&(rs$1(0,`p`),Hh$1(1,`img`,0),RC$1(2,`Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo. Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide phaedrum, vim vivendum maiestatis in.
+`),Fu$1(),rs$1(3,`p`),RC$1(4,`Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum postulant per id.`),Hh$1(5,`img`,1),Fu$1())},dependencies:[z],encapsulation:2,changeDetection:1})}}return n})();var Sd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-floated-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``],[`sui-image`,``,`suiSize`,`small`,`suiFloated`,`left floated`,`src`,`https://semantic-ui.com/images/wireframe/text-image.png`],[`sui-image`,``,`suiSize`,`small`,`suiFloated`,`right floated`,`src`,`https://semantic-ui.com/images/wireframe/text-image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`img`,1),rs$1(2,`p`),RC$1(3,`Te eum doming eirmod, nominati pertinacia argumentum ad his. Ex eam alia facete scriptorem, est autem aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.`),Fu$1(),Hh$1(4,`img`,2),rs$1(5,`p`),RC$1(6,`Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo. Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide phaedrum, vim vivendum maiestatis in.`),Fu$1(),rs$1(7,`p`),RC$1(8,`Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum postulant per id.`),Fu$1()())},dependencies:[z,ze$1],encapsulation:2,changeDetection:1})}}return n})();var gd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-size-example`]],standalone:!1,decls:53,vars:0,consts:[[`sui-table`,``,`suiDefinition`,``],[1,`image-sizes`],[`sui-image`,``,`suiSize`,`mini`,`src`,`https://semantic-ui.com/images/wireframe/image.png`],[`sui-image`,``,`suiSize`,`tiny`,`src`,`https://semantic-ui.com/images/wireframe/image.png`],[`sui-image`,``,`suiSize`,`small`,`src`,`https://semantic-ui.com/images/wireframe/image.png`],[`sui-image`,``,`suiSize`,`medium`,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&(rs$1(0,`table`,0)(1,`thead`)(2,`tr`)(3,`th`),RC$1(4,`Class Name`),Fu$1(),rs$1(5,`th`),RC$1(6,`Size`),Fu$1()()(),rs$1(7,`tbody`)(8,`tr`)(9,`td`),RC$1(10,`Mini`),Fu$1(),rs$1(11,`td`),RC$1(12,`35px`),Fu$1()(),rs$1(13,`tr`)(14,`td`),RC$1(15,`Tiny`),Fu$1(),rs$1(16,`td`),RC$1(17,`80px`),Fu$1()(),rs$1(18,`tr`)(19,`td`),RC$1(20,`Small`),Fu$1(),rs$1(21,`td`),RC$1(22,`150px`),Fu$1()(),rs$1(23,`tr`)(24,`td`),RC$1(25,`Medium`),Fu$1(),rs$1(26,`td`),RC$1(27,`300px`),Fu$1()(),rs$1(28,`tr`)(29,`td`),RC$1(30,`Large`),Fu$1(),rs$1(31,`td`),RC$1(32,`450px`),Fu$1()(),rs$1(33,`tr`)(34,`td`),RC$1(35,`Big`),Fu$1(),rs$1(36,`td`),RC$1(37,`600px`),Fu$1()(),rs$1(38,`tr`)(39,`td`),RC$1(40,`Huge`),Fu$1(),rs$1(41,`td`),RC$1(42,`800px`),Fu$1()(),rs$1(43,`tr`)(44,`td`),RC$1(45,`Massive`),Fu$1(),rs$1(46,`td`),RC$1(47,`960px`),Fu$1()()()(),rs$1(48,`div`,1),Hh$1(49,`img`,2)(50,`img`,3)(51,`img`,4)(52,`img`,5),Fu$1())},dependencies:[U$1,z],encapsulation:2,changeDetection:1})}}return n})();var xd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-group-size-example`]],standalone:!1,decls:5,vars:0,consts:[[`sui-images`,``,`suiSize`,`tiny`],[`sui-image`,``,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`img`,1)(2,`img`,1)(3,`img`,1)(4,`img`,1),Fu$1())},dependencies:[z,x],encapsulation:2,changeDetection:1})}}return n})();var hd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image-group-size-alt-example`]],standalone:!1,decls:5,vars:0,consts:[[`sui-images`,``,`suiSize`,`small`],[`sui-image`,``,`src`,`https://semantic-ui.com/images/wireframe/image.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`img`,1)(2,`img`,1)(3,`img`,1)(4,`img`,1),Fu$1())},dependencies:[z,x],encapsulation:2,changeDetection:1})}}return n})();function Fh(n,p){n&1&&Hh$1(0,`doc-image-basic-example`)}function zh(n,p){n&1&&Hh$1(0,`doc-image-basic-inner-img-example`)}function Hh(n,p){n&1&&Hh$1(0,`doc-image-basic-inner-svg-example`)}function kh(n,p){n&1&&Hh$1(0,`doc-image-image-link-example`)}function Rh(n,p){n&1&&Hh$1(0,`doc-image-hidden-example`)}function Gh(n,p){n&1&&Hh$1(0,`doc-image-disabled-example`)}function qh(n,p){n&1&&Hh$1(0,`doc-image-avatar-example`)}function jh(n,p){n&1&&Hh$1(0,`doc-image-bordered-example`)}function Vh(n,p){n&1&&Hh$1(0,`doc-image-fluid-example`)}function Oh(n,p){n&1&&Hh$1(0,`doc-image-rounded-example`)}function Nh(n,p){n&1&&Hh$1(0,`doc-image-circular-example`)}function Uh(n,p){n&1&&Hh$1(0,`doc-image-vertical-aligned-example`)}function Wh(n,p){n&1&&Hh$1(0,`doc-image-centered-example`)}function Qh(n,p){n&1&&Hh$1(0,`doc-image-spaced-example`)}function Yh(n,p){n&1&&Hh$1(0,`doc-image-spaced-alt-example`)}function Jh(n,p){n&1&&Hh$1(0,`doc-image-floated-example`)}function Xh(n,p){n&1&&Hh$1(0,`doc-image-size-example`)}function Kh(n,p){n&1&&Hh$1(0,`doc-image-group-size-example`)}function $h(n,p){n&1&&Hh$1(0,`doc-image-group-size-alt-example`)}function Zh(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Image`),Fu$1(),rs$1(6,`p`),RC$1(7,`An image`),Fu$1(),rs$1(8,`div`,5),RC$1(9,` Unless a size is specified, images will use the original dimensions of the image up to the size of its container. `),Fu$1(),Hh$1(10,`br`),rs$1(11,`div`,6),RC$1(12,` You can specify an `),rs$1(13,`code`),RC$1(14,`img`),Fu$1(),RC$1(15,` or `),rs$1(16,`code`),RC$1(17,`svg`),Fu$1(),RC$1(18,` as a `),rs$1(19,`code`),RC$1(20,`sui-image`),Fu$1(),RC$1(21,` or use a child element. `),Fu$1(),Hh$1(22,`br`),Lh(23,Fh,1,0,`ng-template`,7),Fu$1(),rs$1(24,`doc-code-sample`,3),Lh(25,zh,1,0,`ng-template`,7),Fu$1(),rs$1(26,`doc-code-sample`,3),Lh(27,Hh,1,0,`ng-template`,7),Fu$1(),rs$1(28,`doc-code-sample`,3)(29,`h3`,4),RC$1(30,`Image Link`),Fu$1(),rs$1(31,`p`),RC$1(32,`An image can be formatted to link to other content`),Fu$1(),Lh(33,kh,1,0,`ng-template`,7),Fu$1(),Hh$1(34,`br`),rs$1(35,`h2`,2),RC$1(36,`States`),Fu$1(),rs$1(37,`doc-code-sample`,3)(38,`h3`,4),RC$1(39,`Hidden`),Fu$1(),rs$1(40,`p`),RC$1(41,`An image can be hidden`),Fu$1(),Lh(42,Rh,1,0,`ng-template`,7),Fu$1(),rs$1(43,`doc-code-sample`,3)(44,`h3`,4),RC$1(45,`Disabled`),Fu$1(),rs$1(46,`p`),RC$1(47,`An image can show that it is disabled and cannot be selected`),Fu$1(),Lh(48,Gh,1,0,`ng-template`,7),Fu$1(),Hh$1(49,`br`),rs$1(50,`h2`,2),RC$1(51,`Variations`),Fu$1(),rs$1(52,`doc-code-sample`,3)(53,`h3`,4),RC$1(54,`Avatar`),Fu$1(),rs$1(55,`p`),RC$1(56,`An image may be formatted to appear inline with text as an avatar`),Fu$1(),Lh(57,qh,1,0,`ng-template`,7),Fu$1(),rs$1(58,`doc-code-sample`,3)(59,`h3`,4),RC$1(60,`Bordered`),Fu$1(),rs$1(61,`p`),RC$1(62,`An image may include a border to emphasize the edges of white or transparent content`),Fu$1(),Lh(63,jh,1,0,`ng-template`,7),Fu$1(),rs$1(64,`doc-code-sample`,3)(65,`h3`,4),RC$1(66,`Fluid`),Fu$1(),rs$1(67,`p`),RC$1(68,`An image can take up the width of its container`),Fu$1(),Lh(69,Vh,1,0,`ng-template`,7),Fu$1(),rs$1(70,`doc-code-sample`,3)(71,`h3`,4),RC$1(72,`Rounded`),Fu$1(),rs$1(73,`p`),RC$1(74,`An image may appear rounded`),Fu$1(),Lh(75,Oh,1,0,`ng-template`,7),Fu$1(),rs$1(76,`doc-code-sample`,3)(77,`h3`,4),RC$1(78,`Circular`),Fu$1(),rs$1(79,`p`),RC$1(80,`An image may appear circular`),Fu$1(),Lh(81,Nh,1,0,`ng-template`,7),Fu$1(),rs$1(82,`doc-code-sample`,3)(83,`h3`,4),RC$1(84,`Vertically Aligned`),Fu$1(),rs$1(85,`p`),RC$1(86,`An image can specify its vertical alignment`),Fu$1(),Lh(87,Uh,1,0,`ng-template`,7),Fu$1(),rs$1(88,`doc-code-sample`,3)(89,`h3`,4),RC$1(90,`Centered`),Fu$1(),rs$1(91,`p`),RC$1(92,`An image can appear centered in a content block`),Fu$1(),Lh(93,Wh,1,0,`ng-template`,7),Fu$1(),rs$1(94,`doc-code-sample`,3)(95,`h3`,4),RC$1(96,`Spaced`),Fu$1(),rs$1(97,`p`),RC$1(98,`An image can specify that it needs an additional spacing to separate it from nearby content`),Fu$1(),Lh(99,Qh,1,0,`ng-template`,7),Fu$1(),rs$1(100,`doc-code-sample`,3),Lh(101,Yh,1,0,`ng-template`,7),Fu$1(),rs$1(102,`doc-code-sample`,3)(103,`h3`,4),RC$1(104,`Floated`),Fu$1(),rs$1(105,`p`),RC$1(106,`An image can sit to the left or right of other content`),Fu$1(),Lh(107,Jh,1,0,`ng-template`,7),Fu$1(),rs$1(108,`doc-code-sample`,3)(109,`h3`,4),RC$1(110,`Size`),Fu$1(),rs$1(111,`p`),RC$1(112,`An image can sit to the left or right of other content`),Fu$1(),rs$1(113,`div`,6),RC$1(114,` Semantic uses arbitrary default values for image sizes from mini to massive. It is recommended to update these with values used in your project in `),rs$1(115,`code`),RC$1(116,`image.variables`),Fu$1(),RC$1(117,`. `),Fu$1(),Lh(118,Xh,1,0,`ng-template`,7),Fu$1(),Hh$1(119,`br`),rs$1(120,`h2`,2),RC$1(121,`Groups`),Fu$1(),rs$1(122,`doc-code-sample`,3)(123,`h3`,4),RC$1(124,`Size`),Fu$1(),rs$1(125,`p`),RC$1(126,`A group of images can be formatted to have the same size`),Fu$1(),Lh(127,Kh,1,0,`ng-template`,7),Fu$1(),rs$1(128,`doc-code-sample`,3),Lh(129,$h,1,0,`ng-template`,7),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetBasic),HD(21),Bh(`templateCode`,o.snippetBasicInnerImg),HD(2),Bh(`templateCode`,o.snippetBasicInnerSvg),HD(2),Bh(`templateCode`,o.snippetImageLink),HD(9),Bh(`templateCode`,o.snippetHidden),HD(6),Bh(`templateCode`,o.snippetDisabled),HD(9),Bh(`templateCode`,o.snippetAvatar),HD(6),Bh(`templateCode`,o.snippetBordered),HD(6),Bh(`templateCode`,o.snippetFluid),HD(6),Bh(`templateCode`,o.snippetRounded),HD(6),Bh(`templateCode`,o.snippetCircular),HD(6),Bh(`templateCode`,o.snippetAlignment),HD(6),Bh(`templateCode`,o.snippetCentered),HD(6),Bh(`templateCode`,o.snippetSpaced),HD(6),Bh(`templateCode`,o.snippetSpacedAlt),HD(2),Bh(`templateCode`,o.snippetFloated),HD(6),Bh(`templateCode`,o.snippetSize),HD(14),Bh(`templateCode`,o.snippetGroupSize),HD(6),Bh(`templateCode`,o.snippetGroupSizeAlt)}}function ef(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-image`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,8)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiSize`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the image size. Allowed values could be `),rs$1(22,`span`,9),RC$1(23,`mini`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,9),RC$1(26,`tiny`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,9),RC$1(29,`small`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,9),RC$1(32,`medium`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,9),RC$1(35,`big`),Fu$1(),RC$1(36,` | `),rs$1(37,`span`,9),RC$1(38,`huge`),Fu$1(),RC$1(39,` | `),rs$1(40,`span`,9),RC$1(41,`massive`),Fu$1(),RC$1(42,` | `),rs$1(43,`span`,9),RC$1(44,`null`),Fu$1()(),rs$1(45,`td`)(46,`div`,10),RC$1(47,` string `),Fu$1()(),rs$1(48,`td`)(49,`div`,11),RC$1(50,` null `),Fu$1()()(),rs$1(51,`tr`)(52,`td`),RC$1(53,`suiAlignment`),Fu$1(),rs$1(54,`td`),RC$1(55,`Set the image alignment. Allowed values could be `),rs$1(56,`span`,9),RC$1(57,`top aligned`),Fu$1(),RC$1(58,` | `),rs$1(59,`span`,9),RC$1(60,`bottom aligned`),Fu$1(),RC$1(61,` | `),rs$1(62,`span`,9),RC$1(63,`middle aligned`),Fu$1(),RC$1(64,` | `),rs$1(65,`span`,9),RC$1(66,`null`),Fu$1()(),rs$1(67,`td`)(68,`div`,10),RC$1(69,` string `),Fu$1()(),rs$1(70,`td`)(71,`div`,11),RC$1(72,` null `),Fu$1()()(),rs$1(73,`tr`)(74,`td`),RC$1(75,`suiFloated`),Fu$1(),rs$1(76,`td`),RC$1(77,`Set the image floatation. Allowed values could be `),rs$1(78,`span`,9),RC$1(79,`left floated`),Fu$1(),RC$1(80,` | `),rs$1(81,`span`,9),RC$1(82,`right floated`),Fu$1(),RC$1(83,` | `),rs$1(84,`span`,9),RC$1(85,`null`),Fu$1()(),rs$1(86,`td`)(87,`div`,10),RC$1(88,` string `),Fu$1()(),rs$1(89,`td`)(90,`div`,11),RC$1(91,` null `),Fu$1()()(),rs$1(92,`tr`)(93,`td`),RC$1(94,`suiSpaced`),Fu$1(),rs$1(95,`td`),RC$1(96,`Set the image space. Allowed values could be `),rs$1(97,`span`,9),RC$1(98,`left spaced`),Fu$1(),RC$1(99,` | `),rs$1(100,`span`,9),RC$1(101,`right spaced`),Fu$1(),RC$1(102,` | `),rs$1(103,`span`,9),RC$1(104,`spaced`),Fu$1(),RC$1(105,` | `),rs$1(106,`span`,9),RC$1(107,`null`),Fu$1()(),rs$1(108,`td`)(109,`div`,10),RC$1(110,` string `),Fu$1()(),rs$1(111,`td`)(112,`div`,11),RC$1(113,` null `),Fu$1()()(),rs$1(114,`tr`)(115,`td`),RC$1(116,`suiHidden`),Fu$1(),rs$1(117,`td`),RC$1(118,` Determine if the image is hidden `),Fu$1(),rs$1(119,`td`)(120,`div`,10),RC$1(121,` boolean `),Fu$1()(),rs$1(122,`td`)(123,`div`,11),RC$1(124,` false `),Fu$1()()(),rs$1(125,`tr`)(126,`td`),RC$1(127,`disabled`),Fu$1(),rs$1(128,`td`),RC$1(129,` Determine if the image is disabled `),Fu$1(),rs$1(130,`td`)(131,`div`,10),RC$1(132,` boolean `),Fu$1()(),rs$1(133,`td`)(134,`div`,11),RC$1(135,` false `),Fu$1()()(),rs$1(136,`tr`)(137,`td`),RC$1(138,`suiAvatar`),Fu$1(),rs$1(139,`td`),RC$1(140,` Determine if the image is an avatar `),Fu$1(),rs$1(141,`td`)(142,`div`,10),RC$1(143,` boolean `),Fu$1()(),rs$1(144,`td`)(145,`div`,11),RC$1(146,` false `),Fu$1()()(),rs$1(147,`tr`)(148,`td`),RC$1(149,`suiBordered`),Fu$1(),rs$1(150,`td`),RC$1(151,` Determine if the image is bordered `),Fu$1(),rs$1(152,`td`)(153,`div`,10),RC$1(154,` boolean `),Fu$1()(),rs$1(155,`td`)(156,`div`,11),RC$1(157,` false `),Fu$1()()(),rs$1(158,`tr`)(159,`td`),RC$1(160,`suiFluid`),Fu$1(),rs$1(161,`td`),RC$1(162,` Determine if the image is fluid `),Fu$1(),rs$1(163,`td`)(164,`div`,10),RC$1(165,` boolean `),Fu$1()(),rs$1(166,`td`)(167,`div`,11),RC$1(168,` false `),Fu$1()()(),rs$1(169,`tr`)(170,`td`),RC$1(171,`suiRounded`),Fu$1(),rs$1(172,`td`),RC$1(173,` Determine if the image is rounded `),Fu$1(),rs$1(174,`td`)(175,`div`,10),RC$1(176,` boolean `),Fu$1()(),rs$1(177,`td`)(178,`div`,11),RC$1(179,` false `),Fu$1()()(),rs$1(180,`tr`)(181,`td`),RC$1(182,`suiCircular`),Fu$1(),rs$1(183,`td`),RC$1(184,` Determine if the image is circular `),Fu$1(),rs$1(185,`td`)(186,`div`,10),RC$1(187,` boolean `),Fu$1()(),rs$1(188,`td`)(189,`div`,11),RC$1(190,` false `),Fu$1()()(),rs$1(191,`tr`)(192,`td`),RC$1(193,`suiCentered`),Fu$1(),rs$1(194,`td`),RC$1(195,` Determine if the image is centered `),Fu$1(),rs$1(196,`td`)(197,`div`,10),RC$1(198,` boolean `),Fu$1()(),rs$1(199,`td`)(200,`div`,11),RC$1(201,` false `),Fu$1()()()()(),rs$1(202,`h2`,2),RC$1(203,`sui-images`),Fu$1(),rs$1(204,`h4`,4),RC$1(205,`Properties`),Fu$1(),rs$1(206,`table`,8)(207,`thead`)(208,`tr`)(209,`th`),RC$1(210,`Property`),Fu$1(),rs$1(211,`th`),RC$1(212,`Description`),Fu$1(),rs$1(213,`th`),RC$1(214,`Type`),Fu$1(),rs$1(215,`th`),RC$1(216,`Default`),Fu$1()()(),rs$1(217,`tbody`)(218,`tr`)(219,`td`),RC$1(220,`suiSize`),Fu$1(),rs$1(221,`td`),RC$1(222,`Set the image group size. Allowed values could be `),rs$1(223,`span`,9),RC$1(224,`mini`),Fu$1(),RC$1(225,` | `),rs$1(226,`span`,9),RC$1(227,`tiny`),Fu$1(),RC$1(228,` | `),rs$1(229,`span`,9),RC$1(230,`small`),Fu$1(),RC$1(231,` | `),rs$1(232,`span`,9),RC$1(233,`medium`),Fu$1(),RC$1(234,` | `),rs$1(235,`span`,9),RC$1(236,`big`),Fu$1(),RC$1(237,` | `),rs$1(238,`span`,9),RC$1(239,`huge`),Fu$1(),RC$1(240,` | `),rs$1(241,`span`,9),RC$1(242,`massive`),Fu$1(),RC$1(243,` | `),rs$1(244,`span`,9),RC$1(245,`null`),Fu$1()(),rs$1(246,`td`)(247,`div`,10),RC$1(248,` string `),Fu$1()(),rs$1(249,`td`)(250,`div`,11),RC$1(251,` null `),Fu$1()()()()()())}var fd=(()=>{class n{constructor(o){this.snippetBasic=zs,this.snippetBasicInnerImg=Hs,this.snippetBasicInnerSvg=ks,this.snippetImageLink=Rs,this.snippetHidden=Gs,this.snippetDisabled=qs,this.snippetAvatar=js,this.snippetBordered=Vs,this.snippetFluid=Os,this.snippetRounded=Ns,this.snippetCircular=Us,this.snippetAlignment=Ws,this.snippetCentered=Qs,this.snippetSpaced=Ys,this.snippetSpacedAlt=Js,this.snippetFloated=Xs,this.snippetSize=Ks,this.snippetGroupSize=$s,this.snippetGroupSizeAlt=Zs,o.setTitle(`Image | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-image`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Image`,`subHeader`,`An image is a graphic representation of something`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`sui-message`,``],[`sui-message`,``,`suiState`,`info`],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,Zh,130,19,`div`,1)(2,ef,252,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,ed,td,id,nd,ad,ld,od,sd,dd,md,rd,ud,pd,cd,vd,Sd,gd,xd,hd],styles:[`.image-sizes[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{margin-top:1.5rem;margin-bottom:1.5rem}`],changeDetection:1})}}return n})();var Ed=`<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader></div>
+  </ng-template>
+</div>
+`;var Cd=`<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText>
+      Loading
+    </div>
+  </ng-template>
+</div>
+`;var bd=`<div sui-segment
+     sui-dimmer
+     suiDimmerInverted
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText>
+      Loading
+    </div>
+  </ng-template>
+</div>
+`;var yd=`<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiIndeterminate
+         suiText>
+      Preparing Files
+    </div>
+  </ng-template>
+</div>
+`;var Dd=`<div sui-segment>
+  <div sui-loader
+       suiActive></div>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var Id=`<div sui-segment>
+  <div sui-loader
+       disabled></div>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var _d=`<div sui-loader
+     suiActive
+     suiInline="normal">
+</div>
+`;var Ld=`<div sui-loader
+     suiActive
+     suiInline="centered">
+</div>
+`;var Td=`<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="mini">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="tiny">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="small">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="medium">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="large">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="big">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="huge">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     dimmed="true">
+  <doc-wireframe type="paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="massive">
+      Loading
+    </div>
+  </ng-template>
+</div>
+`;var wd=`<div sui-segment
+     suiInverted>
+  <div sui-loader
+       suiActive
+       suiInverted>
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+</div>
+`;var Md=`<div sui-segment
+     sui-dimmer
+     suiDimmerInverted
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="mini">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     suiDimmerInverted
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText>
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     suiDimmerInverted
+     dimmed="true">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="medium">
+      Loading
+    </div>
+  </ng-template>
+</div>
+<div sui-segment
+     sui-dimmer
+     suiDimmerInverted
+     dimmed="true">
+  <doc-wireframe type="paragraph"></doc-wireframe>
+  <ng-template suiDimmerContent>
+    <div sui-loader
+         suiText
+         suiSize="large">
+      Loading
+    </div>
+  </ng-template>
+</div>
+`;var ge=(()=>{class n extends Un$1{constructor(){super(...arguments),this.suiInline=null,this.suiSize=null,this.suiText=!1,this.suiIndeterminate=!1,this.suiActive=!1,this.disabled=!1,this.suiInverted=!1}get classes(){return[`ui`,this.suiSize,J.getPropClass(this.suiIndeterminate,`indeterminate`),J.getPropClass(this.suiText,`text`),J.getPropClass(this.suiActive,`active`),J.getPropClass(this.disabled,`disabled`),this.getInline(),J.getPropClass(this.suiInverted,`inverted`),`loader`].join(` `)}getInline(){let o=`inline`;return this.suiInline?this.suiInline===`centered`?`centered `+o:o:``}static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`sui-loader`,``]],inputs:{suiInline:`suiInline`,suiSize:`suiSize`,suiText:`suiText`,suiIndeterminate:`suiIndeterminate`,suiActive:`suiActive`,disabled:`disabled`,suiInverted:`suiInverted`},exportAs:[`suiLoader`],features:[uo$1]})}}return KT([ve()],n.prototype,`suiText`,void 0),KT([ve()],n.prototype,`suiIndeterminate`,void 0),KT([ve()],n.prototype,`suiActive`,void 0),KT([ve()],n.prototype,`disabled`,void 0),KT([ve()],n.prototype,`suiInverted`,void 0),n})();var lt=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[rl$1]})}}return n})();function vf(n,p){n&1&&Hh$1(0,`div`,3)}function Sf(n,p){n&1&&(rs$1(0,`div`,3),RC$1(1,` Loading `),Fu$1())}function gf(n,p){n&1&&(rs$1(0,`div`,3),RC$1(1,` Loading `),Fu$1())}function xf(n,p){n&1&&(rs$1(0,`div`,3),RC$1(1,` Preparing Files `),Fu$1())}function hf(n,p){n&1&&(rs$1(0,`div`,4),RC$1(1,` Loading `),Fu$1())}function ff(n,p){n&1&&(rs$1(0,`div`,5),RC$1(1,` Loading `),Fu$1())}function Ef(n,p){n&1&&(rs$1(0,`div`,6),RC$1(1,` Loading `),Fu$1())}function Cf(n,p){n&1&&(rs$1(0,`div`,7),RC$1(1,` Loading `),Fu$1())}function bf(n,p){n&1&&(rs$1(0,`div`,8),RC$1(1,` Loading `),Fu$1())}function yf(n,p){n&1&&(rs$1(0,`div`,9),RC$1(1,` Loading `),Fu$1())}function Df(n,p){n&1&&(rs$1(0,`div`,10),RC$1(1,` Loading `),Fu$1())}function If(n,p){n&1&&(rs$1(0,`div`,11),RC$1(1,` Loading `),Fu$1())}function _f(n,p){n&1&&(rs$1(0,`div`,4),RC$1(1,` Loading `),Fu$1())}function Lf(n,p){n&1&&(rs$1(0,`div`,5),RC$1(1,` Loading `),Fu$1())}function Tf(n,p){n&1&&(rs$1(0,`div`,6),RC$1(1,` Loading `),Fu$1())}function wf(n,p){n&1&&(rs$1(0,`div`,7),RC$1(1,` Loading `),Fu$1())}var Ad=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-basic-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`sui-dimmer`,``,`dimmed`,`true`],[`type`,`short-paragraph`],[`suiDimmerContent`,``],[`sui-loader`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Lh(2,vf,1,0,`ng-template`,2),Fu$1())},dependencies:[Dr$1,vt,be,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Bd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-text-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`sui-dimmer`,``,`dimmed`,`true`],[`type`,`short-paragraph`],[`suiDimmerContent`,``],[`sui-loader`,``,`suiText`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Lh(2,Sf,2,0,`ng-template`,2),Fu$1())},dependencies:[Dr$1,vt,be,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Pd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-text-inverted-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`sui-dimmer`,``,`suiDimmerInverted`,``,`dimmed`,`true`],[`type`,`short-paragraph`],[`suiDimmerContent`,``],[`sui-loader`,``,`suiText`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Lh(2,gf,2,0,`ng-template`,2),Fu$1())},dependencies:[Dr$1,vt,be,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Fd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-indeterminate-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`sui-dimmer`,``,`dimmed`,`true`],[`type`,`short-paragraph`],[`suiDimmerContent`,``],[`sui-loader`,``,`suiIndeterminate`,``,`suiText`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Lh(2,xf,2,0,`ng-template`,2),Fu$1())},dependencies:[Dr$1,vt,be,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var zd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-active-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``],[`sui-loader`,``,`suiActive`,``],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`div`,1)(2,`doc-wireframe`,2),Fu$1())},dependencies:[Dr$1,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Hd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-disabled-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``],[`sui-loader`,``,`disabled`,``],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`div`,1)(2,`doc-wireframe`,2),Fu$1())},dependencies:[Dr$1,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var kd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-inline-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-loader`,``,`suiActive`,``,`suiInline`,`normal`]],template:function(l,s){l&1&&Hh$1(0,`div`,0)},dependencies:[ge],encapsulation:2,changeDetection:1})}}return n})();var Rd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-inline-centered-example`]],standalone:!1,decls:1,vars:0,consts:[[`sui-loader`,``,`suiActive`,``,`suiInline`,`centered`]],template:function(l,s){l&1&&Hh$1(0,`div`,0)},dependencies:[ge],encapsulation:2,changeDetection:1})}}return n})();var Gd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-size-example`]],standalone:!1,decls:25,vars:0,consts:[[`sui-segment`,``,`sui-dimmer`,``,`dimmed`,`true`],[`type`,`short-paragraph`],[`suiDimmerContent`,``],[`type`,`paragraph`],[`sui-loader`,``,`suiText`,``,`suiSize`,`mini`],[`sui-loader`,``,`suiText`,``,`suiSize`,`tiny`],[`sui-loader`,``,`suiText`,``,`suiSize`,`small`],[`sui-loader`,``,`suiText`,``,`suiSize`,`medium`],[`sui-loader`,``,`suiText`,``,`suiSize`,`large`],[`sui-loader`,``,`suiText`,``,`suiSize`,`big`],[`sui-loader`,``,`suiText`,``,`suiSize`,`huge`],[`sui-loader`,``,`suiText`,``,`suiSize`,`massive`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Lh(2,hf,2,0,`ng-template`,2),Fu$1(),rs$1(3,`div`,0),Hh$1(4,`doc-wireframe`,1),Lh(5,ff,2,0,`ng-template`,2),Fu$1(),rs$1(6,`div`,0),Hh$1(7,`doc-wireframe`,1),Lh(8,Ef,2,0,`ng-template`,2),Fu$1(),rs$1(9,`div`,0),Hh$1(10,`doc-wireframe`,1),Lh(11,Cf,2,0,`ng-template`,2),Fu$1(),rs$1(12,`div`,0),Hh$1(13,`doc-wireframe`,1)(14,`doc-wireframe`,1),Lh(15,bf,2,0,`ng-template`,2),Fu$1(),rs$1(16,`div`,0),Hh$1(17,`doc-wireframe`,3),Lh(18,yf,2,0,`ng-template`,2),Fu$1(),rs$1(19,`div`,0),Hh$1(20,`doc-wireframe`,3),Lh(21,Df,2,0,`ng-template`,2),Fu$1(),rs$1(22,`div`,0),Hh$1(23,`doc-wireframe`,3),Lh(24,If,2,0,`ng-template`,2),Fu$1())},dependencies:[Dr$1,vt,be,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var qd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-inverted-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-loader`,``,`suiActive`,``,`suiInverted`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`div`,1)(2,`br`)(3,`br`)(4,`br`)(5,`br`),Fu$1())},dependencies:[ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();var jd=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loader-inverted-dimmer-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-segment`,``,`sui-dimmer`,``,`suiDimmerInverted`,``,`dimmed`,`true`],[`type`,`short-paragraph`],[`suiDimmerContent`,``],[`type`,`paragraph`],[`sui-loader`,``,`suiText`,``,`suiSize`,`mini`],[`sui-loader`,``,`suiText`,``],[`sui-loader`,``,`suiText`,``,`suiSize`,`medium`],[`sui-loader`,``,`suiText`,``,`suiSize`,`large`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Lh(2,_f,2,0,`ng-template`,2),Fu$1(),rs$1(3,`div`,0),Hh$1(4,`doc-wireframe`,1),Lh(5,Lf,2,0,`ng-template`,2),Fu$1(),rs$1(6,`div`,0),Hh$1(7,`doc-wireframe`,1)(8,`doc-wireframe`,1),Lh(9,Tf,2,0,`ng-template`,2),Fu$1(),rs$1(10,`div`,0),Hh$1(11,`doc-wireframe`,3),Lh(12,wf,2,0,`ng-template`,2),Fu$1())},dependencies:[Dr$1,vt,be,ge,ze$1],encapsulation:2,changeDetection:1})}}return n})();function Af(n,p){n&1&&Hh$1(0,`doc-loader-basic-example`)}function Bf(n,p){n&1&&Hh$1(0,`doc-loader-text-example`)}function Pf(n,p){n&1&&Hh$1(0,`doc-loader-text-inverted-example`)}function Ff(n,p){n&1&&Hh$1(0,`doc-loader-indeterminate-example`)}function zf(n,p){n&1&&Hh$1(0,`doc-loader-active-example`)}function Hf(n,p){n&1&&Hh$1(0,`doc-loader-disabled-example`)}function kf(n,p){n&1&&Hh$1(0,`doc-loader-inline-example`)}function Rf(n,p){n&1&&Hh$1(0,`doc-loader-inline-centered-example`)}function Gf(n,p){n&1&&Hh$1(0,`doc-loader-size-example`)}function qf(n,p){n&1&&Hh$1(0,`doc-loader-inverted-example`)}function jf(n,p){n&1&&Hh$1(0,`doc-loader-inverted-dimmer-example`)}function Vf(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Loader`),Fu$1(),rs$1(6,`p`),RC$1(7,`A loader`),Fu$1(),rs$1(8,`div`,5),RC$1(9,` Loaders are hidden unless `),rs$1(10,`code`),RC$1(11,`active`),Fu$1(),RC$1(12,` or inside an `),rs$1(13,`a`,6)(14,`code`),RC$1(15,`active dimmer`),Fu$1()(),RC$1(16,`. `),Fu$1(),Lh(17,Af,1,0,`ng-template`,7),Fu$1(),rs$1(18,`doc-code-sample`,3)(19,`h3`,4),RC$1(20,`Text Loader`),Fu$1(),rs$1(21,`p`),RC$1(22,`A loader can contain text`),Fu$1(),Lh(23,Bf,1,0,`ng-template`,7),Fu$1(),rs$1(24,`doc-code-sample`,3),Lh(25,Pf,1,0,`ng-template`,7),Fu$1(),rs$1(26,`h2`,2),RC$1(27,`States`),Fu$1(),rs$1(28,`doc-code-sample`,3)(29,`h3`,4),RC$1(30,`Indeterminate`),Fu$1(),rs$1(31,`p`),RC$1(32,`A loader can show it's unsure of how long a task will take`),Fu$1(),Lh(33,Ff,1,0,`ng-template`,7),Fu$1(),rs$1(34,`doc-code-sample`,3)(35,`h3`,4),RC$1(36,`Active`),Fu$1(),rs$1(37,`p`),RC$1(38,`A loader can be active or visible`),Fu$1(),rs$1(39,`div`,5),RC$1(40,` An active loader may not be clearly visible without using a `),rs$1(41,`a`,6)(42,`code`),RC$1(43,`dimmer`),Fu$1()(),RC$1(44,`. `),Fu$1(),Lh(45,zf,1,0,`ng-template`,7),Fu$1(),rs$1(46,`doc-code-sample`,3)(47,`h3`,4),RC$1(48,`Disabled`),Fu$1(),rs$1(49,`p`),RC$1(50,`A loader can be disabled or hidden`),Fu$1(),Lh(51,Hf,1,0,`ng-template`,7),Fu$1(),rs$1(52,`h2`,2),RC$1(53,`States`),Fu$1(),rs$1(54,`doc-code-sample`,3)(55,`h3`,4),RC$1(56,`Inline`),Fu$1(),rs$1(57,`p`),RC$1(58,`Loaders can appear inline with content`),Fu$1(),Lh(59,kf,1,0,`ng-template`,7),Fu$1(),rs$1(60,`doc-code-sample`,3)(61,`h3`,4),RC$1(62,`Inline Center`),Fu$1(),rs$1(63,`p`),RC$1(64,`Loaders can appear inline centered with content`),Fu$1(),Lh(65,Rf,1,0,`ng-template`,7),Fu$1(),rs$1(66,`doc-code-sample`,3)(67,`h3`,4),RC$1(68,`Size`),Fu$1(),rs$1(69,`p`),RC$1(70,`Loaders can have different sizes`),Fu$1(),Lh(71,Gf,1,0,`ng-template`,7),Fu$1(),rs$1(72,`doc-code-sample`,3)(73,`h3`,4),RC$1(74,`Inverted`),Fu$1(),rs$1(75,`p`),RC$1(76,`Loaders can have their colours inverted.`),Fu$1(),Lh(77,qf,1,0,`ng-template`,7),Fu$1(),rs$1(78,`doc-code-sample`,3)(79,`div`,5),RC$1(80,` Loaders will automatically be inverted inside `),rs$1(81,`code`),RC$1(82,`inverted dimmer`),Fu$1(),RC$1(83,`. `),Fu$1(),Lh(84,jf,1,0,`ng-template`,7),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetBasic),HD(15),Bh(`templateCode`,o.snippetText),HD(6),Bh(`templateCode`,o.snippetTextInverted),HD(4),Bh(`templateCode`,o.snippetIndeterminate),HD(6),Bh(`templateCode`,o.snippetActive),HD(12),Bh(`templateCode`,o.snippetDisabled),HD(8),Bh(`templateCode`,o.snippetInline),HD(6),Bh(`templateCode`,o.snippetInlineCentered),HD(6),Bh(`templateCode`,o.snippetSizes),HD(6),Bh(`templateCode`,o.snippetInverted),HD(6),Bh(`templateCode`,o.snippetInvertedDimmer)}}function Of(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-loader`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,8)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiSize`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the loader size. Allowed values could be `),rs$1(22,`span`,9),RC$1(23,`'mini'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,9),RC$1(26,`'tiny'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,9),RC$1(29,`'small'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,9),RC$1(32,`'medium'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,9),RC$1(35,`'big'`),Fu$1(),RC$1(36,` | `),rs$1(37,`span`,9),RC$1(38,`'huge'`),Fu$1(),RC$1(39,` | `),rs$1(40,`span`,9),RC$1(41,`'massive'`),Fu$1(),RC$1(42,` | `),rs$1(43,`span`,9),RC$1(44,`null`),Fu$1()(),rs$1(45,`td`)(46,`div`,10),RC$1(47,` string`),Fu$1()(),rs$1(48,`td`)(49,`div`,11),RC$1(50,` null`),Fu$1()()(),rs$1(51,`tr`)(52,`td`),RC$1(53,`suiInline`),Fu$1(),rs$1(54,`td`),RC$1(55,`Set the inline features. Allowed values could be `),rs$1(56,`span`,9),RC$1(57,`'centered'`),Fu$1(),RC$1(58,` | `),rs$1(59,`span`,9),RC$1(60,`'normal'`),Fu$1(),RC$1(61,` | `),rs$1(62,`span`,9),RC$1(63,`null`),Fu$1()(),rs$1(64,`td`)(65,`div`,10),RC$1(66,`string`),Fu$1()(),rs$1(67,`td`)(68,`div`,11),RC$1(69,`null`),Fu$1()()(),rs$1(70,`tr`)(71,`td`),RC$1(72,`suiText`),Fu$1(),rs$1(73,`td`),RC$1(74,`Determine if the loader is a text loader `),Fu$1(),rs$1(75,`td`)(76,`div`,10),RC$1(77,`boolean`),Fu$1()(),rs$1(78,`td`)(79,`div`,11),RC$1(80,`false`),Fu$1()()(),rs$1(81,`tr`)(82,`td`),RC$1(83,`suiIndeterminate`),Fu$1(),rs$1(84,`td`),RC$1(85,`Determine if the loader is indeterminate `),Fu$1(),rs$1(86,`td`)(87,`div`,10),RC$1(88,`boolean`),Fu$1()(),rs$1(89,`td`)(90,`div`,11),RC$1(91,`false`),Fu$1()()(),rs$1(92,`tr`)(93,`td`),RC$1(94,`suiActive`),Fu$1(),rs$1(95,`td`),RC$1(96,`Determine if the loader is active `),Fu$1(),rs$1(97,`td`)(98,`div`,10),RC$1(99,`boolean`),Fu$1()(),rs$1(100,`td`)(101,`div`,11),RC$1(102,`false`),Fu$1()()(),rs$1(103,`tr`)(104,`td`),RC$1(105,`disabled`),Fu$1(),rs$1(106,`td`),RC$1(107,`Determine if the loader is disabled `),Fu$1(),rs$1(108,`td`)(109,`div`,10),RC$1(110,`boolean`),Fu$1()(),rs$1(111,`td`)(112,`div`,11),RC$1(113,`false`),Fu$1()()(),rs$1(114,`tr`)(115,`td`),RC$1(116,`suiInverted`),Fu$1(),rs$1(117,`td`),RC$1(118,`Determine if the loader is inverted `),Fu$1(),rs$1(119,`td`)(120,`div`,10),RC$1(121,`boolean`),Fu$1()(),rs$1(122,`td`)(123,`div`,11),RC$1(124,`false`),Fu$1()()()()()())}var Vd=(()=>{class n{constructor(o){this.snippetBasic=Ed,this.snippetText=Cd,this.snippetTextInverted=bd,this.snippetIndeterminate=yd,this.snippetActive=Dd,this.snippetDisabled=Id,this.snippetInline=_d,this.snippetInlineCentered=Ld,this.snippetSizes=Td,this.snippetInverted=wd,this.snippetInvertedDimmer=Md,o.setTitle(`Loader | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-loaders`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Loader`,`subHeader`,`An icon is a glyph used to represent something else`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`sui-message`,``,`suiState`,`info`],[`routerLink`,`/modules/dimmer`],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,Vf,85,11,`div`,1)(2,Of,125,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,Yt$1,Ad,Bd,Pd,Fd,zd,Hd,kd,Rd,Gd,qd,jd],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var Od=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiFade>
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/laura.jpg"
+           alt="Laura">
+    </div>
+  </div>
+</div>
+`;var Nd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiFade>
+    <img suiRevealContent
+         suiVisible="visible"
+         src="assets/images/elliot.jpg"
+         alt="Elliot"
+         width="150" height="150">
+    <img suiRevealContent
+         suiVisible="hidden"
+         src="assets/images/laura.jpg"
+         alt="Laura"
+         width="150" height="150">
+  </div>
+</div>
+`;var Ud=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiMove="left">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/joe.jpg"
+           alt="Joe">
+    </div>
+  </div>
+</div>
+`;var Wd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiMove="right">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/jenny.jpg"
+           alt="Jenny">
+    </div>
+  </div>
+</div>
+`;var Qd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiMove="up">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/joe.jpg"
+           alt="Joe">
+    </div>
+  </div>
+</div>
+`;var Yd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiMove="down">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/jenny.jpg"
+           alt="Jenny">
+    </div>
+  </div>
+</div>
+`;var Jd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiCircular
+       suiRotate="right">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/stevie.jpg"
+           alt="Stevie">
+    </div>
+  </div>
+</div>
+`;var Xd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiCircular
+       suiRotate="left">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/helen.jpg"
+           alt="Helen">
+    </div>
+  </div>
+</div>
+`;var Kd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiFade>
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/laura.jpg"
+           alt="Laura">
+    </div>
+  </div>
+</div>
+`;var $d=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiFade>
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/laura.jpg"
+           alt="Laura">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+  </div>
+</div>
+`;var Zd=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       [suiActive]="true"
+       suiMove="left">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/matt.jpg"
+           alt="Matt">
+    </div>
+  </div>
+</div>
+`;var em=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       suiInstant
+       suiMove="left">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/joe.jpg"
+           alt="Joe">
+    </div>
+  </div>
+</div>
+`;var tm=`<div>
+  <div sui-reveal
+       sui-image
+       suiSize="small"
+       disabled
+       suiMove="left">
+    <div suiRevealContent
+         suiVisible="visible">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/elliot.jpg"
+           alt="Elliot">
+    </div>
+    <div suiRevealContent
+         suiVisible="hidden">
+      <img sui-image
+           suiSize="small"
+           src="assets/images/justen.jpg"
+           alt="Justen">
+    </div>
+  </div>
+</div>
+`;var re=(()=>{class n extends Un$1{constructor(){super(...arguments),this.suiMove=null,this.suiRotate=null,this.suiSize=null,this.suiFade=!1,this.suiActive=!1,this.suiInstant=!1,this.disabled=!1}get classes(){return[`ui`,this.suiSize,J.getPropClass(this.suiActive,`active`),J.getPropClass(this.disabled,`disabled`),J.getPropClass(this.suiInstant,`instant`),J.getPropClass(this.suiFade,`fade`),this.getRotate(),this.getMove(),`reveal`].join(` `)}getRotate(){let o=`rotate`;return this.suiRotate?this.suiRotate===`left`?`left `+o:o:``}getMove(){return this.suiMove?this.suiMove===`left`?`move`:this.suiMove+` move`:``}static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`sui-reveal`,``]],inputs:{suiMove:`suiMove`,suiRotate:`suiRotate`,suiSize:`suiSize`,suiFade:`suiFade`,suiActive:`suiActive`,suiInstant:`suiInstant`,disabled:`disabled`},exportAs:[`suiReveal`],features:[uo$1]})}}return KT([ve()],n.prototype,`suiFade`,void 0),KT([ve()],n.prototype,`suiActive`,void 0),KT([ve()],n.prototype,`suiInstant`,void 0),KT([ve()],n.prototype,`disabled`,void 0),n})();var ue=(()=>{class n extends Un$1{constructor(){super(...arguments),this.suiVisible=`visible`}get classes(){return[this.suiVisible,`content`].join(` `)}static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵdir=Ve$1({type:n,selectors:[[``,`suiRevealContent`,``]],inputs:{suiVisible:`suiVisible`},exportAs:[`suiRevealContent`],features:[uo$1]})}}return n})();var im=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[rl$1]})}}return n})();var nm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-fade-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiFade`,``],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/laura.jpg`,`alt`,`Laura`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var am=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-fade-alt-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiFade`,``],[`suiRevealContent`,``,`suiVisible`,`visible`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`,`width`,`150`,`height`,`150`],[`suiRevealContent`,``,`suiVisible`,`hidden`,`src`,`assets/images/laura.jpg`,`alt`,`Laura`,`width`,`150`,`height`,`150`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0),Hh$1(2,`img`,1)(3,`img`,2),Fu$1()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var lm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-move-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiMove`,`left`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/joe.jpg`,`alt`,`Joe`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var om=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-move-right-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiMove`,`right`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/jenny.jpg`,`alt`,`Jenny`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var sm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-move-up-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiMove`,`up`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/joe.jpg`,`alt`,`Joe`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var dm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-move-down-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiMove`,`down`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/jenny.jpg`,`alt`,`Jenny`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var mm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-rotate-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiCircular`,``,`suiRotate`,`right`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/stevie.jpg`,`alt`,`Stevie`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var rm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-rotate-left-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiCircular`,``,`suiRotate`,`left`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/helen.jpg`,`alt`,`Helen`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var um=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-visible-content-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiFade`,``],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/laura.jpg`,`alt`,`Laura`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var pm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-hidden-content-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiFade`,``],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/laura.jpg`,`alt`,`Laura`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var cm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-active-example`]],standalone:!1,decls:6,vars:1,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiMove`,`left`,3,`suiActive`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/matt.jpg`,`alt`,`Matt`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()()),l&2&&(HD(),Bh(`suiActive`,!0))},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var vm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-instant-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`suiInstant`,``,`suiMove`,`left`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/joe.jpg`,`alt`,`Joe`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();var Sm=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveal-disabled-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-reveal`,``,`sui-image`,``,`suiSize`,`small`,`disabled`,``,`suiMove`,`left`],[`suiRevealContent`,``,`suiVisible`,`visible`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/elliot.jpg`,`alt`,`Elliot`],[`suiRevealContent`,``,`suiVisible`,`hidden`],[`sui-image`,``,`suiSize`,`small`,`src`,`assets/images/justen.jpg`,`alt`,`Justen`]],template:function(l,s){l&1&&(rs$1(0,`div`)(1,`div`,0)(2,`div`,1),Hh$1(3,`img`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`img`,4),Fu$1()()())},dependencies:[z,re,ue],encapsulation:2,changeDetection:1})}}return n})();function lE(n,p){n&1&&Hh$1(0,`doc-reveal-fade-example`)}function oE(n,p){n&1&&Hh$1(0,`doc-reveal-fade-alt-example`)}function sE(n,p){n&1&&Hh$1(0,`doc-reveal-move-example`)}function dE(n,p){n&1&&Hh$1(0,`doc-reveal-move-right-example`)}function mE(n,p){n&1&&Hh$1(0,`doc-reveal-move-up-example`)}function rE(n,p){n&1&&Hh$1(0,`doc-reveal-move-down-example`)}function uE(n,p){n&1&&Hh$1(0,`doc-reveal-rotate-example`)}function pE(n,p){n&1&&Hh$1(0,`doc-reveal-rotate-left-example`)}function cE(n,p){n&1&&Hh$1(0,`doc-reveal-visible-content-example`)}function vE(n,p){n&1&&Hh$1(0,`doc-reveal-hidden-content-example`)}function SE(n,p){n&1&&Hh$1(0,`doc-reveal-active-example`)}function gE(n,p){n&1&&Hh$1(0,`doc-reveal-instant-example`)}function xE(n,p){n&1&&Hh$1(0,`doc-reveal-disabled-example`)}function hE(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Fade`),Fu$1(),rs$1(6,`p`),RC$1(7,`An element can disappear to reveal content below`),Fu$1(),Lh(8,lE,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3),Lh(10,oE,1,0,`ng-template`,5),Fu$1(),rs$1(11,`doc-code-sample`,3)(12,`h3`,4),RC$1(13,`Move`),Fu$1(),rs$1(14,`p`),RC$1(15,`An element can move in a direction to reveal content`),Fu$1(),Lh(16,sE,1,0,`ng-template`,5),Fu$1(),rs$1(17,`doc-code-sample`,3),Lh(18,dE,1,0,`ng-template`,5),Fu$1(),rs$1(19,`doc-code-sample`,3),Lh(20,mE,1,0,`ng-template`,5),Fu$1(),rs$1(21,`doc-code-sample`,3),Lh(22,rE,1,0,`ng-template`,5),Fu$1(),rs$1(23,`doc-code-sample`,3)(24,`h3`,4),RC$1(25,`Rotate`),Fu$1(),rs$1(26,`p`),RC$1(27,`An element can rotate to reveal content below`),Fu$1(),Lh(28,uE,1,0,`ng-template`,5),Fu$1(),rs$1(29,`doc-code-sample`,3),Lh(30,pE,1,0,`ng-template`,5),Fu$1(),Hh$1(31,`br`),rs$1(32,`h2`,2),RC$1(33,`Content`),Fu$1(),rs$1(34,`doc-code-sample`,3)(35,`h3`,4),RC$1(36,`Visible Content`),Fu$1(),rs$1(37,`p`),RC$1(38,`A reveal may contain content that is visible before interaction`),Fu$1(),rs$1(39,`div`,6),RC$1(40,` Visible and hidden content should be the same aspect ratio `),Fu$1(),Lh(41,cE,1,0,`ng-template`,5),Fu$1(),rs$1(42,`doc-code-sample`,3)(43,`h3`,4),RC$1(44,`Hidden Content`),Fu$1(),rs$1(45,`p`),RC$1(46,`A reveal may contain content that is hidden before user interaction`),Fu$1(),Lh(47,vE,1,0,`ng-template`,5),Fu$1(),Hh$1(48,`br`),rs$1(49,`h2`,2),RC$1(50,`States`),Fu$1(),rs$1(51,`doc-code-sample`,3)(52,`h3`,4),RC$1(53,`Active`),Fu$1(),rs$1(54,`p`),RC$1(55,`An active reveal displays its hidden content`),Fu$1(),rs$1(56,`div`,6),RC$1(57,` Setting the `),rs$1(58,`code`),RC$1(59,`suiActive`),Fu$1(),RC$1(60,` boolean value allows you to show the hidden contents programmatically `),Fu$1(),Lh(61,SE,1,0,`ng-template`,5),Fu$1(),Hh$1(62,`br`),rs$1(63,`h2`,2),RC$1(64,`Variations`),Fu$1(),rs$1(65,`doc-code-sample`,3)(66,`h3`,4),RC$1(67,`Instant`),Fu$1(),rs$1(68,`p`),RC$1(69,`An element can show its content without delay`),Fu$1(),Lh(70,gE,1,0,`ng-template`,5),Fu$1(),rs$1(71,`doc-code-sample`,3)(72,`h3`,4),RC$1(73,`Disabled`),Fu$1(),rs$1(74,`p`),RC$1(75,`A disabled reveal will not animate when hovered`),Fu$1(),Lh(76,xE,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetFade),HD(6),Bh(`templateCode`,o.snippetFadeAlt),HD(2),Bh(`templateCode`,o.snippetMove),HD(6),Bh(`templateCode`,o.snippetMoveRight),HD(2),Bh(`templateCode`,o.snippetMoveUp),HD(2),Bh(`templateCode`,o.snippetMoveDown),HD(2),Bh(`templateCode`,o.snippetRotate),HD(6),Bh(`templateCode`,o.snippetRotateLeft),HD(5),Bh(`templateCode`,o.snippetVisibleContent),HD(8),Bh(`templateCode`,o.snippetHiddenContent),HD(9),Bh(`templateCode`,o.snippetActive),HD(14),Bh(`templateCode`,o.snippetInstant),HD(6),Bh(`templateCode`,o.snippetDisabled)}}function fE(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-reveal`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,7)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiMove`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the reveal direction for the move animation. Allowed values could be `),rs$1(22,`span`,8),RC$1(23,`'left'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,8),RC$1(26,`'right'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,8),RC$1(29,`'up'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,8),RC$1(32,`'down'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,8),RC$1(35,`null`),Fu$1()(),rs$1(36,`td`)(37,`div`,9),RC$1(38,` string`),Fu$1()(),rs$1(39,`td`)(40,`div`,10),RC$1(41,` null`),Fu$1()()(),rs$1(42,`tr`)(43,`td`),RC$1(44,`suiRotate`),Fu$1(),rs$1(45,`td`),RC$1(46,`Set the reveal rotation direction. Allowed values could be `),rs$1(47,`span`,8),RC$1(48,`'left'`),Fu$1(),RC$1(49,` | `),rs$1(50,`span`,8),RC$1(51,`'right'`),Fu$1(),RC$1(52,` | `),rs$1(53,`span`,8),RC$1(54,`null`),Fu$1()(),rs$1(55,`td`)(56,`div`,9),RC$1(57,`string`),Fu$1()(),rs$1(58,`td`)(59,`div`,10),RC$1(60,`null`),Fu$1()()(),rs$1(61,`tr`)(62,`td`),RC$1(63,`suiSize`),Fu$1(),rs$1(64,`td`),RC$1(65,`Set the reveal size. Allowed values could be `),rs$1(66,`span`,8),RC$1(67,`'mini'`),Fu$1(),RC$1(68,` | `),rs$1(69,`span`,8),RC$1(70,`'tiny'`),Fu$1(),RC$1(71,` | `),rs$1(72,`span`,8),RC$1(73,`'small'`),Fu$1(),RC$1(74,` | `),rs$1(75,`span`,8),RC$1(76,`'medium'`),Fu$1(),RC$1(77,` | `),rs$1(78,`span`,8),RC$1(79,`'big'`),Fu$1(),RC$1(80,` | `),rs$1(81,`span`,8),RC$1(82,`'huge'`),Fu$1(),RC$1(83,` | `),rs$1(84,`span`,8),RC$1(85,`'massive'`),Fu$1(),RC$1(86,` | `),rs$1(87,`span`,8),RC$1(88,`null`),Fu$1()(),rs$1(89,`td`)(90,`div`,9),RC$1(91,` string`),Fu$1()(),rs$1(92,`td`)(93,`div`,10),RC$1(94,` null`),Fu$1()()(),rs$1(95,`tr`)(96,`td`),RC$1(97,`suiFade`),Fu$1(),rs$1(98,`td`),RC$1(99,`Determine if the reveal should use the fade animation `),Fu$1(),rs$1(100,`td`)(101,`div`,9),RC$1(102,`boolean`),Fu$1()(),rs$1(103,`td`)(104,`div`,10),RC$1(105,`false`),Fu$1()()(),rs$1(106,`tr`)(107,`td`),RC$1(108,`suiActive`),Fu$1(),rs$1(109,`td`),RC$1(110,`Can be used to programmatically determine if the reveal should display the hidden content or not `),Fu$1(),rs$1(111,`td`)(112,`div`,9),RC$1(113,`boolean`),Fu$1()(),rs$1(114,`td`)(115,`div`,10),RC$1(116,`false`),Fu$1()()(),rs$1(117,`tr`)(118,`td`),RC$1(119,`suiInstant`),Fu$1(),rs$1(120,`td`),RC$1(121,`Determine if the reveal should display the hidden content instantly `),Fu$1(),rs$1(122,`td`)(123,`div`,9),RC$1(124,`boolean`),Fu$1()(),rs$1(125,`td`)(126,`div`,10),RC$1(127,`false`),Fu$1()()(),rs$1(128,`tr`)(129,`td`),RC$1(130,`disabled`),Fu$1(),rs$1(131,`td`),RC$1(132,`Determine if the reveal should be disabled and not animate `),Fu$1(),rs$1(133,`td`)(134,`div`,9),RC$1(135,`boolean`),Fu$1()(),rs$1(136,`td`)(137,`div`,10),RC$1(138,`false`),Fu$1()()()()(),Hh$1(139,`br`),rs$1(140,`h2`,2),RC$1(141,`suiRevealContent`),Fu$1(),rs$1(142,`h4`,4),RC$1(143,`Properties`),Fu$1(),rs$1(144,`table`,7)(145,`thead`)(146,`tr`)(147,`th`),RC$1(148,`Property`),Fu$1(),rs$1(149,`th`),RC$1(150,`Description`),Fu$1(),rs$1(151,`th`),RC$1(152,`Type`),Fu$1(),rs$1(153,`th`),RC$1(154,`Default`),Fu$1()()(),rs$1(155,`tbody`)(156,`tr`)(157,`td`),RC$1(158,`suiVisible`),Fu$1(),rs$1(159,`td`),RC$1(160,`Set the reveal content state. Allowed values could be `),rs$1(161,`span`,8),RC$1(162,`'visible'`),Fu$1(),RC$1(163,` | `),rs$1(164,`span`,8),RC$1(165,`'hidden'`),Fu$1()(),rs$1(166,`td`)(167,`div`,9),RC$1(168,` string`),Fu$1()(),rs$1(169,`td`)(170,`div`,10),RC$1(171,`visible`),Fu$1()()()()()())}var gm=(()=>{class n{constructor(o){this.snippetFade=Od,this.snippetFadeAlt=Nd,this.snippetMove=Ud,this.snippetMoveRight=Wd,this.snippetMoveUp=Qd,this.snippetMoveDown=Yd,this.snippetRotate=Jd,this.snippetRotateLeft=Xd,this.snippetVisibleContent=Kd,this.snippetHiddenContent=$d,this.snippetActive=Zd,this.snippetInstant=em,this.snippetDisabled=tm,o.setTitle(`Reveal | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-reveals`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Reveal`,`subHeader`,`A reveal displays additional content in place of previous content when activated`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,hE,77,13,`div`,1)(2,fE,172,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,nm,am,lm,om,sm,dm,mm,rm,um,pm,cm,vm,Sm],encapsulation:2,changeDetection:1})}}return n})();var xm=`<h1 sui-header>First Header</h1>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<h2 sui-header>Second Header</h2>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<h3 sui-header>Third Header</h3>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<h4 sui-header>Fourth Header</h4>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<h5 sui-header>Fifth Header</h5>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var hm=`<div sui-header
+     suiSize="huge">Huge Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-header
+     suiSize="large">Large Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-header
+     suiSize="medium">Medium Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-header
+     suiSize="small">Small Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-header
+     suiSize="tiny">Tiny Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var fm=`<h2 sui-header
+    suiIcon>
+  <i sui-icon suiIconType="settings"></i>
+  <div class="content">
+    Account Settings
+    <div suiSubHeader>Manage your account settings and set e-mail preferences.</div>
+  </div>
+</h2>
+`;var Em=`<h2 sui-header
+    suiIcon
+    suiAlignment="center aligned">
+  <i sui-icon suiIconType="circular users"></i>
+  Friends
+</h2>
+<img sui-image class="wireframe"
+     suiCentered
+     src="https://semantic-ui.com/images/wireframe/centered-paragraph.png"/>
+`;var Cm=`<h2 sui-header
+    suiSubHeader>
+  Price
+</h2>
+<span>$10.99</span>
+`;var bm=`<div sui-list
+     suiHorizontal>
+  <div suiListItem>
+    <img sui-image
+         suiCircular
+         suiSize="mini"
+         src="https://semantic-ui.com/images/avatar2/small/molly.png">
+    <div class="content">
+      <div sui-header
+           suiSubHeader>Molly
+      </div>
+      Coordinator
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image
+         suiCircular
+         suiSize="mini"
+         src="https://semantic-ui.com/images/avatar2/small/elyse.png">
+    <div class="content">
+      <div sui-header
+           suiSubHeader>Elyse
+      </div>
+      Developer
+    </div>
+  </div>
+  <div suiListItem>
+    <img sui-image
+         suiCircular
+         suiSize="mini"
+         src="https://semantic-ui.com/images/avatar2/small/eve.png">
+    <div class="content">
+      <div sui-header
+           suiSubHeader>Eve
+      </div>
+      Project Manager
+    </div>
+  </div>
+</div>
+`;var ym=`<h2 sui-header>
+  <img sui-image
+       src="https://semantic-ui.com/images/icons/school.png">
+  <div class="content">
+    Learn More
+  </div>
+</h2>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var Dm=`<h2 sui-header>
+  <img sui-image
+       suiCircular
+       src="https://semantic-ui.com/images/avatar2/large/patrick.png">
+  <div class="content">
+    Patrick
+  </div>
+</h2>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var Im=`<h2 sui-header>
+  <img sui-image
+       src="https://semantic-ui.com/images/icons/plugin.png">
+  <div class="content">
+    Plug-ins
+    <div suiSubHeader>Check out our plug-in marketplace</div>
+  </div>
+</h2>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var _m=`<h2 sui-header>
+  Account Settings
+  <div suiSubHeader>Manage your account settings and set e-mail preferences.</div>
+</h2>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var Lm=`<h1 sui-header>
+  H1
+  <div suiSubHeader>Sub Header</div>
+</h1>
+<h2 sui-header>
+  H2
+  <div suiSubHeader>Sub Header</div>
+</h2>
+<h3 sui-header>
+  H3
+  <div suiSubHeader>Sub Header</div>
+</h3>
+<h4 sui-header>
+  H4
+  <div suiSubHeader>Sub Header</div>
+</h4>
+<h5 sui-header>
+  H5
+  <div suiSubHeader>Sub Header</div>
+</h5>
+<h6 sui-header>
+  H6
+  <div suiSubHeader>Sub Header</div>
+</h6>
+`;var Tm=`<div sui-header
+     disabled>
+  Disabled Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var wm=`<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-header
+     suiDividing>Dividing Header
+</div>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var Mm=`<h3 sui-header
+    suiBlock>Block Header</h3>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var Am=`<h3 sui-header
+    suiAttached="top attached">
+  Top Attached
+</h3>
+<div sui-segment
+     suiAttached="attached">
+  <div sui-placeholder>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+  </div>
+</div>
+<h3 sui-header
+    suiAttached="attached">
+  Attached
+</h3>
+<div sui-segment
+     suiAttached="attached">
+  <div sui-placeholder>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+  </div>
+</div>
+<h3 sui-header
+    suiAttached="bottom attached">
+  Bottom Attached
+</h3>
+`;var Bm=`<div sui-segment
+     suiClearing>
+  <h3 sui-header
+      suiFloated="right floated">
+    Go Forward
+  </h3>
+  <h3 sui-header
+      suiFloated="left floated">
+    Go Back
+  </h3>
+</div>
+`;var Pm=`<div sui-segment>
+  <h3 sui-header
+      suiAlignment="right aligned">
+    Right
+  </h3>
+  <h3 sui-header
+      suiAlignment="left aligned">
+    Left
+  </h3>
+  <h3 sui-header
+      suiAlignment="justified">
+    This should take up the full width even if only one line
+  </h3>
+  <h3 sui-header
+      suiAlignment="center aligned">
+    Center
+  </h3>
+</div>
+`;var Fm=`<div sui-segment>
+  <h4 sui-header suiColour="red">Red</h4>
+  <h4 sui-header suiColour="orange">Orange</h4>
+  <h4 sui-header suiColour="yellow">Yellow</h4>
+  <h4 sui-header suiColour="olive">Olive</h4>
+  <h4 sui-header suiColour="green">Green</h4>
+  <h4 sui-header suiColour="teal">Teal</h4>
+  <h4 sui-header suiColour="blue">Blue</h4>
+  <h4 sui-header suiColour="purple">Purple</h4>
+  <h4 sui-header suiColour="violet">Violet</h4>
+  <h4 sui-header suiColour="pink">Pink</h4>
+  <h4 sui-header suiColour="brown">Brown</h4>
+  <h4 sui-header suiColour="grey">Grey</h4>
+</div>
+`;var zm=`<div sui-segment
+     suiInverted>
+  <h4 sui-header suiColour="red" suiInverted>Red</h4>
+  <h4 sui-header suiColour="orange" suiInverted>Orange</h4>
+  <h4 sui-header suiColour="yellow" suiInverted>Yellow</h4>
+  <h4 sui-header suiColour="olive" suiInverted>Olive</h4>
+  <h4 sui-header suiColour="green" suiInverted>Green</h4>
+  <h4 sui-header suiColour="teal" suiInverted>Teal</h4>
+  <h4 sui-header suiColour="blue" suiInverted>Blue</h4>
+  <h4 sui-header suiColour="purple" suiInverted>Purple</h4>
+  <h4 sui-header suiColour="violet" suiInverted>Violet</h4>
+  <h4 sui-header suiColour="pink" suiInverted>Pink</h4>
+  <h4 sui-header suiColour="brown" suiInverted>Brown</h4>
+  <h4 sui-header suiColour="grey" suiInverted>Grey</h4>
+</div>
+`;var W=class{constructor(){this.isDefinitionsActive=!0}};var Hm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-page-headers-example`]],standalone:!1,features:[uo$1],decls:30,vars:0,consts:[[`sui-header`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h1`,0),RC$1(1,`First Header`),Fu$1(),rs$1(2,`div`,1),Hh$1(3,`p`,2)(4,`p`,2)(5,`p`,2),Fu$1(),rs$1(6,`h2`,0),RC$1(7,`Second Header`),Fu$1(),rs$1(8,`div`,1),Hh$1(9,`p`,2)(10,`p`,2)(11,`p`,2),Fu$1(),rs$1(12,`h3`,0),RC$1(13,`Third Header`),Fu$1(),rs$1(14,`div`,1),Hh$1(15,`p`,2)(16,`p`,2)(17,`p`,2),Fu$1(),rs$1(18,`h4`,0),RC$1(19,`Fourth Header`),Fu$1(),rs$1(20,`div`,1),Hh$1(21,`p`,2)(22,`p`,2)(23,`p`,2),Fu$1(),rs$1(24,`h5`,0),RC$1(25,`Fifth Header`),Fu$1(),rs$1(26,`div`,1),Hh$1(27,`p`,2)(28,`p`,2)(29,`p`,2),Fu$1())},dependencies:[Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var km=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-content-headers-example`]],standalone:!1,features:[uo$1],decls:30,vars:0,consts:[[`sui-header`,``,`suiSize`,`huge`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-header`,``,`suiSize`,`large`],[`sui-header`,``,`suiSize`,`medium`],[`sui-header`,``,`suiSize`,`small`],[`sui-header`,``,`suiSize`,`tiny`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,`Huge Header
+`),Fu$1(),rs$1(2,`div`,1),Hh$1(3,`p`,2)(4,`p`,2)(5,`p`,2),Fu$1(),rs$1(6,`div`,3),RC$1(7,`Large Header
+`),Fu$1(),rs$1(8,`div`,1),Hh$1(9,`p`,2)(10,`p`,2)(11,`p`,2),Fu$1(),rs$1(12,`div`,4),RC$1(13,`Medium Header
+`),Fu$1(),rs$1(14,`div`,1),Hh$1(15,`p`,2)(16,`p`,2)(17,`p`,2),Fu$1(),rs$1(18,`div`,5),RC$1(19,`Small Header
+`),Fu$1(),rs$1(20,`div`,1),Hh$1(21,`p`,2)(22,`p`,2)(23,`p`,2),Fu$1(),rs$1(24,`div`,6),RC$1(25,`Tiny Header
+`),Fu$1(),rs$1(26,`div`,1),Hh$1(27,`p`,2)(28,`p`,2)(29,`p`,2),Fu$1())},dependencies:[Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Rm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-icon-headers-example`]],standalone:!1,features:[uo$1],decls:6,vars:0,consts:[[`sui-header`,``,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`settings`],[1,`content`],[`suiSubHeader`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`i`,1),rs$1(2,`div`,2),RC$1(3,` Account Settings `),rs$1(4,`div`,3),RC$1(5,`Manage your account settings and set e-mail preferences.`),Fu$1()()())},dependencies:[we,Ys$1,Zs$1],encapsulation:2,changeDetection:1})}}return n})();var Gm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-icon-center-headers-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-header`,``,`suiIcon`,``,`suiAlignment`,`center aligned`],[`sui-icon`,``,`suiIconType`,`circular users`],[`sui-image`,``,`suiCentered`,``,`src`,`https://semantic-ui.com/images/wireframe/centered-paragraph.png`,1,`wireframe`]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`i`,1),RC$1(2,` Friends
+`),Fu$1(),Hh$1(3,`img`,2))},dependencies:[we,z,Ys$1],encapsulation:2,changeDetection:1})}}return n})();var qm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-sub-headers-example`]],standalone:!1,features:[uo$1],decls:4,vars:0,consts:[[`sui-header`,``,`suiSubHeader`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),RC$1(1,` Price
+`),Fu$1(),rs$1(2,`span`),RC$1(3,`$10.99`),Fu$1())},dependencies:[Ys$1,Zs$1],encapsulation:2,changeDetection:1})}}return n})();var jm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-sub-image-headers-example`]],standalone:!1,features:[uo$1],decls:19,vars:0,consts:[[`sui-list`,``,`suiHorizontal`,``],[`suiListItem`,``],[`sui-image`,``,`suiCircular`,``,`suiSize`,`mini`,`src`,`https://semantic-ui.com/images/avatar2/small/molly.png`],[1,`content`],[`sui-header`,``,`suiSubHeader`,``],[`sui-image`,``,`suiCircular`,``,`suiSize`,`mini`,`src`,`https://semantic-ui.com/images/avatar2/small/elyse.png`],[`sui-image`,``,`suiCircular`,``,`suiSize`,`mini`,`src`,`https://semantic-ui.com/images/avatar2/small/eve.png`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`img`,2),rs$1(3,`div`,3)(4,`div`,4),RC$1(5,`Molly `),Fu$1(),RC$1(6,` Coordinator `),Fu$1()(),rs$1(7,`div`,1),Hh$1(8,`img`,5),rs$1(9,`div`,3)(10,`div`,4),RC$1(11,`Elyse `),Fu$1(),RC$1(12,` Developer `),Fu$1()(),rs$1(13,`div`,1),Hh$1(14,`img`,6),rs$1(15,`div`,3)(16,`div`,4),RC$1(17,`Eve `),Fu$1(),RC$1(18,` Project Manager `),Fu$1()()())},dependencies:[C,b,z,Ys$1,Zs$1],encapsulation:2,changeDetection:1})}}return n})();var Vm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-image-header-example`]],standalone:!1,features:[uo$1],decls:8,vars:0,consts:[[`sui-header`,``],[`sui-image`,``,`src`,`https://semantic-ui.com/images/icons/school.png`],[1,`content`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`img`,1),rs$1(2,`div`,2),RC$1(3,` Learn More `),Fu$1()(),rs$1(4,`div`,3),Hh$1(5,`p`,4)(6,`p`,4)(7,`p`,4),Fu$1())},dependencies:[z,Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Om=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-image-circular-header-example`]],standalone:!1,features:[uo$1],decls:8,vars:0,consts:[[`sui-header`,``],[`sui-image`,``,`suiCircular`,``,`src`,`https://semantic-ui.com/images/avatar2/large/patrick.png`],[1,`content`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`img`,1),rs$1(2,`div`,2),RC$1(3,` Patrick `),Fu$1()(),rs$1(4,`div`,3),Hh$1(5,`p`,4)(6,`p`,4)(7,`p`,4),Fu$1())},dependencies:[z,Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Nm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-image-sub-header-example`]],standalone:!1,features:[uo$1],decls:10,vars:0,consts:[[`sui-header`,``],[`sui-image`,``,`src`,`https://semantic-ui.com/images/icons/plugin.png`],[1,`content`],[`suiSubHeader`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`img`,1),rs$1(2,`div`,2),RC$1(3,` Plug-ins `),rs$1(4,`div`,3),RC$1(5,`Check out our plug-in marketplace`),Fu$1()()(),rs$1(6,`div`,4),Hh$1(7,`p`,5)(8,`p`,5)(9,`p`,5),Fu$1())},dependencies:[z,Ys$1,Zs$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Um=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-icon-header-example`]],standalone:!1,features:[uo$1],decls:8,vars:0,consts:[[`sui-header`,``],[`sui-icon`,``,`suiIconType`,`plug`],[1,`content`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`i`,1),rs$1(2,`div`,2),RC$1(3,` Uptime Guarantee `),Fu$1()(),rs$1(4,`div`,3),Hh$1(5,`p`,4)(6,`p`,4)(7,`p`,4),Fu$1())},dependencies:[we,Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Wm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-icon-sub-header-example`]],standalone:!1,features:[uo$1],decls:10,vars:0,consts:[[`sui-header`,``],[`sui-icon`,``,`suiIconType`,`settings`],[1,`content`],[`suiSubHeader`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),Hh$1(1,`i`,1),rs$1(2,`div`,2),RC$1(3,` Account Settings `),rs$1(4,`div`,3),RC$1(5,`Manage your preferences`),Fu$1()()(),rs$1(6,`div`,4),Hh$1(7,`p`,5)(8,`p`,5)(9,`p`,5),Fu$1())},dependencies:[we,Ys$1,Zs$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Qm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-sub-header-details-example`]],standalone:!1,features:[uo$1],decls:8,vars:0,consts:[[`sui-header`,``],[`suiSubHeader`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h2`,0),RC$1(1,` Account Settings `),rs$1(2,`div`,1),RC$1(3,`Manage your account settings and set e-mail preferences.`),Fu$1()(),rs$1(4,`div`,2),Hh$1(5,`p`,3)(6,`p`,3)(7,`p`,3),Fu$1())},dependencies:[Ys$1,Zs$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Ym=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-sub-header-sizes-details-example`]],standalone:!1,features:[uo$1],decls:24,vars:0,consts:[[`sui-header`,``],[`suiSubHeader`,``]],template:function(l,s){l&1&&(rs$1(0,`h1`,0),RC$1(1,` H1 `),rs$1(2,`div`,1),RC$1(3,`Sub Header`),Fu$1()(),rs$1(4,`h2`,0),RC$1(5,` H2 `),rs$1(6,`div`,1),RC$1(7,`Sub Header`),Fu$1()(),rs$1(8,`h3`,0),RC$1(9,` H3 `),rs$1(10,`div`,1),RC$1(11,`Sub Header`),Fu$1()(),rs$1(12,`h4`,0),RC$1(13,` H4 `),rs$1(14,`div`,1),RC$1(15,`Sub Header`),Fu$1()(),rs$1(16,`h5`,0),RC$1(17,` H5 `),rs$1(18,`div`,1),RC$1(19,`Sub Header`),Fu$1()(),rs$1(20,`h6`,0),RC$1(21,` H6 `),rs$1(22,`div`,1),RC$1(23,`Sub Header`),Fu$1()())},dependencies:[Ys$1,Zs$1],encapsulation:2,changeDetection:1})}}return n})();var Jm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-disabled-header-example`]],standalone:!1,features:[uo$1],decls:6,vars:0,consts:[[`sui-header`,``,`disabled`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,` Disabled Header
+`),Fu$1(),rs$1(2,`div`,1),Hh$1(3,`p`,2)(4,`p`,2)(5,`p`,2),Fu$1())},dependencies:[Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Xm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-dividing-header-example`]],standalone:!1,features:[uo$1],decls:10,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-header`,``,`suiDividing`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`p`,1)(2,`p`,1)(3,`p`,1),Fu$1(),rs$1(4,`div`,2),RC$1(5,`Dividing Header
+`),Fu$1(),rs$1(6,`div`,0),Hh$1(7,`p`,1)(8,`p`,1)(9,`p`,1),Fu$1())},dependencies:[Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Km=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-block-header-example`]],standalone:!1,features:[uo$1],decls:6,vars:0,consts:[[`sui-header`,``,`suiBlock`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`h3`,0),RC$1(1,`Block Header`),Fu$1(),rs$1(2,`div`,1),Hh$1(3,`p`,2)(4,`p`,2)(5,`p`,2),Fu$1())},dependencies:[Ys$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var $m=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-attached-header-example`]],standalone:!1,features:[uo$1],decls:16,vars:0,consts:[[`sui-header`,``,`suiAttached`,`top attached`],[`sui-segment`,``,`suiAttached`,`attached`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-header`,``,`suiAttached`,`attached`],[`sui-header`,``,`suiAttached`,`bottom attached`]],template:function(l,s){l&1&&(rs$1(0,`h3`,0),RC$1(1,` Top Attached
+`),Fu$1(),rs$1(2,`div`,1)(3,`div`,2),Hh$1(4,`p`,3)(5,`p`,3)(6,`p`,3),Fu$1()(),rs$1(7,`h3`,4),RC$1(8,` Attached
+`),Fu$1(),rs$1(9,`div`,1)(10,`div`,2),Hh$1(11,`p`,3)(12,`p`,3)(13,`p`,3),Fu$1()(),rs$1(14,`h3`,5),RC$1(15,` Bottom Attached
+`),Fu$1())},dependencies:[Ys$1,ze$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Zm=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-floating-header-example`]],standalone:!1,features:[uo$1],decls:5,vars:0,consts:[[`sui-segment`,``,`suiClearing`,``],[`sui-header`,``,`suiFloated`,`right floated`],[`sui-header`,``,`suiFloated`,`left floated`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h3`,1),RC$1(2,` Go Forward `),Fu$1(),rs$1(3,`h3`,2),RC$1(4,` Go Back `),Fu$1()())},dependencies:[Ys$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var er=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-text-alignment-header-example`]],standalone:!1,features:[uo$1],decls:9,vars:0,consts:[[`sui-segment`,``],[`sui-header`,``,`suiAlignment`,`right aligned`],[`sui-header`,``,`suiAlignment`,`left aligned`],[`sui-header`,``,`suiAlignment`,`justified`],[`sui-header`,``,`suiAlignment`,`center aligned`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h3`,1),RC$1(2,` Right `),Fu$1(),rs$1(3,`h3`,2),RC$1(4,` Left `),Fu$1(),rs$1(5,`h3`,3),RC$1(6,` This should take up the full width even if only one line `),Fu$1(),rs$1(7,`h3`,4),RC$1(8,` Center `),Fu$1()())},dependencies:[Ys$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var tr=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-header-coloured-example`]],standalone:!1,features:[uo$1],decls:25,vars:0,consts:[[`sui-segment`,``],[`sui-header`,``,`suiColour`,`red`],[`sui-header`,``,`suiColour`,`orange`],[`sui-header`,``,`suiColour`,`yellow`],[`sui-header`,``,`suiColour`,`olive`],[`sui-header`,``,`suiColour`,`green`],[`sui-header`,``,`suiColour`,`teal`],[`sui-header`,``,`suiColour`,`blue`],[`sui-header`,``,`suiColour`,`purple`],[`sui-header`,``,`suiColour`,`violet`],[`sui-header`,``,`suiColour`,`pink`],[`sui-header`,``,`suiColour`,`brown`],[`sui-header`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h4`,1),RC$1(2,`Red`),Fu$1(),rs$1(3,`h4`,2),RC$1(4,`Orange`),Fu$1(),rs$1(5,`h4`,3),RC$1(6,`Yellow`),Fu$1(),rs$1(7,`h4`,4),RC$1(8,`Olive`),Fu$1(),rs$1(9,`h4`,5),RC$1(10,`Green`),Fu$1(),rs$1(11,`h4`,6),RC$1(12,`Teal`),Fu$1(),rs$1(13,`h4`,7),RC$1(14,`Blue`),Fu$1(),rs$1(15,`h4`,8),RC$1(16,`Purple`),Fu$1(),rs$1(17,`h4`,9),RC$1(18,`Violet`),Fu$1(),rs$1(19,`h4`,10),RC$1(20,`Pink`),Fu$1(),rs$1(21,`h4`,11),RC$1(22,`Brown`),Fu$1(),rs$1(23,`h4`,12),RC$1(24,`Grey`),Fu$1()())},dependencies:[Ys$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var ir=(()=>{class n extends W{static{this.ɵfac=(()=>{let o;return function(s){return(o||(o=to$1(n)))(s||n)}})()}static{this.ɵcmp=wI({type:n,selectors:[[`doc-header-header-coloured-inverted-example`]],standalone:!1,features:[uo$1],decls:25,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-header`,``,`suiColour`,`red`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`orange`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`yellow`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`olive`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`green`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`teal`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`blue`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`purple`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`violet`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`pink`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`brown`,`suiInverted`,``],[`sui-header`,``,`suiColour`,`grey`,`suiInverted`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h4`,1),RC$1(2,`Red`),Fu$1(),rs$1(3,`h4`,2),RC$1(4,`Orange`),Fu$1(),rs$1(5,`h4`,3),RC$1(6,`Yellow`),Fu$1(),rs$1(7,`h4`,4),RC$1(8,`Olive`),Fu$1(),rs$1(9,`h4`,5),RC$1(10,`Green`),Fu$1(),rs$1(11,`h4`,6),RC$1(12,`Teal`),Fu$1(),rs$1(13,`h4`,7),RC$1(14,`Blue`),Fu$1(),rs$1(15,`h4`,8),RC$1(16,`Purple`),Fu$1(),rs$1(17,`h4`,9),RC$1(18,`Violet`),Fu$1(),rs$1(19,`h4`,10),RC$1(20,`Pink`),Fu$1(),rs$1(21,`h4`,11),RC$1(22,`Brown`),Fu$1(),rs$1(23,`h4`,12),RC$1(24,`Grey`),Fu$1()())},dependencies:[Ys$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();function qE(n,p){n&1&&Hh$1(0,`doc-header-page-headers-example`)}function jE(n,p){n&1&&Hh$1(0,`doc-header-content-headers-example`)}function VE(n,p){n&1&&Hh$1(0,`doc-header-icon-headers-example`)}function OE(n,p){n&1&&Hh$1(0,`doc-header-icon-center-headers-example`)}function NE(n,p){n&1&&Hh$1(0,`doc-header-sub-headers-example`)}function UE(n,p){n&1&&Hh$1(0,`doc-header-sub-image-headers-example`)}function WE(n,p){n&1&&Hh$1(0,`doc-header-image-header-example`)}function QE(n,p){n&1&&Hh$1(0,`doc-header-image-circular-header-example`)}function YE(n,p){n&1&&Hh$1(0,`doc-header-image-sub-header-example`)}function JE(n,p){n&1&&Hh$1(0,`doc-header-icon-header-example`)}function XE(n,p){n&1&&Hh$1(0,`doc-header-icon-sub-header-example`)}function KE(n,p){n&1&&Hh$1(0,`doc-header-sub-header-details-example`)}function $E(n,p){n&1&&Hh$1(0,`doc-header-sub-header-sizes-details-example`)}function ZE(n,p){n&1&&Hh$1(0,`doc-header-disabled-header-example`)}function e2(n,p){n&1&&Hh$1(0,`doc-header-dividing-header-example`)}function t2(n,p){n&1&&Hh$1(0,`doc-header-block-header-example`)}function i2(n,p){n&1&&Hh$1(0,`doc-header-attached-header-example`)}function n2(n,p){n&1&&Hh$1(0,`doc-header-floating-header-example`)}function a2(n,p){n&1&&Hh$1(0,`doc-header-text-alignment-header-example`)}function l2(n,p){n&1&&Hh$1(0,`doc-header-header-coloured-example`)}function o2(n,p){n&1&&Hh$1(0,`doc-header-header-coloured-inverted-example`)}function s2(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Page Headers`),Fu$1(),rs$1(6,`p`),RC$1(7,`Headers may be oriented to give the hierarchy of a section in the context of the page`),Fu$1(),Lh(8,qE,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3)(10,`h3`,4),RC$1(11,`Content Headers`),Fu$1(),rs$1(12,`p`),RC$1(13,`Headers may be oriented to give the importance of a section in the context of the content that surrounds it`),Fu$1(),Lh(14,jE,1,0,`ng-template`,5),Fu$1(),rs$1(15,`doc-code-sample`,3)(16,`h3`,4),RC$1(17,`Icon Headers`),Fu$1(),rs$1(18,`p`),RC$1(19,`A header can be formatted to emphasize an icon`),Fu$1(),Lh(20,VE,1,0,`ng-template`,5),Fu$1(),rs$1(21,`doc-code-sample`,3),Lh(22,OE,1,0,`ng-template`,5),Fu$1(),rs$1(23,`doc-code-sample`,3)(24,`h3`,4),RC$1(25,`Sub Headers`),Fu$1(),rs$1(26,`p`),RC$1(27,`Headers may be formatted to label smaller or de-emphasized content.`),Fu$1(),Lh(28,NE,1,0,`ng-template`,5),Fu$1(),rs$1(29,`doc-code-sample`,3),Lh(30,UE,1,0,`ng-template`,5),Fu$1(),rs$1(31,`h2`,2),RC$1(32,`Content`),Fu$1(),rs$1(33,`doc-code-sample`,3)(34,`h3`,4),RC$1(35,`Image`),Fu$1(),rs$1(36,`p`),RC$1(37,`A header may contain an image`),Fu$1(),Lh(38,WE,1,0,`ng-template`,5),Fu$1(),rs$1(39,`doc-code-sample`,3),Lh(40,QE,1,0,`ng-template`,5),Fu$1(),rs$1(41,`doc-code-sample`,3),Lh(42,YE,1,0,`ng-template`,5),Fu$1(),rs$1(43,`doc-code-sample`,3)(44,`h3`,4),RC$1(45,`Icon`),Fu$1(),rs$1(46,`p`),RC$1(47,`A header may contain an icon`),Fu$1(),Lh(48,JE,1,0,`ng-template`,5),Fu$1(),rs$1(49,`doc-code-sample`,3),Lh(50,XE,1,0,`ng-template`,5),Fu$1(),rs$1(51,`doc-code-sample`,3)(52,`h3`,4),RC$1(53,`Subheader`),Fu$1(),rs$1(54,`p`),RC$1(55,`Headers may contain subheaders`),Fu$1(),Lh(56,KE,1,0,`ng-template`,5),Fu$1(),rs$1(57,`doc-code-sample`,3),Lh(58,$E,1,0,`ng-template`,5),Fu$1(),rs$1(59,`h2`,2),RC$1(60,`States`),Fu$1(),rs$1(61,`doc-code-sample`,3)(62,`h3`,4),RC$1(63,`Disabled`),Fu$1(),rs$1(64,`p`),RC$1(65,`A header can show that it is inactive`),Fu$1(),Lh(66,ZE,1,0,`ng-template`,5),Fu$1(),rs$1(67,`h2`,2),RC$1(68,`Variations`),Fu$1(),rs$1(69,`doc-code-sample`,3)(70,`h3`,4),RC$1(71,`Dividing`),Fu$1(),rs$1(72,`p`),RC$1(73,`A header can be formatted to divide itself from the content below it`),Fu$1(),Lh(74,e2,1,0,`ng-template`,5),Fu$1(),rs$1(75,`doc-code-sample`,3)(76,`h3`,4),RC$1(77,`Block`),Fu$1(),rs$1(78,`p`),RC$1(79,`A header can be formatted to appear inside a content block`),Fu$1(),Lh(80,t2,1,0,`ng-template`,5),Fu$1(),rs$1(81,`doc-code-sample`,3)(82,`h3`,4),RC$1(83,`Attached`),Fu$1(),rs$1(84,`p`),RC$1(85,`A header can be attached to other content, like a segment`),Fu$1(),Lh(86,i2,1,0,`ng-template`,5),Fu$1(),rs$1(87,`doc-code-sample`,3)(88,`h3`,4),RC$1(89,`Floating`),Fu$1(),rs$1(90,`p`),RC$1(91,`A header can sit to the left or right of other content`),Fu$1(),Lh(92,n2,1,0,`ng-template`,5),Fu$1(),rs$1(93,`doc-code-sample`,3)(94,`h3`,4),RC$1(95,`Text Alignment`),Fu$1(),rs$1(96,`p`),RC$1(97,`A header can have its text aligned to a side`),Fu$1(),Lh(98,a2,1,0,`ng-template`,5),Fu$1(),rs$1(99,`doc-code-sample`,3)(100,`h3`,4),RC$1(101,`Coloured`),Fu$1(),rs$1(102,`p`),RC$1(103,`A header can be formatted with different colours`),Fu$1(),Lh(104,l2,1,0,`ng-template`,5),Fu$1(),rs$1(105,`doc-code-sample`,3)(106,`h3`,4),RC$1(107,`Inverted`),Fu$1(),rs$1(108,`p`),RC$1(109,`A header can have its colours inverted for contrast`),Fu$1(),rs$1(110,`div`,6)(111,`p`),RC$1(112,`Inverted headers use modified light versions of your site's colour scheme that are adapted to have more contrast on dark background`),Fu$1()(),Lh(113,o2,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetPageHeader),HD(6),Bh(`templateCode`,o.snippetContentHeader),HD(6),Bh(`templateCode`,o.snippetIconHeader),HD(6),Bh(`templateCode`,o.snippetIconCenteredHeader),HD(2),Bh(`templateCode`,o.snippetSubHeader),HD(6),Bh(`templateCode`,o.snippetSubImageHeader),HD(4),Bh(`templateCode`,o.snippetImageHeader),HD(6),Bh(`templateCode`,o.snippetCircularImageHeader),HD(2),Bh(`templateCode`,o.snippetImageSubHeader),HD(2),Bh(`templateCode`,o.snippetImageHeader),HD(6),Bh(`templateCode`,o.snippetImageHeader),HD(2),Bh(`templateCode`,o.snippetHeaderDetails),HD(6),Bh(`templateCode`,o.snippetHeaderSizeDetails),HD(4),Bh(`templateCode`,o.snippetDisabledHeader),HD(8),Bh(`templateCode`,o.snippetDividingHeader),HD(6),Bh(`templateCode`,o.snippetBlockHeader),HD(6),Bh(`templateCode`,o.snippetAttachedHeader),HD(6),Bh(`templateCode`,o.snippetFloatingHeader),HD(6),Bh(`templateCode`,o.snippetTextAlignmentHeader),HD(6),Bh(`templateCode`,o.snippetColoured),HD(6),Bh(`templateCode`,o.snippetInverted)}}function d2(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-header`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,7)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiSize`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the header size. Allowed values could be `),rs$1(22,`span`,8),RC$1(23,`'mini'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,8),RC$1(26,`'tiny'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,8),RC$1(29,`'small'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,8),RC$1(32,`'medium'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,8),RC$1(35,`'big'`),Fu$1(),RC$1(36,` | `),rs$1(37,`span`,8),RC$1(38,`'huge'`),Fu$1(),RC$1(39,` | `),rs$1(40,`span`,8),RC$1(41,`'massive'`),Fu$1(),RC$1(42,` | `),rs$1(43,`span`,8),RC$1(44,`null`),Fu$1()(),rs$1(45,`td`)(46,`div`,9),RC$1(47,` string `),Fu$1()(),rs$1(48,`td`)(49,`div`,10),RC$1(50,` null `),Fu$1()()(),rs$1(51,`tr`)(52,`td`),RC$1(53,`suiAlignment`),Fu$1(),rs$1(54,`td`),RC$1(55,`Set the header text alignment. Allowed values could be `),rs$1(56,`span`,8),RC$1(57,`'left aligned'`),Fu$1(),RC$1(58,` | `),rs$1(59,`span`,8),RC$1(60,`'right aligned'`),Fu$1(),RC$1(61,` | `),rs$1(62,`span`,8),RC$1(63,`'center aligned'`),Fu$1(),RC$1(64,` | `),rs$1(65,`span`,8),RC$1(66,`'justified'`),Fu$1(),RC$1(67,` | `),rs$1(68,`span`,8),RC$1(69,`null`),Fu$1()(),rs$1(70,`td`)(71,`div`,9),RC$1(72,` string `),Fu$1()(),rs$1(73,`td`)(74,`div`,10),RC$1(75,` null `),Fu$1()()(),rs$1(76,`tr`)(77,`td`),RC$1(78,`suiColour`),Fu$1(),rs$1(79,`td`),RC$1(80,`Set the header colour. Allowed values could be `),rs$1(81,`span`,8),RC$1(82,`'red'`),Fu$1(),RC$1(83,` | `),rs$1(84,`span`,8),RC$1(85,`'orange'`),Fu$1(),RC$1(86,` | `),rs$1(87,`span`,8),RC$1(88,`'yellow'`),Fu$1(),RC$1(89,` | `),rs$1(90,`span`,8),RC$1(91,`'olive'`),Fu$1(),RC$1(92,` | `),rs$1(93,`span`,8),RC$1(94,`'green'`),Fu$1(),RC$1(95,` | `),rs$1(96,`span`,8),RC$1(97,`'teal'`),Fu$1(),RC$1(98,` | `),rs$1(99,`span`,8),RC$1(100,`'blue'`),Fu$1(),RC$1(101,` | `),rs$1(102,`span`,8),RC$1(103,`'violet'`),Fu$1(),RC$1(104,` | `),rs$1(105,`span`,8),RC$1(106,`'purple'`),Fu$1(),RC$1(107,` | `),rs$1(108,`span`,8),RC$1(109,`'pink'`),Fu$1(),RC$1(110,` | `),rs$1(111,`span`,8),RC$1(112,`'brown'`),Fu$1(),RC$1(113,` | `),rs$1(114,`span`,8),RC$1(115,`'grey'`),Fu$1(),RC$1(116,` | `),rs$1(117,`span`,8),RC$1(118,`'black'`),Fu$1(),RC$1(119,` | `),rs$1(120,`span`,8),RC$1(121,`null`),Fu$1()(),rs$1(122,`td`)(123,`div`,9),RC$1(124,` string `),Fu$1()(),rs$1(125,`td`)(126,`div`,10),RC$1(127,` null `),Fu$1()()(),rs$1(128,`tr`)(129,`td`),RC$1(130,`suiAttached`),Fu$1(),rs$1(131,`td`),RC$1(132,` Set the header attachment. Allowed values could be `),rs$1(133,`span`,8),RC$1(134,`'attached'`),Fu$1(),RC$1(135,` | `),rs$1(136,`span`,8),RC$1(137,`'top attached'`),Fu$1(),RC$1(138,` | `),rs$1(139,`span`,8),RC$1(140,`'bottom attached'`),Fu$1(),RC$1(141,` | `),rs$1(142,`span`,8),RC$1(143,`null`),Fu$1()(),rs$1(144,`td`)(145,`div`,9),RC$1(146,` string `),Fu$1()(),rs$1(147,`td`)(148,`div`,10),RC$1(149,` null `),Fu$1()()(),rs$1(150,`tr`)(151,`td`),RC$1(152,`suiFloated`),Fu$1(),rs$1(153,`td`),RC$1(154,` Set the header text float. Allowed values could be `),rs$1(155,`span`,8),RC$1(156,`'left floated'`),Fu$1(),RC$1(157,` | `),rs$1(158,`span`,8),RC$1(159,`'right floated'`),Fu$1(),RC$1(160,` | `),rs$1(161,`span`,8),RC$1(162,`null`),Fu$1()(),rs$1(163,`td`)(164,`div`,9),RC$1(165,` string `),Fu$1()(),rs$1(166,`td`)(167,`div`,10),RC$1(168,` null `),Fu$1()()(),rs$1(169,`tr`)(170,`td`),RC$1(171,`suiSubHeader`),Fu$1(),rs$1(172,`td`),RC$1(173,` Style this header as a sub header `),Fu$1(),rs$1(174,`td`)(175,`div`,9),RC$1(176,` boolean `),Fu$1()(),rs$1(177,`td`)(178,`div`,10),RC$1(179,` false `),Fu$1()()(),rs$1(180,`tr`)(181,`td`),RC$1(182,`disabled`),Fu$1(),rs$1(183,`td`),RC$1(184,` Set whether or not to disable this header `),Fu$1(),rs$1(185,`td`)(186,`div`,9),RC$1(187,` boolean `),Fu$1()(),rs$1(188,`td`)(189,`div`,10),RC$1(190,` false `),Fu$1()()(),rs$1(191,`tr`)(192,`td`),RC$1(193,`suiDividing`),Fu$1(),rs$1(194,`td`),RC$1(195,` Set whether or not the header should have an underline `),Fu$1(),rs$1(196,`td`)(197,`div`,9),RC$1(198,` boolean `),Fu$1()(),rs$1(199,`td`)(200,`div`,10),RC$1(201,` false `),Fu$1()()(),rs$1(202,`tr`)(203,`td`),RC$1(204,`suiBlock`),Fu$1(),rs$1(205,`td`),RC$1(206,` Set whether or not the header should be a styled as a block `),Fu$1(),rs$1(207,`td`)(208,`div`,9),RC$1(209,` boolean `),Fu$1()(),rs$1(210,`td`)(211,`div`,10),RC$1(212,` false `),Fu$1()()(),rs$1(213,`tr`)(214,`td`),RC$1(215,`suiInverted`),Fu$1(),rs$1(216,`td`),RC$1(217,` Set whether or not the header colours should be inverted `),Fu$1(),rs$1(218,`td`)(219,`div`,9),RC$1(220,` boolean `),Fu$1()(),rs$1(221,`td`)(222,`div`,10),RC$1(223,` false `),Fu$1()()(),rs$1(224,`tr`)(225,`td`),RC$1(226,`suiIcon`),Fu$1(),rs$1(227,`td`),RC$1(228,` Set whether or not the header shoukd be stylized to support icons `),Fu$1(),rs$1(229,`td`)(230,`div`,9),RC$1(231,` boolean `),Fu$1()(),rs$1(232,`td`)(233,`div`,10),RC$1(234,` false `),Fu$1()()()()()())}var nr=(()=>{class n{constructor(o){this.snippetPageHeader=xm,this.snippetContentHeader=hm,this.snippetIconHeader=fm,this.snippetIconCenteredHeader=Em,this.snippetSubHeader=Cm,this.snippetSubImageHeader=bm,this.snippetImageHeader=ym,this.snippetCircularImageHeader=Dm,this.snippetImageSubHeader=Im,this.snippetHeaderDetails=_m,this.snippetHeaderSizeDetails=Lm,this.snippetDisabledHeader=Tm,this.snippetDividingHeader=wm,this.snippetBlockHeader=Mm,this.snippetAttachedHeader=Am,this.snippetFloatingHeader=Bm,this.snippetTextAlignmentHeader=Pm,this.snippetColoured=Fm,this.snippetInverted=zm,this.isDefinitionsActive=!0,o.setTitle(`Header | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-headers`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Header`,`subHeader`,`A header provides a short summary of content`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,s2,114,21,`div`,1)(2,d2,235,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,Hm,km,Rm,Gm,qm,jm,Vm,Om,Nm,Um,Wm,Qm,Ym,Jm,Xm,Km,$m,Zm,er,tr,ir],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var ar=`<button sui-button>
+  Follow
+</button>
+`;var lr=`<button sui-button>
+  Button
+</button>
+<button sui-button
+        tabindex="0">
+  Focusable
+</button>
+`;var or=`<button sui-button
+        suiEmphasis="primary">
+  Save
+</button>
+<button sui-button>
+  Discard
+</button>
+`;var sr=`<button sui-button
+        suiEmphasis="secondary">
+  Okay
+</button>
+<button sui-button>
+  Discard
+</button>
+`;var dr=`<div sui-button
+     tabindex="0"
+     suiAnimated="animated">
+  <div class="visible content">Next</div>
+  <div class="hidden content">
+    <i sui-icon
+       suiIconType="right arrow"></i>
+  </div>
+</div>
+<div sui-button
+     tabindex="0"
+     suiAnimated="vertical animated">
+  <div class="hidden content">Shop</div>
+  <div class="visible content">
+    <i class="shop icon"></i>
+  </div>
+</div>
+<div sui-button
+     tabindex="0"
+     suiAnimated="animated fade">
+  <div class="visible content">
+    Sign-up for a Pro account
+  </div>
+  <div class="hidden content">
+    $12.99 a month
+  </div>
+</div>
+`;var mr=`<div sui-button
+     tabindex="0"
+     suiLabeled="labeled">
+  <div sui-button>
+    <i sui-icon
+       suiIconType="heart"></i> Like
+  </div>
+  <a sui-label
+     suiBasic>
+    2,048
+  </a>
+</div>
+<div sui-button
+     suiLabeled="left labeled"
+     tabindex="0">
+  <a sui-label
+     suiBasic
+     suiPointing="right">
+    2,048
+  </a>
+  <div sui-button>
+    <i sui-icon
+       suiIconType="heart"></i> Like
+  </div>
+</div>
+<div class="ui left labeled button" tabindex="0">
+  <a sui-label
+     suiBasic>
+    1,048
+  </a>
+  <div sui-button
+       suiIcon>
+    <i sui-icon
+       suiIconType="fork"></i>
+  </div>
+</div>
+`;var rr=`<div sui-button
+     suiLabeled="labeled"
+     tabindex="0">
+  <div sui-button
+       suiColour="red">
+    <i sui-icon
+       suiIconType="heart"></i> Like
+  </div>
+  <a sui-label
+     suiColour="red"
+     suiBasic
+     suiPointing="left">
+    1,048
+  </a>
+</div>
+<div sui-button
+     suiLabeled="labeled"
+     tabindex="0">
+  <div sui-button
+       suiBasic
+       suiColour="blue">
+    <i sui-icon
+       suiIconType="fork"></i> Fork
+  </div>
+  <a sui-label
+     suiColour="blue"
+     suiBasic
+     suiPointing="left">
+    1,048
+  </a>
+</div>
+`;var ur=`<button sui-button
+        suiIcon>
+  <i sui-icon
+     suiIconType="cloud"></i>
+</button>
+`;var pr=`<button sui-button
+        suiIcon
+        suiLabeled="labeled">
+  <i sui-icon
+     suiIconType="pause"></i>
+  Pause
+</button>
+<button sui-button
+        suiIcon
+        suiLabeled="right labeled">
+  <i sui-icon
+     suiIconType="right arrow"></i>
+  Next
+</button>
+`;var cr=`<button sui-button
+        suiBasic>
+  <i sui-icon
+     suiIconType="user"></i>
+  Add Friend
+</button>
+`;var vr=`<button sui-button
+        suiBasic
+        suiEmphasis="primary">
+  Primary
+</button>
+<button sui-button
+        suiBasic
+        suiEmphasis="secondary">
+  Secondary
+</button>
+<button sui-button
+        suiBasic
+        suiEmphasis="positive">
+  Positive
+</button>
+<button sui-button
+        suiBasic
+        suiEmphasis="negative">
+  Negative
+</button>
+`;var Sr=`<button sui-button
+        suiBasic
+        suiColour="red">
+  Red
+</button>
+<button sui-button
+        suiBasic
+        suiColour="orange">
+  Orange
+</button>
+<button sui-button
+        suiBasic
+        suiColour="yellow">
+  Yellow
+</button>
+<button sui-button
+        suiBasic
+        suiColour="olive">
+  Olive
+</button>
+<button sui-button
+        suiBasic
+        suiColour="green">
+  Green
+</button>
+<button sui-button
+        suiBasic
+        suiColour="teal">
+  Teal
+</button>
+<button sui-button
+        suiBasic
+        suiColour="blue">
+  Blue
+</button>
+<button sui-button
+        suiBasic
+        suiColour="violet">
+  Violet
+</button>
+<button sui-button
+        suiBasic
+        suiColour="purple">
+  Purple
+</button>
+<button sui-button
+        suiBasic
+        suiColour="pink">
+  Pink
+</button>
+<button sui-button
+        suiBasic
+        suiColour="brown">
+  Brown
+</button>
+<button sui-button
+        suiBasic
+        suiColour="grey">
+  Grey
+</button>
+<button sui-button
+        suiBasic
+        suiColour="black">
+  Black
+</button>
+`;var gr=`<div sui-segment
+     suiInverted>
+  <button sui-button
+          suiInverted>
+    Standard
+  </button>
+  <button sui-button
+          suiInverted
+          suiEmphasis="primary">
+    Primary
+  </button>
+  <button sui-button
+          suiInverted
+          suiEmphasis="secondary">
+    Secondary
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="red">
+    Red
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="orange">
+    Orange
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="yellow">
+    Yellow
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="olive">
+    Olive
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="green">
+    Green
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="teal">
+    Teal
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="blue">
+    Blue
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="violet">
+    Violet
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="purple">
+    Purple
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="pink">
+    Pink
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="brown">
+    Brown
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="grey">
+    Grey
+  </button>
+  <button sui-button
+          suiInverted
+          suiColour="black">
+    Black
+  </button>
+</div>
+`;var xr=`<div sui-segment
+     suiInverted>
+  <button sui-button
+          suiBasic
+          suiInverted>
+    Basic
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiEmphasis="primary">
+    Primary
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiEmphasis="secondary">
+    Secondary
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="red">
+    Basic Red
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="orange">
+    Basic Orange
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="yellow">
+    Basic Yellow
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="olive">
+    Basic Olive
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="green">
+    Basic Green
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="teal">
+    Basic Teal
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="blue">
+    Basic Blue
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="violet">
+    Basic Violet
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="purple">
+    Basic Purple
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="pink">
+    Basic Pink
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="brown">
+    Basic Brown
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="grey">
+    Basic Grey
+  </button>
+  <button sui-button
+          suiBasic
+          suiInverted
+          suiColour="black">
+    Basic Black
+  </button>
+</div>
+`;var hr=`<div sui-buttons>
+  <button sui-button>One</button>
+  <button sui-button>Two</button>
+  <button sui-button>Three</button>
+</div>
+`;var fr=`<div sui-buttons
+     suiIcon="icon">
+  <button sui-button>
+    <i sui-icon
+       suiIconType="align left"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="align center"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="align right"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="align justify"></i>
+  </button>
+</div>
+<div sui-buttons
+     suiIcon="icon">
+  <button sui-button>
+    <i sui-icon
+       suiIconType="bold"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="underline"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="text width"></i>
+  </button>
+</div>
+`;var Er=`<div sui-buttons>
+  <button sui-button>Cancel</button>
+  <div class="or"></div>
+  <button sui-button
+          suiEmphasis="positive">
+    Save
+  </button>
+</div>
+`;var Cr=`<div sui-buttons>
+  <button sui-button>un</button>
+  <div class="or" data-text="ou"></div>
+  <button sui-button
+          suiEmphasis="positive">
+    deux
+  </button>
+</div>
+`;var br=`<button sui-button
+        suiActive>
+  <i sui-icon
+     suiIconType="user"></i>
+  Follow
+</button>
+`;var yr=`<button sui-button
+        disabled>
+  <i sui-icon
+     suiIconType="user"></i>
+  Followed
+</button>
+`;var Dr=`<button sui-button
+        suiLoading>
+  Loading
+</button>
+<button sui-button
+        suiLoading
+        suiBasic>
+  Loading
+</button>
+<button sui-button
+        suiLoading
+        suiEmphasis="primary">
+  Loading
+</button>
+<button sui-button
+        suiLoading
+        suiEmphasis="secondary">
+  Loading
+</button>
+`;var Ir=`<button sui-button
+        suiSocial="facebook">
+  <i sui-icon
+     suiIconType="facebook"></i>
+  Facebook
+</button>
+<button sui-button
+        suiSocial="twitter">
+  <i sui-icon
+     suiIconType="twitter"></i>
+  Twitter
+</button>
+<button sui-button
+        suiSocial="google">
+  <i sui-icon
+     suiIconType="google"></i>
+  Google Plus
+</button>
+<button sui-button
+        suiSocial="vk">
+  <i sui-icon
+     suiIconType="vk"></i>
+  VK
+</button>
+<button sui-button
+        suiSocial="linkedin">
+  <i sui-icon
+     suiIconType="linkedin"></i>
+  LinkedIn
+</button>
+<button sui-button
+        suiSocial="instagram">
+  <i sui-icon
+     suiIconType="instagram"></i>
+  Instagram
+</button>
+<button sui-button
+        suiSocial="youtube">
+  <i sui-icon
+     suiIconType="youtube"></i>
+  YouTube
+</button>
+`;var _r=`<button sui-button
+        suiSize="mini">
+  Mini
+</button>
+<button sui-button
+        suiSize="tiny">
+  Tiny
+</button>
+<button sui-button
+        suiSize="small">
+  Small
+</button>
+<button sui-button
+        suiSize="medium">
+  Medium
+</button>
+<button sui-button
+        suiSize="large">
+  Large
+</button>
+<button sui-button
+        suiSize="big">
+  Big
+</button>
+<button sui-button
+        suiSize="huge">
+  Huge
+</button>
+<button sui-button
+        suiSize="massive">
+  Massive
+</button>
+`;var Lr=`<button sui-button
+        suiFloated="left floated">
+  Left Floated
+</button>
+<button sui-button
+        suiFloated="right floated">
+  Right Floated
+</button>
+`;var Tr=`<button sui-button
+        suiColour="red">
+  Red
+</button>
+<button sui-button
+        suiColour="orange">
+  Orange
+</button>
+<button sui-button
+        suiColour="yellow">
+  Yellow
+</button>
+<button sui-button
+        suiColour="olive">
+  Olive
+</button>
+<button sui-button
+        suiColour="green">
+  Green
+</button>
+<button sui-button
+        suiColour="teal">
+  Teal
+</button>
+<button sui-button
+        suiColour="blue">
+  Blue
+</button>
+<button sui-button
+        suiColour="violet">
+  Violet
+</button>
+<button sui-button
+        suiColour="purple">
+  Purple
+</button>
+<button sui-button
+        suiColour="pink">
+  Pink
+</button>
+<button sui-button
+        suiColour="brown">
+  Brown
+</button>
+<button sui-button
+        suiColour="grey">
+  Grey
+</button>
+<button sui-button
+        suiColour="black">
+  Black
+</button>
+`;var wr=`<button sui-button
+        suiCompact>
+  Hold
+</button>
+<button sui-button
+        suiCompact>
+  <i sui-icon
+     suiIconType="pause"></i>
+</button>
+<button sui-button
+        suiCompact>
+  <i sui-icon
+     suiIconType="pause"></i>
+  Pause
+</button>
+`;var Mr=`<button sui-button
+        suiToggle>
+  Toggle
+</button>
+`;var Ar=`<button sui-button
+        suiEmphasis="positive">
+  Positive
+</button>
+`;var Br=`<button sui-button
+        suiEmphasis="negative">
+  Negative
+</button>
+`;var Pr=`<button sui-button
+        suiFluid>
+  Fits container
+</button>
+`;var Fr=`<button sui-button
+        suiIcon
+        suiCircular>
+  <i sui-icon
+     suiIconType="settings"></i>
+</button>
+`;var zr=`<button sui-button
+        suiIcon
+        suiCircular
+        suiSocial="facebook">
+  <i sui-icon
+     suiIconType="facebook"></i>
+</button>
+<button sui-button
+        suiIcon
+        suiCircular
+        suiSocial="twitter">
+  <i sui-icon
+     suiIconType="twitter"></i>
+</button>
+<button sui-button
+        suiIcon
+        suiCircular
+        suiSocial="linkedin">
+  <i sui-icon
+     suiIconType="linkedin"></i>
+</button>
+<button sui-button
+        suiIcon
+        suiCircular
+        suiSocial="google">
+  <i sui-icon
+     suiIconType="google"></i>
+</button>
+`;var Hr=`<div sui-button
+     suiAttached="top attached">
+  Top
+</div>
+<div sui-segment
+     suiAttached="attached">
+  <div sui-placeholder>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+<div sui-button
+     suiAttached="bottom attached">
+  Bottom
+</div>
+`;var kr=`<div sui-buttons
+     suiWidth="two"
+     suiAttached="top attached">
+  <div sui-button>One</div>
+  <div sui-button>Two</div>
+</div>
+<div sui-segment
+     suiAttached="attached">
+  <div sui-placeholder>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+<div sui-buttons
+     suiWidth="two"
+     suiAttached="bottom attached">
+  <div sui-button>One</div>
+  <div sui-button>Two</div>
+</div>
+`;var Rr=`<button sui-button
+        suiAttached="left attached">
+  Left
+</button>
+<button sui-button
+        suiAttached="right attached">
+  Right
+</button>
+`;var Gr=`<div sui-buttons
+     suiVertical>
+  <button sui-button>
+    Feed
+  </button>
+  <button sui-button>
+    Messages
+  </button>
+  <button sui-button>
+    Events
+  </button>
+  <button sui-button>
+    Photos
+  </button>
+</div>
+`;var qr=`<div sui-buttons
+     suiIcon="icon">
+  <button sui-button>
+    <i sui-icon
+       suiIconType="play"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="pause"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="shuffle"></i>
+  </button>
+</div>
+`;var jr=`<div sui-buttons
+     suiIcon="labeled icon"
+     suiVertical>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="pause"></i>
+    Pause
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="play"></i>
+    Play
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="shuffle"></i>
+    Shuffle
+  </button>
+</div>
+`;var Vr=`<div sui-buttons>
+  <button sui-button
+          suiLabeled="labeled"
+          suiIcon>
+    <i sui-icon
+       suiIconType="left chevron"></i>
+    Back
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="stop"></i>
+    Stop
+  </button>
+  <button sui-button
+          suiLabeled="right labeled"
+          suiIcon>
+    Forward
+    <i sui-icon
+       suiIconType="right chevron"></i>
+  </button>
+</div>
+`;var Or=`<div sui-buttons
+     class="five">
+  <button sui-button>Overview</button>
+  <button sui-button>Specs</button>
+  <button sui-button>Warranty</button>
+  <button sui-button>Reviews</button>
+  <button sui-button>Support</button>
+</div>
+<div sui-buttons
+     class="three">
+  <button sui-button>Overview</button>
+  <button sui-button>Specs</button>
+  <button sui-button>Support</button>
+</div>
+`;var Nr=`<div sui-buttons
+     suiColour="blue">
+  <button sui-button>One</button>
+  <button sui-button>Two</button>
+  <button sui-button>Three</button>
+</div>
+`;var Ur=`<div sui-buttons
+     suiBasic>
+  <button sui-button>One</button>
+  <button sui-button>Two</button>
+  <button sui-button>Three</button>
+</div>
+<div sui-divider></div>
+<div sui-buttons
+     suiBasic
+     suiVertical>
+  <button sui-button>One</button>
+  <button sui-button>Two</button>
+  <button sui-button>Three</button>
+</div>
+`;var Wr=`<div sui-buttons>
+  <button sui-button
+          suiBasic
+          suiColour="red">
+    One
+  </button>
+  <button sui-button
+          suiBasic
+          suiColour="blue">
+    Two
+  </button>
+  <button sui-button
+          suiBasic
+          suiColour="green">
+    Three
+  </button>
+</div>
+`;var Qr=`<div sui-buttons
+     suiSize="large">
+  <button sui-button>
+    One
+  </button>
+  <button sui-button>
+    Two
+  </button>
+  <button sui-button>
+    Three
+  </button>
+</div>
+`;var Yr=`<div sui-buttons
+     suiSize="small"
+     suiIcon="icon"
+     suiBasic>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="file"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="save"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="upload"></i>
+  </button>
+  <button sui-button>
+    <i sui-icon
+       suiIconType="download"></i>
+  </button>
+</div>
+`;var Jr=`<div sui-buttons
+     suiSize="large">
+  <button sui-button>
+    One
+  </button>
+  <div class="or"></div>
+  <button sui-button>
+    Two
+  </button>
+</div>
+`;var Xr=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-standard-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Follow
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var Kr=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-focusable-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-button`,``],[`sui-button`,``,`tabindex`,`0`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Button
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Focusable
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var $r=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-emphasis-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-button`,``,`suiEmphasis`,`primary`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Save
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Discard
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var Zr=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-secondary-emphasis-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-button`,``,`suiEmphasis`,`secondary`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Okay
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Discard
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var e0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-animated-example`]],standalone:!1,decls:15,vars:0,consts:[[`sui-button`,``,`tabindex`,`0`,`suiAnimated`,`animated`],[1,`visible`,`content`],[1,`hidden`,`content`],[`sui-icon`,``,`suiIconType`,`right arrow`],[`sui-button`,``,`tabindex`,`0`,`suiAnimated`,`vertical animated`],[1,`shop`,`icon`],[`sui-button`,``,`tabindex`,`0`,`suiAnimated`,`animated fade`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`Next`),Fu$1(),rs$1(3,`div`,2),Hh$1(4,`i`,3),Fu$1()(),rs$1(5,`div`,4)(6,`div`,2),RC$1(7,`Shop`),Fu$1(),rs$1(8,`div`,1),Hh$1(9,`i`,5),Fu$1()(),rs$1(10,`div`,6)(11,`div`,1),RC$1(12,` Sign-up for a Pro account `),Fu$1(),rs$1(13,`div`,2),RC$1(14,` $12.99 a month `),Fu$1()())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var t0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-labeled-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-button`,``,`tabindex`,`0`,`suiLabeled`,`labeled`],[`sui-button`,``],[`sui-icon`,``,`suiIconType`,`heart`],[`sui-label`,``,`suiBasic`,``],[`sui-button`,``,`suiLabeled`,`left labeled`,`tabindex`,`0`],[`sui-label`,``,`suiBasic`,``,`suiPointing`,`right`],[`tabindex`,`0`,1,`ui`,`left`,`labeled`,`button`],[`sui-button`,``,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`fork`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),RC$1(3,` Like `),Fu$1(),rs$1(4,`a`,3),RC$1(5,` 2,048 `),Fu$1()(),rs$1(6,`div`,4)(7,`a`,5),RC$1(8,` 2,048 `),Fu$1(),rs$1(9,`div`,1),Hh$1(10,`i`,2),RC$1(11,` Like `),Fu$1()(),rs$1(12,`div`,6)(13,`a`,3),RC$1(14,` 1,048 `),Fu$1(),rs$1(15,`div`,7),Hh$1(16,`i`,8),Fu$1()())},dependencies:[we,fi$1,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var i0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-colour-labeled-example`]],standalone:!1,decls:12,vars:0,consts:[[`sui-button`,``,`suiLabeled`,`labeled`,`tabindex`,`0`],[`sui-button`,``,`suiColour`,`red`],[`sui-icon`,``,`suiIconType`,`heart`],[`sui-label`,``,`suiColour`,`red`,`suiBasic`,``,`suiPointing`,`left`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`blue`],[`sui-icon`,``,`suiIconType`,`fork`],[`sui-label`,``,`suiColour`,`blue`,`suiBasic`,``,`suiPointing`,`left`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),RC$1(3,` Like `),Fu$1(),rs$1(4,`a`,3),RC$1(5,` 1,048 `),Fu$1()(),rs$1(6,`div`,0)(7,`div`,4),Hh$1(8,`i`,5),RC$1(9,` Fork `),Fu$1(),rs$1(10,`a`,6),RC$1(11,` 1,048 `),Fu$1()())},dependencies:[we,fi$1,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var n0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-icon-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`cloud`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var a0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-labeled-icon-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-button`,``,`suiIcon`,``,`suiLabeled`,`labeled`],[`sui-icon`,``,`suiIconType`,`pause`],[`sui-button`,``,`suiIcon`,``,`suiLabeled`,`right labeled`],[`sui-icon`,``,`suiIconType`,`right arrow`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),RC$1(2,` Pause
+`),Fu$1(),rs$1(3,`button`,2),Hh$1(4,`i`,3),RC$1(5,` Next
+`),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var l0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-basic-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-button`,``,`suiBasic`,``],[`sui-icon`,``,`suiIconType`,`user`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),RC$1(2,` Add Friend
+`),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var o0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-basic-emphasis-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-button`,``,`suiBasic`,``,`suiEmphasis`,`primary`],[`sui-button`,``,`suiBasic`,``,`suiEmphasis`,`secondary`],[`sui-button`,``,`suiBasic`,``,`suiEmphasis`,`positive`],[`sui-button`,``,`suiBasic`,``,`suiEmphasis`,`negative`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Primary
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Secondary
+`),Fu$1(),rs$1(4,`button`,2),RC$1(5,` Positive
+`),Fu$1(),rs$1(6,`button`,3),RC$1(7,` Negative
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var s0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-basic-colours-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-button`,``,`suiBasic`,``,`suiColour`,`red`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`orange`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`yellow`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`olive`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`green`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`teal`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`blue`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`violet`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`purple`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`pink`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`brown`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`grey`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Red
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Orange
+`),Fu$1(),rs$1(4,`button`,2),RC$1(5,` Yellow
+`),Fu$1(),rs$1(6,`button`,3),RC$1(7,` Olive
+`),Fu$1(),rs$1(8,`button`,4),RC$1(9,` Green
+`),Fu$1(),rs$1(10,`button`,5),RC$1(11,` Teal
+`),Fu$1(),rs$1(12,`button`,6),RC$1(13,` Blue
+`),Fu$1(),rs$1(14,`button`,7),RC$1(15,` Violet
+`),Fu$1(),rs$1(16,`button`,8),RC$1(17,` Purple
+`),Fu$1(),rs$1(18,`button`,9),RC$1(19,` Pink
+`),Fu$1(),rs$1(20,`button`,10),RC$1(21,` Brown
+`),Fu$1(),rs$1(22,`button`,11),RC$1(23,` Grey
+`),Fu$1(),rs$1(24,`button`,12),RC$1(25,` Black
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var d0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-inverted-example`]],standalone:!1,decls:33,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-button`,``,`suiInverted`,``],[`sui-button`,``,`suiInverted`,``,`suiEmphasis`,`primary`],[`sui-button`,``,`suiInverted`,``,`suiEmphasis`,`secondary`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`red`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`orange`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`yellow`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`olive`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`green`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`teal`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`blue`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`violet`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`purple`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`pink`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`brown`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`grey`],[`sui-button`,``,`suiInverted`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,` Standard `),Fu$1(),rs$1(3,`button`,2),RC$1(4,` Primary `),Fu$1(),rs$1(5,`button`,3),RC$1(6,` Secondary `),Fu$1(),rs$1(7,`button`,4),RC$1(8,` Red `),Fu$1(),rs$1(9,`button`,5),RC$1(10,` Orange `),Fu$1(),rs$1(11,`button`,6),RC$1(12,` Yellow `),Fu$1(),rs$1(13,`button`,7),RC$1(14,` Olive `),Fu$1(),rs$1(15,`button`,8),RC$1(16,` Green `),Fu$1(),rs$1(17,`button`,9),RC$1(18,` Teal `),Fu$1(),rs$1(19,`button`,10),RC$1(20,` Blue `),Fu$1(),rs$1(21,`button`,11),RC$1(22,` Violet `),Fu$1(),rs$1(23,`button`,12),RC$1(24,` Purple `),Fu$1(),rs$1(25,`button`,13),RC$1(26,` Pink `),Fu$1(),rs$1(27,`button`,14),RC$1(28,` Brown `),Fu$1(),rs$1(29,`button`,15),RC$1(30,` Grey `),Fu$1(),rs$1(31,`button`,16),RC$1(32,` Black `),Fu$1()())},dependencies:[Ii$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var m0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-inverted-basic-example`]],standalone:!1,decls:33,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiEmphasis`,`primary`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiEmphasis`,`secondary`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`red`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`orange`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`yellow`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`olive`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`green`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`teal`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`blue`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`violet`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`purple`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`pink`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`brown`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`grey`],[`sui-button`,``,`suiBasic`,``,`suiInverted`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,` Basic `),Fu$1(),rs$1(3,`button`,2),RC$1(4,` Primary `),Fu$1(),rs$1(5,`button`,3),RC$1(6,` Secondary `),Fu$1(),rs$1(7,`button`,4),RC$1(8,` Basic Red `),Fu$1(),rs$1(9,`button`,5),RC$1(10,` Basic Orange `),Fu$1(),rs$1(11,`button`,6),RC$1(12,` Basic Yellow `),Fu$1(),rs$1(13,`button`,7),RC$1(14,` Basic Olive `),Fu$1(),rs$1(15,`button`,8),RC$1(16,` Basic Green `),Fu$1(),rs$1(17,`button`,9),RC$1(18,` Basic Teal `),Fu$1(),rs$1(19,`button`,10),RC$1(20,` Basic Blue `),Fu$1(),rs$1(21,`button`,11),RC$1(22,` Basic Violet `),Fu$1(),rs$1(23,`button`,12),RC$1(24,` Basic Purple `),Fu$1(),rs$1(25,`button`,13),RC$1(26,` Basic Pink `),Fu$1(),rs$1(27,`button`,14),RC$1(28,` Basic Brown `),Fu$1(),rs$1(29,`button`,15),RC$1(30,` Basic Grey `),Fu$1(),rs$1(31,`button`,16),RC$1(32,` Basic Black `),Fu$1()())},dependencies:[Ii$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var r0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-buttons`,``],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,`One`),Fu$1(),rs$1(3,`button`,1),RC$1(4,`Two`),Fu$1(),rs$1(5,`button`,1),RC$1(6,`Three`),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var u0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-icon-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-buttons`,``,`suiIcon`,`icon`],[`sui-button`,``],[`sui-icon`,``,`suiIconType`,`align left`],[`sui-icon`,``,`suiIconType`,`align center`],[`sui-icon`,``,`suiIconType`,`align right`],[`sui-icon`,``,`suiIconType`,`align justify`],[`sui-icon`,``,`suiIconType`,`bold`],[`sui-icon`,``,`suiIconType`,`underline`],[`sui-icon`,``,`suiIconType`,`text width`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),Hh$1(2,`i`,2),Fu$1(),rs$1(3,`button`,1),Hh$1(4,`i`,3),Fu$1(),rs$1(5,`button`,1),Hh$1(6,`i`,4),Fu$1(),rs$1(7,`button`,1),Hh$1(8,`i`,5),Fu$1()(),rs$1(9,`div`,0)(10,`button`,1),Hh$1(11,`i`,6),Fu$1(),rs$1(12,`button`,1),Hh$1(13,`i`,7),Fu$1(),rs$1(14,`button`,1),Hh$1(15,`i`,8),Fu$1()())},dependencies:[we,Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var p0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-conditionals-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-buttons`,``],[`sui-button`,``],[1,`or`],[`sui-button`,``,`suiEmphasis`,`positive`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,`Cancel`),Fu$1(),Hh$1(3,`div`,2),rs$1(4,`button`,3),RC$1(5,` Save `),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var c0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-conditionals-localized-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-buttons`,``],[`sui-button`,``],[`data-text`,`ou`,1,`or`],[`sui-button`,``,`suiEmphasis`,`positive`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,`un`),Fu$1(),Hh$1(3,`div`,2),rs$1(4,`button`,3),RC$1(5,` deux `),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var v0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-active-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-button`,``,`suiActive`,``],[`sui-icon`,``,`suiIconType`,`user`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),RC$1(2,` Follow
+`),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var S0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-disabled-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-button`,``,`disabled`,``],[`sui-icon`,``,`suiIconType`,`user`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),RC$1(2,` Followed
+`),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var g0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-loading-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-button`,``,`suiLoading`,``],[`sui-button`,``,`suiLoading`,``,`suiBasic`,``],[`sui-button`,``,`suiLoading`,``,`suiEmphasis`,`primary`],[`sui-button`,``,`suiLoading`,``,`suiEmphasis`,`secondary`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Loading
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Loading
+`),Fu$1(),rs$1(4,`button`,2),RC$1(5,` Loading
+`),Fu$1(),rs$1(6,`button`,3),RC$1(7,` Loading
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var x0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-social-example`]],standalone:!1,decls:21,vars:0,consts:[[`sui-button`,``,`suiSocial`,`facebook`],[`sui-icon`,``,`suiIconType`,`facebook`],[`sui-button`,``,`suiSocial`,`twitter`],[`sui-icon`,``,`suiIconType`,`twitter`],[`sui-button`,``,`suiSocial`,`google`],[`sui-icon`,``,`suiIconType`,`google`],[`sui-button`,``,`suiSocial`,`vk`],[`sui-icon`,``,`suiIconType`,`vk`],[`sui-button`,``,`suiSocial`,`linkedin`],[`sui-icon`,``,`suiIconType`,`linkedin`],[`sui-button`,``,`suiSocial`,`instagram`],[`sui-icon`,``,`suiIconType`,`instagram`],[`sui-button`,``,`suiSocial`,`youtube`],[`sui-icon`,``,`suiIconType`,`youtube`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),RC$1(2,` Facebook
+`),Fu$1(),rs$1(3,`button`,2),Hh$1(4,`i`,3),RC$1(5,` Twitter
+`),Fu$1(),rs$1(6,`button`,4),Hh$1(7,`i`,5),RC$1(8,` Google Plus
+`),Fu$1(),rs$1(9,`button`,6),Hh$1(10,`i`,7),RC$1(11,` VK
+`),Fu$1(),rs$1(12,`button`,8),Hh$1(13,`i`,9),RC$1(14,` LinkedIn
+`),Fu$1(),rs$1(15,`button`,10),Hh$1(16,`i`,11),RC$1(17,` Instagram
+`),Fu$1(),rs$1(18,`button`,12),Hh$1(19,`i`,13),RC$1(20,` YouTube
+`),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var h0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-size-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-button`,``,`suiSize`,`mini`],[`sui-button`,``,`suiSize`,`tiny`],[`sui-button`,``,`suiSize`,`small`],[`sui-button`,``,`suiSize`,`medium`],[`sui-button`,``,`suiSize`,`large`],[`sui-button`,``,`suiSize`,`big`],[`sui-button`,``,`suiSize`,`huge`],[`sui-button`,``,`suiSize`,`massive`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Mini
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Tiny
+`),Fu$1(),rs$1(4,`button`,2),RC$1(5,` Small
+`),Fu$1(),rs$1(6,`button`,3),RC$1(7,` Medium
+`),Fu$1(),rs$1(8,`button`,4),RC$1(9,` Large
+`),Fu$1(),rs$1(10,`button`,5),RC$1(11,` Big
+`),Fu$1(),rs$1(12,`button`,6),RC$1(13,` Huge
+`),Fu$1(),rs$1(14,`button`,7),RC$1(15,` Massive
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var f0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-floated-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-button`,``,`suiFloated`,`left floated`],[`sui-button`,``,`suiFloated`,`right floated`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Left Floated
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Right Floated
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var E0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-coloured-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-button`,``,`suiColour`,`red`],[`sui-button`,``,`suiColour`,`orange`],[`sui-button`,``,`suiColour`,`yellow`],[`sui-button`,``,`suiColour`,`olive`],[`sui-button`,``,`suiColour`,`green`],[`sui-button`,``,`suiColour`,`teal`],[`sui-button`,``,`suiColour`,`blue`],[`sui-button`,``,`suiColour`,`violet`],[`sui-button`,``,`suiColour`,`purple`],[`sui-button`,``,`suiColour`,`pink`],[`sui-button`,``,`suiColour`,`brown`],[`sui-button`,``,`suiColour`,`grey`],[`sui-button`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Red
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Orange
+`),Fu$1(),rs$1(4,`button`,2),RC$1(5,` Yellow
+`),Fu$1(),rs$1(6,`button`,3),RC$1(7,` Olive
+`),Fu$1(),rs$1(8,`button`,4),RC$1(9,` Green
+`),Fu$1(),rs$1(10,`button`,5),RC$1(11,` Teal
+`),Fu$1(),rs$1(12,`button`,6),RC$1(13,` Blue
+`),Fu$1(),rs$1(14,`button`,7),RC$1(15,` Violet
+`),Fu$1(),rs$1(16,`button`,8),RC$1(17,` Purple
+`),Fu$1(),rs$1(18,`button`,9),RC$1(19,` Pink
+`),Fu$1(),rs$1(20,`button`,10),RC$1(21,` Brown
+`),Fu$1(),rs$1(22,`button`,11),RC$1(23,` Grey
+`),Fu$1(),rs$1(24,`button`,12),RC$1(25,` Black
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var C0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-compact-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-button`,``,`suiCompact`,``],[`sui-icon`,``,`suiIconType`,`pause`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Hold
+`),Fu$1(),rs$1(2,`button`,0),Hh$1(3,`i`,1),Fu$1(),rs$1(4,`button`,0),Hh$1(5,`i`,1),RC$1(6,` Pause
+`),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var b0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-toggle-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``,`suiToggle`,``]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Toggle
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var y0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-positive-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``,`suiEmphasis`,`positive`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Positive
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var D0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-negative-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``,`suiEmphasis`,`negative`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Negative
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var I0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-fluid-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``,`suiFluid`,``]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Fits container
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var _0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-circular-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-button`,``,`suiIcon`,``,`suiCircular`,``],[`sui-icon`,``,`suiIconType`,`settings`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var L0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-circular-icons-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-button`,``,`suiIcon`,``,`suiCircular`,``,`suiSocial`,`facebook`],[`sui-icon`,``,`suiIconType`,`facebook`],[`sui-button`,``,`suiIcon`,``,`suiCircular`,``,`suiSocial`,`twitter`],[`sui-icon`,``,`suiIconType`,`twitter`],[`sui-button`,``,`suiIcon`,``,`suiCircular`,``,`suiSocial`,`linkedin`],[`sui-icon`,``,`suiIconType`,`linkedin`],[`sui-button`,``,`suiIcon`,``,`suiCircular`,``,`suiSocial`,`google`],[`sui-icon`,``,`suiIconType`,`google`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),Hh$1(1,`i`,1),Fu$1(),rs$1(2,`button`,2),Hh$1(3,`i`,3),Fu$1(),rs$1(4,`button`,4),Hh$1(5,`i`,5),Fu$1(),rs$1(6,`button`,6),Hh$1(7,`i`,7),Fu$1())},dependencies:[we,Ii$1],encapsulation:2,changeDetection:1})}}return n})();var T0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-vertical-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-button`,``,`suiAttached`,`top attached`],[`sui-segment`,``,`suiAttached`,`attached`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-button`,``,`suiAttached`,`bottom attached`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,` Top
+`),Fu$1(),rs$1(2,`div`,1)(3,`div`,2),Hh$1(4,`div`,3)(5,`div`,3)(6,`div`,3)(7,`div`,3)(8,`div`,3),Fu$1()(),rs$1(9,`div`,4),RC$1(10,` Bottom
+`),Fu$1())},dependencies:[Ii$1,ze$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var w0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-vertical-buttons-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-buttons`,``,`suiWidth`,`two`,`suiAttached`,`top attached`],[`sui-button`,``],[`sui-segment`,``,`suiAttached`,`attached`],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-buttons`,``,`suiWidth`,`two`,`suiAttached`,`bottom attached`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`One`),Fu$1(),rs$1(3,`div`,1),RC$1(4,`Two`),Fu$1()(),rs$1(5,`div`,2)(6,`div`,3),Hh$1(7,`div`,4)(8,`div`,4)(9,`div`,4)(10,`div`,4)(11,`div`,4),Fu$1()(),rs$1(12,`div`,5)(13,`div`,1),RC$1(14,`One`),Fu$1(),rs$1(15,`div`,1),RC$1(16,`Two`),Fu$1()())},dependencies:[Ii$1,Di$2,ze$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var M0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-horizontal-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-button`,``,`suiAttached`,`left attached`],[`sui-button`,``,`suiAttached`,`right attached`]],template:function(l,s){l&1&&(rs$1(0,`button`,0),RC$1(1,` Left
+`),Fu$1(),rs$1(2,`button`,1),RC$1(3,` Right
+`),Fu$1())},dependencies:[Ii$1],encapsulation:2,changeDetection:1})}}return n})();var A0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-vertical-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-buttons`,``,`suiVertical`,``],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,` Feed `),Fu$1(),rs$1(3,`button`,1),RC$1(4,` Messages `),Fu$1(),rs$1(5,`button`,1),RC$1(6,` Events `),Fu$1(),rs$1(7,`button`,1),RC$1(8,` Photos `),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var B0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-icons-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-buttons`,``,`suiIcon`,`icon`],[`sui-button`,``],[`sui-icon`,``,`suiIconType`,`play`],[`sui-icon`,``,`suiIconType`,`pause`],[`sui-icon`,``,`suiIconType`,`shuffle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),Hh$1(2,`i`,2),Fu$1(),rs$1(3,`button`,1),Hh$1(4,`i`,3),Fu$1(),rs$1(5,`button`,1),Hh$1(6,`i`,4),Fu$1()())},dependencies:[we,Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var P0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-labeled-icons-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-buttons`,``,`suiIcon`,`labeled icon`,`suiVertical`,``],[`sui-button`,``],[`sui-icon`,``,`suiIconType`,`pause`],[`sui-icon`,``,`suiIconType`,`play`],[`sui-icon`,``,`suiIconType`,`shuffle`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),Hh$1(2,`i`,2),RC$1(3,` Pause `),Fu$1(),rs$1(4,`button`,1),Hh$1(5,`i`,3),RC$1(6,` Play `),Fu$1(),rs$1(7,`button`,1),Hh$1(8,`i`,4),RC$1(9,` Shuffle `),Fu$1()())},dependencies:[we,Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var F0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-mixed-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-buttons`,``],[`sui-button`,``,`suiLabeled`,`labeled`,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`left chevron`],[`sui-button`,``],[`sui-icon`,``,`suiIconType`,`stop`],[`sui-button`,``,`suiLabeled`,`right labeled`,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`right chevron`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),Hh$1(2,`i`,2),RC$1(3,` Back `),Fu$1(),rs$1(4,`button`,3),Hh$1(5,`i`,4),RC$1(6,` Stop `),Fu$1(),rs$1(7,`button`,5),RC$1(8,` Forward `),Hh$1(9,`i`,6),Fu$1()())},dependencies:[we,Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var z0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-equal-width-example`]],standalone:!1,decls:18,vars:0,consts:[[`sui-buttons`,``,1,`five`],[`sui-button`,``],[`sui-buttons`,``,1,`three`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,`Overview`),Fu$1(),rs$1(3,`button`,1),RC$1(4,`Specs`),Fu$1(),rs$1(5,`button`,1),RC$1(6,`Warranty`),Fu$1(),rs$1(7,`button`,1),RC$1(8,`Reviews`),Fu$1(),rs$1(9,`button`,1),RC$1(10,`Support`),Fu$1()(),rs$1(11,`div`,2)(12,`button`,1),RC$1(13,`Overview`),Fu$1(),rs$1(14,`button`,1),RC$1(15,`Specs`),Fu$1(),rs$1(16,`button`,1),RC$1(17,`Support`),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var H0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-coloured-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-buttons`,``,`suiColour`,`blue`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,`One`),Fu$1(),rs$1(3,`button`,1),RC$1(4,`Two`),Fu$1(),rs$1(5,`button`,1),RC$1(6,`Three`),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var k0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-basic-example`]],standalone:!1,decls:15,vars:0,consts:[[`sui-buttons`,``,`suiBasic`,``],[`sui-button`,``],[`sui-divider`,``],[`sui-buttons`,``,`suiBasic`,``,`suiVertical`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,`One`),Fu$1(),rs$1(3,`button`,1),RC$1(4,`Two`),Fu$1(),rs$1(5,`button`,1),RC$1(6,`Three`),Fu$1()(),Hh$1(7,`div`,2),rs$1(8,`div`,3)(9,`button`,1),RC$1(10,`One`),Fu$1(),rs$1(11,`button`,1),RC$1(12,`Two`),Fu$1(),rs$1(13,`button`,1),RC$1(14,`Three`),Fu$1()())},dependencies:[Ii$1,Di$2,_i$1],encapsulation:2,changeDetection:1})}}return n})();var R0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-basic-coloured-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-buttons`,``],[`sui-button`,``,`suiBasic`,``,`suiColour`,`red`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`blue`],[`sui-button`,``,`suiBasic`,``,`suiColour`,`green`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,` One `),Fu$1(),rs$1(3,`button`,2),RC$1(4,` Two `),Fu$1(),rs$1(5,`button`,3),RC$1(6,` Three `),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var G0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-btn-group-sizes-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-buttons`,``,`suiSize`,`large`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,` One `),Fu$1(),rs$1(3,`button`,1),RC$1(4,` Two `),Fu$1(),rs$1(5,`button`,1),RC$1(6,` Three `),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var q0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-sizes-icon-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-buttons`,``,`suiSize`,`small`,`suiIcon`,`icon`,`suiBasic`,``],[`sui-button`,``],[`sui-icon`,``,`suiIconType`,`file`],[`sui-icon`,``,`suiIconType`,`save`],[`sui-icon`,``,`suiIconType`,`upload`],[`sui-icon`,``,`suiIconType`,`download`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),Hh$1(2,`i`,2),Fu$1(),rs$1(3,`button`,1),Hh$1(4,`i`,3),Fu$1(),rs$1(5,`button`,1),Hh$1(6,`i`,4),Fu$1(),rs$1(7,`button`,1),Hh$1(8,`i`,5),Fu$1()())},dependencies:[we,Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();var j0=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons-btn-group-sizes-or-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-buttons`,``,`suiSize`,`large`],[`sui-button`,``],[1,`or`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`button`,1),RC$1(2,` One `),Fu$1(),Hh$1(3,`div`,2),rs$1(4,`button`,1),RC$1(5,` Two `),Fu$1()())},dependencies:[Ii$1,Di$2],encapsulation:2,changeDetection:1})}}return n})();function iC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-standard-example`)}function nC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-focusable-example`)}function aC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-emphasis-example`)}function lC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-secondary-emphasis-example`)}function oC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-animated-example`)}function sC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-labeled-example`)}function dC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-colour-labeled-example`)}function mC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-icon-example`)}function rC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-labeled-icon-example`)}function uC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-basic-example`)}function pC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-basic-emphasis-example`)}function cC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-basic-colours-example`)}function vC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-inverted-example`)}function SC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-inverted-basic-example`)}function gC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-example`)}function xC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-icon-example`)}function hC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-conditionals-example`)}function fC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-conditionals-localized-example`)}function EC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-active-example`)}function CC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-disabled-example`)}function bC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-loading-example`)}function yC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-social-example`)}function DC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-size-example`)}function IC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-floated-example`)}function _C(n,p){n&1&&Hh$1(0,`doc-buttons-btn-coloured-example`)}function LC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-compact-example`)}function TC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-toggle-example`)}function wC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-positive-example`)}function MC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-negative-example`)}function AC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-fluid-example`)}function BC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-circular-example`)}function PC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-circular-icons-example`)}function FC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-vertical-example`)}function zC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-vertical-buttons-example`)}function HC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-horizontal-example`)}function kC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-vertical-example`)}function RC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-icons-example`)}function GC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-labeled-icons-example`)}function qC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-mixed-example`)}function jC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-equal-width-example`)}function VC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-coloured-example`)}function OC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-basic-example`)}function NC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-basic-coloured-example`)}function UC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-btn-group-sizes-example`)}function WC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-sizes-icon-example`)}function QC(n,p){n&1&&Hh$1(0,`doc-buttons-btn-group-sizes-or-example`)}function YC(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Button`),Fu$1(),rs$1(6,`p`),RC$1(7,`A standard button`),Fu$1(),Lh(8,iC,1,0,`ng-template`,5),Fu$1(),rs$1(9,`div`,6),RC$1(10,` Although any tag can be used for a button, it will only be `),rs$1(11,`a`,7),RC$1(12,` keyboard focusable`),Fu$1(),RC$1(13,` if you use a `),rs$1(14,`code`),RC$1(15,`<button>`),Fu$1(),RC$1(16,` tag or you add the property `),rs$1(17,`code`),RC$1(18,`tabindex="0"`),Fu$1(),RC$1(19,`. Keyboard accessible buttons will preserve focus styles after click, which may be visually jarring. `),Fu$1(),rs$1(20,`doc-code-sample`,3),Lh(21,nC,1,0,`ng-template`,5),Fu$1(),rs$1(22,`doc-code-sample`,3)(23,`h3`,4),RC$1(24,`Emphasis`),Fu$1(),rs$1(25,`p`),RC$1(26,`A button can be formatted to show different levels of emphasis`),Fu$1(),Lh(27,aC,1,0,`ng-template`,5),Fu$1(),rs$1(28,`doc-code-sample`,3),Lh(29,lC,1,0,`ng-template`,5),Fu$1(),rs$1(30,`doc-code-sample`,3)(31,`h3`,4),RC$1(32,`Animated`),Fu$1(),rs$1(33,`p`),RC$1(34,`A button can animate to show hidden content`),Fu$1(),rs$1(35,`div`,8),RC$1(36,` The button will be automatically sized according to the visible content size. Make sure there is enough room for the hidden content to show `),Fu$1(),Lh(37,oC,1,0,`ng-template`,5),Fu$1(),rs$1(38,`doc-code-sample`,3)(39,`h3`,4),RC$1(40,`Labeled`),Fu$1(),rs$1(41,`p`),RC$1(42,`A button can appear alongside a label`),Fu$1(),Lh(43,sC,1,0,`ng-template`,5),Fu$1(),rs$1(44,`doc-code-sample`,3),Lh(45,dC,1,0,`ng-template`,5),Fu$1(),rs$1(46,`doc-code-sample`,3)(47,`h3`,4),RC$1(48,`Icon`),Fu$1(),rs$1(49,`p`),RC$1(50,`A button can have only an icon`),Fu$1(),Lh(51,mC,1,0,`ng-template`,5),Fu$1(),rs$1(52,`doc-code-sample`,3)(53,`h3`,4),RC$1(54,`Labeled Icon`),Fu$1(),rs$1(55,`p`),RC$1(56,`A button can use an icon as a label`),Fu$1(),Lh(57,rC,1,0,`ng-template`,5),Fu$1(),rs$1(58,`doc-code-sample`,3)(59,`h3`,4),RC$1(60,`Basic`),Fu$1(),rs$1(61,`p`),RC$1(62,`A basic button is less pronounced`),Fu$1(),Lh(63,uC,1,0,`ng-template`,5),Fu$1(),rs$1(64,`doc-code-sample`,3),Lh(65,pC,1,0,`ng-template`,5),Fu$1(),rs$1(66,`doc-code-sample`,3),Lh(67,cC,1,0,`ng-template`,5),Fu$1(),rs$1(68,`doc-code-sample`,3)(69,`h3`,4),RC$1(70,`Inverted`),Fu$1(),rs$1(71,`p`),RC$1(72,` A button can be formatted to appear on dark backgrounds `),Fu$1(),Lh(73,vC,1,0,`ng-template`,5),Fu$1(),rs$1(74,`doc-code-sample`,3),Lh(75,SC,1,0,`ng-template`,5),Fu$1(),rs$1(76,`h2`,2),RC$1(77,`Groups`),Fu$1(),rs$1(78,`doc-code-sample`,3)(79,`h3`,4),RC$1(80,`Buttons`),Fu$1(),rs$1(81,`p`),RC$1(82,`Buttons can exist together as a group`),Fu$1(),Lh(83,gC,1,0,`ng-template`,5),Fu$1(),rs$1(84,`doc-code-sample`,3)(85,`h3`,4),RC$1(86,`Icon Buttons`),Fu$1(),rs$1(87,`p`),RC$1(88,`Button groups can show groups of icons`),Fu$1(),Lh(89,xC,1,0,`ng-template`,5),Fu$1(),rs$1(90,`h2`,2),RC$1(91,`Content`),Fu$1(),rs$1(92,`doc-code-sample`,3)(93,`h3`,4),RC$1(94,`Conditionals`),Fu$1(),rs$1(95,`p`),RC$1(96,`Button groups can contain conditionals`),Fu$1(),Lh(97,hC,1,0,`ng-template`,5),Fu$1(),rs$1(98,`doc-code-sample`,3),Lh(99,fC,1,0,`ng-template`,5),Fu$1(),rs$1(100,`h2`,2),RC$1(101,`States`),Fu$1(),rs$1(102,`doc-code-sample`,3)(103,`h3`,4),RC$1(104,`Active`),Fu$1(),rs$1(105,`p`),RC$1(106,`A button can show it is currently the active user selection`),Fu$1(),Lh(107,EC,1,0,`ng-template`,5),Fu$1(),rs$1(108,`doc-code-sample`,3)(109,`h3`,4),RC$1(110,`Disabled`),Fu$1(),rs$1(111,`p`),RC$1(112,`A button can show it is currently unable to be interacted with`),Fu$1(),Lh(113,CC,1,0,`ng-template`,5),Fu$1(),rs$1(114,`doc-code-sample`,3)(115,`h3`,4),RC$1(116,`Loading`),Fu$1(),rs$1(117,`p`),RC$1(118,`A button can show a loading indicator`),Fu$1(),Lh(119,bC,1,0,`ng-template`,5),Fu$1(),rs$1(120,`h2`,2),RC$1(121,`Variations`),Fu$1(),rs$1(122,`doc-code-sample`,3)(123,`h3`,4),RC$1(124,`Social`),Fu$1(),rs$1(125,`p`),RC$1(126,` A button can be formatted to link to a social website `),Fu$1(),Lh(127,yC,1,0,`ng-template`,5),Fu$1(),rs$1(128,`doc-code-sample`,3)(129,`h3`,4),RC$1(130,`Size`),Fu$1(),rs$1(131,`p`),RC$1(132,` A button can have different sizes `),Fu$1(),Lh(133,DC,1,0,`ng-template`,5),Fu$1(),rs$1(134,`doc-code-sample`,3)(135,`h3`,4),RC$1(136,`Floated`),Fu$1(),rs$1(137,`p`),RC$1(138,` A button can be aligned to the left or right of its container `),Fu$1(),Lh(139,IC,1,0,`ng-template`,5),Fu$1(),rs$1(140,`doc-code-sample`,3)(141,`h3`,4),RC$1(142,`Coloured`),Fu$1(),rs$1(143,`p`),RC$1(144,` A button can have different colours `),Fu$1(),Lh(145,_C,1,0,`ng-template`,5),Fu$1(),rs$1(146,`doc-code-sample`,3)(147,`h3`,4),RC$1(148,`Compact`),Fu$1(),rs$1(149,`p`),RC$1(150,` A button can reduce its padding to fit into tighter spaces `),Fu$1(),Lh(151,LC,1,0,`ng-template`,5),Fu$1(),rs$1(152,`doc-code-sample`,3)(153,`h3`,4),RC$1(154,`Toggle`),Fu$1(),rs$1(155,`p`),RC$1(156,` A button can be formatted to toggle on and off `),Fu$1(),Lh(157,TC,1,0,`ng-template`,5),Fu$1(),rs$1(158,`doc-code-sample`,3)(159,`h3`,4),RC$1(160,`Positive`),Fu$1(),rs$1(161,`p`),RC$1(162,` A button can hint towards a positive consequence `),Fu$1(),Lh(163,wC,1,0,`ng-template`,5),Fu$1(),rs$1(164,`doc-code-sample`,3)(165,`h3`,4),RC$1(166,`Negative`),Fu$1(),rs$1(167,`p`),RC$1(168,` A button can hint towards a negative consequence `),Fu$1(),Lh(169,MC,1,0,`ng-template`,5),Fu$1(),rs$1(170,`doc-code-sample`,3)(171,`h3`,4),RC$1(172,`Fluid`),Fu$1(),rs$1(173,`p`),RC$1(174,` A button can take the width of its container `),Fu$1(),Lh(175,AC,1,0,`ng-template`,5),Fu$1(),rs$1(176,`doc-code-sample`,3)(177,`h3`,4),RC$1(178,`Circular`),Fu$1(),rs$1(179,`p`),RC$1(180,` A button can be circular `),Fu$1(),Lh(181,BC,1,0,`ng-template`,5),Fu$1(),rs$1(182,`doc-code-sample`,3),Lh(183,PC,1,0,`ng-template`,5),Fu$1(),rs$1(184,`doc-code-sample`,3)(185,`h3`,4),RC$1(186,`Vertically Attached`),Fu$1(),rs$1(187,`p`),RC$1(188,` A button can be attached to the top or bottom of other content `),Fu$1(),Lh(189,FC,1,0,`ng-template`,5),Fu$1(),rs$1(190,`doc-code-sample`,3),Lh(191,zC,1,0,`ng-template`,5),Fu$1(),rs$1(192,`doc-code-sample`,3)(193,`h3`,4),RC$1(194,`Horizontally Attached`),Fu$1(),rs$1(195,`p`),RC$1(196,` A button can be attached to the left or right of other content `),Fu$1(),Lh(197,HC,1,0,`ng-template`,5),Fu$1(),rs$1(198,`h2`,2),RC$1(199,`Group Variations`),Fu$1(),rs$1(200,`doc-code-sample`,3)(201,`h3`,4),RC$1(202,`Vertical Buttons`),Fu$1(),rs$1(203,`p`),RC$1(204,` Groups can be formatted to appear vertically `),Fu$1(),Lh(205,kC,1,0,`ng-template`,5),Fu$1(),rs$1(206,`doc-code-sample`,3)(207,`h3`,4),RC$1(208,`Icon Buttons`),Fu$1(),rs$1(209,`p`),RC$1(210,` Groups can be formatted as icons `),Fu$1(),Lh(211,RC,1,0,`ng-template`,5),Fu$1(),rs$1(212,`doc-code-sample`,3)(213,`h3`,4),RC$1(214,`Labeled Icon Buttons`),Fu$1(),rs$1(215,`p`),RC$1(216,` Groups can be formatted as labeled icons `),Fu$1(),Lh(217,GC,1,0,`ng-template`,5),Fu$1(),rs$1(218,`doc-code-sample`,3)(219,`h3`,4),RC$1(220,`Mixed Group`),Fu$1(),rs$1(221,`p`),RC$1(222,` Groups can be formatted to use multiple button types together `),Fu$1(),Lh(223,qC,1,0,`ng-template`,5),Fu$1(),rs$1(224,`doc-code-sample`,3)(225,`h3`,4),RC$1(226,`Equal Width`),Fu$1(),rs$1(227,`p`),RC$1(228,` Groups can have their widths divided evenly `),Fu$1(),Lh(229,jC,1,0,`ng-template`,5),Fu$1(),rs$1(230,`doc-code-sample`,3)(231,`h3`,4),RC$1(232,`Coloured Buttons`),Fu$1(),rs$1(233,`p`),RC$1(234,` Groups can have a shared colour `),Fu$1(),Lh(235,VC,1,0,`ng-template`,5),Fu$1(),rs$1(236,`doc-code-sample`,3)(237,`h3`,4),RC$1(238,`Basic Buttons`),Fu$1(),rs$1(239,`p`),RC$1(240,` A button group can be less pronounced `),Fu$1(),Lh(241,OC,1,0,`ng-template`,5),Fu$1(),rs$1(242,`doc-code-sample`,3),Lh(243,NC,1,0,`ng-template`,5),Fu$1(),rs$1(244,`doc-code-sample`,3)(245,`h3`,4),RC$1(246,`Group Sizes`),Fu$1(),rs$1(247,`p`),RC$1(248,` Groups can have a shared size `),Fu$1(),Lh(249,UC,1,0,`ng-template`,5),Fu$1(),rs$1(250,`doc-code-sample`,3),Lh(251,WC,1,0,`ng-template`,5),Fu$1(),rs$1(252,`doc-code-sample`,3),Lh(253,QC,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetBtn),HD(17),Bh(`templateCode`,o.snippetBtnFocusable),HD(2),Bh(`templateCode`,o.snippetBtnEmphasis),HD(6),Bh(`templateCode`,o.snippetBtnSecondaryEmphasis),HD(2),Bh(`templateCode`,o.snippetBtnAnimated),HD(8),Bh(`templateCode`,o.snippetBtnLabeled),HD(6),Bh(`templateCode`,o.snippetBtnColourLabeled),HD(2),Bh(`templateCode`,o.snippetBtnIcon),HD(6),Bh(`templateCode`,o.snippetBtnLabeledIcon),HD(6),Bh(`templateCode`,o.snippetBtnBasic),HD(6),Bh(`templateCode`,o.snippetBtnBasicEmphasis),HD(2),Bh(`templateCode`,o.snippetBtnBasicColours),HD(2),Bh(`templateCode`,o.snippetBtnInverted),HD(6),Bh(`templateCode`,o.snippetBtnInvertedBasic),HD(4),Bh(`templateCode`,o.snippetBtnGroup),HD(6),Bh(`templateCode`,o.snippetBtnGroupIcon),HD(8),Bh(`templateCode`,o.snippetBtnGroupConditional),HD(6),Bh(`templateCode`,o.snippetBtnGroupConditionalLocalized),HD(4),Bh(`templateCode`,o.snippetBtnActive),HD(6),Bh(`templateCode`,o.snippetBtnDisabled),HD(6),Bh(`templateCode`,o.snippetBtnLoading),HD(8),Bh(`templateCode`,o.snippetBtnSocial),HD(6),Bh(`templateCode`,o.snippetBtnSize),HD(6),Bh(`templateCode`,o.snippetBtnFloated),HD(6),Bh(`templateCode`,o.snippetBtnColours),HD(6),Bh(`templateCode`,o.snippetBtnCompact),HD(6),Bh(`templateCode`,o.snippetBtnToggle),HD(6),Bh(`templateCode`,o.snippetBtnPositive),HD(6),Bh(`templateCode`,o.snippetBtnNegative),HD(6),Bh(`templateCode`,o.snippetBtnFluid),HD(6),Bh(`templateCode`,o.snippetBtnCircular),HD(6),Bh(`templateCode`,o.snippetBtnCircularIcons),HD(2),Bh(`templateCode`,o.snippetBtnVertical),HD(6),Bh(`templateCode`,o.snippetBtnVerticalButtons),HD(2),Bh(`templateCode`,o.snippetBtnHorizontal),HD(8),Bh(`templateCode`,o.snippetBtnGroupVertical),HD(6),Bh(`templateCode`,o.snippetBtnGroupIcons),HD(6),Bh(`templateCode`,o.snippetBtnGroupLabeledIcons),HD(6),Bh(`templateCode`,o.snippetBtnGroupMixed),HD(6),Bh(`templateCode`,o.snippetBtnGroupEqualWidth),HD(6),Bh(`templateCode`,o.snippetBtnGroupColoured),HD(6),Bh(`templateCode`,o.snippetBtnGroupBasic),HD(6),Bh(`templateCode`,o.snippetBtnGroupBasicColoured),HD(2),Bh(`templateCode`,o.snippetBtnGroupSizes),HD(6),Bh(`templateCode`,o.snippetBtnGroupSizesIcons),HD(2),Bh(`templateCode`,o.snippetBtnGroupSizesOr)}}function JC(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-button`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,9)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiEmphasis`),Fu$1(),rs$1(20,`td`),RC$1(21,`Determines what sort of emphasis is applied to the button. Allowed values could be `),rs$1(22,`span`,10),RC$1(23,`'primary'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,10),RC$1(26,`'secondary'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,10),RC$1(29,`'positive'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,10),RC$1(32,`'negative'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,10),RC$1(35,`null`),Fu$1()(),rs$1(36,`td`)(37,`div`,11),RC$1(38,` string `),Fu$1()(),rs$1(39,`td`)(40,`div`,12),RC$1(41,` null `),Fu$1()()(),rs$1(42,`tr`)(43,`td`),RC$1(44,`suiAnimated`),Fu$1(),rs$1(45,`td`),RC$1(46,` Set the button animation. Allowed values could be `),rs$1(47,`span`,10),RC$1(48,`'animated'`),Fu$1(),RC$1(49,` | `),rs$1(50,`span`,10),RC$1(51,`'animated fade'`),Fu$1(),RC$1(52,` | `),rs$1(53,`span`,10),RC$1(54,`'vertical animated'`),Fu$1(),RC$1(55,` | `),rs$1(56,`span`,10),RC$1(57,`null`),Fu$1()(),rs$1(58,`td`)(59,`div`,11),RC$1(60,` string `),Fu$1()(),rs$1(61,`td`)(62,`div`,12),RC$1(63,` null `),Fu$1()()(),rs$1(64,`tr`)(65,`td`),RC$1(66,`suiSize`),Fu$1(),rs$1(67,`td`),RC$1(68,`Set the button size. Allowed values could be `),rs$1(69,`span`,10),RC$1(70,`'mini'`),Fu$1(),RC$1(71,` | `),rs$1(72,`span`,10),RC$1(73,`'tiny'`),Fu$1(),RC$1(74,` | `),rs$1(75,`span`,10),RC$1(76,`'small'`),Fu$1(),RC$1(77,` | `),rs$1(78,`span`,10),RC$1(79,`'medium'`),Fu$1(),RC$1(80,` | `),rs$1(81,`span`,10),RC$1(82,`'big'`),Fu$1(),RC$1(83,` | `),rs$1(84,`span`,10),RC$1(85,`'huge'`),Fu$1(),RC$1(86,` | `),rs$1(87,`span`,10),RC$1(88,`'massive'`),Fu$1(),RC$1(89,` | `),rs$1(90,`span`,10),RC$1(91,`null`),Fu$1()(),rs$1(92,`td`)(93,`div`,11),RC$1(94,` string `),Fu$1()(),rs$1(95,`td`)(96,`div`,12),RC$1(97,` null `),Fu$1()()(),rs$1(98,`tr`)(99,`td`),RC$1(100,`suiLabeled`),Fu$1(),rs$1(101,`td`),RC$1(102,`Set the button label position. Allowed values could be `),rs$1(103,`span`,10),RC$1(104,`'labeled'`),Fu$1(),RC$1(105,` | `),rs$1(106,`span`,10),RC$1(107,`'left labeled'`),Fu$1(),RC$1(108,` | `),rs$1(109,`span`,10),RC$1(110,`'right labeled'`),Fu$1(),RC$1(111,` | `),rs$1(112,`span`,10),RC$1(113,`null`),Fu$1()(),rs$1(114,`td`)(115,`div`,11),RC$1(116,` string `),Fu$1()(),rs$1(117,`td`)(118,`div`,12),RC$1(119,` null `),Fu$1()()(),rs$1(120,`tr`)(121,`td`),RC$1(122,`suiColour`),Fu$1(),rs$1(123,`td`),RC$1(124,`Set the button colour. Allowed values could be `),rs$1(125,`span`,10),RC$1(126,`'red'`),Fu$1(),RC$1(127,` | `),rs$1(128,`span`,10),RC$1(129,`'orange'`),Fu$1(),RC$1(130,` | `),rs$1(131,`span`,10),RC$1(132,`'yellow'`),Fu$1(),RC$1(133,` | `),rs$1(134,`span`,10),RC$1(135,`'olive'`),Fu$1(),RC$1(136,` | `),rs$1(137,`span`,10),RC$1(138,`'green'`),Fu$1(),RC$1(139,` | `),rs$1(140,`span`,10),RC$1(141,`'teal'`),Fu$1(),RC$1(142,` | `),rs$1(143,`span`,10),RC$1(144,`'blue'`),Fu$1(),RC$1(145,` | `),rs$1(146,`span`,10),RC$1(147,`'violet'`),Fu$1(),RC$1(148,` | `),rs$1(149,`span`,10),RC$1(150,`'purple'`),Fu$1(),RC$1(151,` | `),rs$1(152,`span`,10),RC$1(153,`'pink'`),Fu$1(),RC$1(154,` | `),rs$1(155,`span`,10),RC$1(156,`'brown'`),Fu$1(),RC$1(157,` | `),rs$1(158,`span`,10),RC$1(159,`'grey'`),Fu$1(),RC$1(160,` | `),rs$1(161,`span`,10),RC$1(162,`'black'`),Fu$1(),RC$1(163,` | `),rs$1(164,`span`,10),RC$1(165,`null`),Fu$1()(),rs$1(166,`td`)(167,`div`,11),RC$1(168,` string `),Fu$1()(),rs$1(169,`td`)(170,`div`,12),RC$1(171,` null `),Fu$1()()(),rs$1(172,`tr`)(173,`td`),RC$1(174,`suiSocial`),Fu$1(),rs$1(175,`td`),RC$1(176,`Set the button social style. Allowed values could be `),rs$1(177,`span`,10),RC$1(178,`'facebook'`),Fu$1(),RC$1(179,` | `),rs$1(180,`span`,10),RC$1(181,`'twitter'`),Fu$1(),RC$1(182,` | `),rs$1(183,`span`,10),RC$1(184,`'google'`),Fu$1(),RC$1(185,` | `),rs$1(186,`span`,10),RC$1(187,`'plus'`),Fu$1(),RC$1(188,` | `),rs$1(189,`span`,10),RC$1(190,`'vk'`),Fu$1(),RC$1(191,` | `),rs$1(192,`span`,10),RC$1(193,`'linkedin'`),Fu$1(),RC$1(194,` | `),rs$1(195,`span`,10),RC$1(196,`'instagram'`),Fu$1(),RC$1(197,` | `),rs$1(198,`span`,10),RC$1(199,`'youtube'`),Fu$1(),RC$1(200,` | `),rs$1(201,`span`,10),RC$1(202,`null`),Fu$1()(),rs$1(203,`td`)(204,`div`,11),RC$1(205,` string `),Fu$1()(),rs$1(206,`td`)(207,`div`,12),RC$1(208,` null `),Fu$1()()(),rs$1(209,`tr`)(210,`td`),RC$1(211,`suiFloated`),Fu$1(),rs$1(212,`td`),RC$1(213,`Set the button float position. Allowed values could be `),rs$1(214,`span`,10),RC$1(215,`'right floated'`),Fu$1(),RC$1(216,` | `),rs$1(217,`span`,10),RC$1(218,`'left floated'`),Fu$1(),RC$1(219,` | `),rs$1(220,`span`,10),RC$1(221,`null`),Fu$1()(),rs$1(222,`td`)(223,`div`,11),RC$1(224,` string `),Fu$1()(),rs$1(225,`td`)(226,`div`,12),RC$1(227,` null `),Fu$1()()(),rs$1(228,`tr`)(229,`td`),RC$1(230,`suiAttached`),Fu$1(),rs$1(231,`td`),RC$1(232,`Set the button attachment. Allowed values could be `),rs$1(233,`span`,10),RC$1(234,`'top attached'`),Fu$1(),RC$1(235,` | `),rs$1(236,`span`,10),RC$1(237,`'bottom attached'`),Fu$1(),RC$1(238,` | `),rs$1(239,`span`,10),RC$1(240,`'right attached'`),Fu$1(),RC$1(241,` | `),rs$1(242,`span`,10),RC$1(243,`null`),Fu$1()(),rs$1(244,`td`)(245,`div`,11),RC$1(246,` string `),Fu$1()(),rs$1(247,`td`)(248,`div`,12),RC$1(249,` null `),Fu$1()()(),rs$1(250,`tr`)(251,`td`),RC$1(252,`suiIcon`),Fu$1(),rs$1(253,`td`),RC$1(254,`Apply icon style to button`),Fu$1(),rs$1(255,`td`)(256,`div`,11),RC$1(257,` boolean `),Fu$1()(),rs$1(258,`td`)(259,`div`,12),RC$1(260,` false `),Fu$1()()(),rs$1(261,`tr`)(262,`td`),RC$1(263,`suiBasic`),Fu$1(),rs$1(264,`td`),RC$1(265,`Apply basic style to button`),Fu$1(),rs$1(266,`td`)(267,`div`,11),RC$1(268,` boolean `),Fu$1()(),rs$1(269,`td`)(270,`div`,12),RC$1(271,` false `),Fu$1()()(),rs$1(272,`tr`)(273,`td`),RC$1(274,`suiInverted`),Fu$1(),rs$1(275,`td`),RC$1(276,`Apply inverted style to button`),Fu$1(),rs$1(277,`td`)(278,`div`,11),RC$1(279,` boolean `),Fu$1()(),rs$1(280,`td`)(281,`div`,12),RC$1(282,` false `),Fu$1()()(),rs$1(283,`tr`)(284,`td`),RC$1(285,`suiCompact`),Fu$1(),rs$1(286,`td`),RC$1(287,`Apply compact style to button`),Fu$1(),rs$1(288,`td`)(289,`div`,11),RC$1(290,` boolean `),Fu$1()(),rs$1(291,`td`)(292,`div`,12),RC$1(293,` false `),Fu$1()()(),rs$1(294,`tr`)(295,`td`),RC$1(296,`suiToggle`),Fu$1(),rs$1(297,`td`),RC$1(298,`Apply toggle style to button`),Fu$1(),rs$1(299,`td`)(300,`div`,11),RC$1(301,` boolean `),Fu$1()(),rs$1(302,`td`)(303,`div`,12),RC$1(304,` false `),Fu$1()()(),rs$1(305,`tr`)(306,`td`),RC$1(307,`suiFluid`),Fu$1(),rs$1(308,`td`),RC$1(309,`Apply fluid style to button. This means the button will fill the available container width`),Fu$1(),rs$1(310,`td`)(311,`div`,11),RC$1(312,` boolean `),Fu$1()(),rs$1(313,`td`)(314,`div`,12),RC$1(315,` false `),Fu$1()()(),rs$1(316,`tr`)(317,`td`),RC$1(318,`suiCircular`),Fu$1(),rs$1(319,`td`),RC$1(320,`Apply circular style to button`),Fu$1(),rs$1(321,`td`)(322,`div`,11),RC$1(323,` boolean `),Fu$1()(),rs$1(324,`td`)(325,`div`,12),RC$1(326,` false `),Fu$1()()(),rs$1(327,`tr`)(328,`td`),RC$1(329,`suiActive`),Fu$1(),rs$1(330,`td`),RC$1(331,`Apply active style to button`),Fu$1(),rs$1(332,`td`)(333,`div`,11),RC$1(334,` boolean `),Fu$1()(),rs$1(335,`td`)(336,`div`,12),RC$1(337,` false `),Fu$1()()(),rs$1(338,`tr`)(339,`td`),RC$1(340,`disabled`),Fu$1(),rs$1(341,`td`),RC$1(342,`Apply disabled style to button`),Fu$1(),rs$1(343,`td`)(344,`div`,11),RC$1(345,` boolean `),Fu$1()(),rs$1(346,`td`)(347,`div`,12),RC$1(348,` false `),Fu$1()()(),rs$1(349,`tr`)(350,`td`),RC$1(351,`suiLoading`),Fu$1(),rs$1(352,`td`),RC$1(353,`Apply loading style to button`),Fu$1(),rs$1(354,`td`)(355,`div`,11),RC$1(356,` boolean `),Fu$1()(),rs$1(357,`td`)(358,`div`,12),RC$1(359,` false `),Fu$1()()()()(),rs$1(360,`h2`,2),RC$1(361,`sui-buttons`),Fu$1(),rs$1(362,`h4`,4),RC$1(363,`Properties`),Fu$1(),rs$1(364,`table`,9)(365,`thead`)(366,`tr`)(367,`th`),RC$1(368,`Property`),Fu$1(),rs$1(369,`th`),RC$1(370,`Description`),Fu$1(),rs$1(371,`th`),RC$1(372,`Type`),Fu$1(),rs$1(373,`th`),RC$1(374,`Default`),Fu$1()()(),rs$1(375,`tbody`)(376,`tr`)(377,`td`),RC$1(378,`suiAttached`),Fu$1(),rs$1(379,`td`),RC$1(380,`Set the button attachment. Allowed values could be `),rs$1(381,`span`,10),RC$1(382,`'top attached'`),Fu$1(),RC$1(383,` | `),rs$1(384,`span`,10),RC$1(385,`'bottom attached'`),Fu$1(),RC$1(386,` | `),rs$1(387,`span`,10),RC$1(388,`null`),Fu$1()(),rs$1(389,`td`)(390,`div`,11),RC$1(391,` string `),Fu$1()(),rs$1(392,`td`)(393,`div`,12),RC$1(394,` null `),Fu$1()()(),rs$1(395,`tr`)(396,`td`),RC$1(397,`suiIcon`),Fu$1(),rs$1(398,`td`),RC$1(399,`Set the type of icons the button group supports. Allowed values could be `),rs$1(400,`span`,10),RC$1(401,`'icon'`),Fu$1(),RC$1(402,` | `),rs$1(403,`span`,10),RC$1(404,`'labeled icon'`),Fu$1(),RC$1(405,` | `),rs$1(406,`span`,10),RC$1(407,`null`),Fu$1()(),rs$1(408,`td`)(409,`div`,11),RC$1(410,` string `),Fu$1()(),rs$1(411,`td`)(412,`div`,12),RC$1(413,` null `),Fu$1()()(),rs$1(414,`tr`)(415,`td`),RC$1(416,`suiColour`),Fu$1(),rs$1(417,`td`),RC$1(418,`Set the button colour. Allowed values could be `),rs$1(419,`span`,10),RC$1(420,`'red'`),Fu$1(),RC$1(421,` | `),rs$1(422,`span`,10),RC$1(423,`'orange'`),Fu$1(),RC$1(424,` | `),rs$1(425,`span`,10),RC$1(426,`'yellow'`),Fu$1(),RC$1(427,` | `),rs$1(428,`span`,10),RC$1(429,`'olive'`),Fu$1(),RC$1(430,` | `),rs$1(431,`span`,10),RC$1(432,`'green'`),Fu$1(),RC$1(433,` | `),rs$1(434,`span`,10),RC$1(435,`'teal'`),Fu$1(),RC$1(436,` | `),rs$1(437,`span`,10),RC$1(438,`'blue'`),Fu$1(),RC$1(439,` | `),rs$1(440,`span`,10),RC$1(441,`'violet'`),Fu$1(),RC$1(442,` | `),rs$1(443,`span`,10),RC$1(444,`'purple'`),Fu$1(),RC$1(445,` | `),rs$1(446,`span`,10),RC$1(447,`'pink'`),Fu$1(),RC$1(448,` | `),rs$1(449,`span`,10),RC$1(450,`'brown'`),Fu$1(),RC$1(451,` | `),rs$1(452,`span`,10),RC$1(453,`'grey'`),Fu$1(),RC$1(454,` | `),rs$1(455,`span`,10),RC$1(456,`'black'`),Fu$1(),RC$1(457,` | `),rs$1(458,`span`,10),RC$1(459,`null`),Fu$1()(),rs$1(460,`td`)(461,`div`,11),RC$1(462,` string `),Fu$1()(),rs$1(463,`td`)(464,`div`,12),RC$1(465,` null `),Fu$1()()(),rs$1(466,`tr`)(467,`td`),RC$1(468,`suiSize`),Fu$1(),rs$1(469,`td`),RC$1(470,`Set the button size. Allowed values could be `),rs$1(471,`span`,10),RC$1(472,`'mini'`),Fu$1(),RC$1(473,` | `),rs$1(474,`span`,10),RC$1(475,`'tiny'`),Fu$1(),RC$1(476,` | `),rs$1(477,`span`,10),RC$1(478,`'small'`),Fu$1(),RC$1(479,` | `),rs$1(480,`span`,10),RC$1(481,`'medium'`),Fu$1(),RC$1(482,` | `),rs$1(483,`span`,10),RC$1(484,`'big'`),Fu$1(),RC$1(485,` | `),rs$1(486,`span`,10),RC$1(487,`'huge'`),Fu$1(),RC$1(488,` | `),rs$1(489,`span`,10),RC$1(490,`'massive'`),Fu$1(),RC$1(491,` | `),rs$1(492,`span`,10),RC$1(493,`null`),Fu$1()(),rs$1(494,`td`)(495,`div`,11),RC$1(496,` string `),Fu$1()(),rs$1(497,`td`)(498,`div`,12),RC$1(499,` null `),Fu$1()()(),rs$1(500,`tr`)(501,`td`),RC$1(502,`suiWidth`),Fu$1(),rs$1(503,`td`),RC$1(504,`Set the button width. Allowed values could be `),rs$1(505,`span`,10),RC$1(506,`'one'`),Fu$1(),RC$1(507,` | `),rs$1(508,`span`,10),RC$1(509,`'two'`),Fu$1(),RC$1(510,` | `),rs$1(511,`span`,10),RC$1(512,`'three'`),Fu$1(),RC$1(513,` | `),rs$1(514,`span`,10),RC$1(515,`'four'`),Fu$1(),RC$1(516,` | `),rs$1(517,`span`,10),RC$1(518,`'five'`),Fu$1(),RC$1(519,` | `),rs$1(520,`span`,10),RC$1(521,`'six'`),Fu$1(),RC$1(522,` | `),rs$1(523,`span`,10),RC$1(524,`'seven'`),Fu$1(),RC$1(525,` | `),rs$1(526,`span`,10),RC$1(527,`'eight'`),Fu$1(),RC$1(528,` | `),rs$1(529,`span`,10),RC$1(530,`'nine'`),Fu$1(),RC$1(531,` | `),rs$1(532,`span`,10),RC$1(533,`'ten'`),Fu$1(),RC$1(534,` | `),rs$1(535,`span`,10),RC$1(536,`'eleven'`),Fu$1(),RC$1(537,` | `),rs$1(538,`span`,10),RC$1(539,`'twelve'`),Fu$1(),RC$1(540,` | `),rs$1(541,`span`,10),RC$1(542,`'thirteen'`),Fu$1(),RC$1(543,` | `),rs$1(544,`span`,10),RC$1(545,`'fourteen'`),Fu$1(),RC$1(546,` | `),rs$1(547,`span`,10),RC$1(548,`'fifteen'`),Fu$1(),RC$1(549,` | `),rs$1(550,`span`,10),RC$1(551,`'sixteen'`),Fu$1(),RC$1(552,` | `),rs$1(553,`span`,10),RC$1(554,`null`),Fu$1()(),rs$1(555,`td`)(556,`div`,11),RC$1(557,` string `),Fu$1()(),rs$1(558,`td`)(559,`div`,12),RC$1(560,` null `),Fu$1()()(),rs$1(561,`tr`)(562,`td`),RC$1(563,`suiIcon`),Fu$1(),rs$1(564,`td`),RC$1(565,`Apply icon style to button`),Fu$1(),rs$1(566,`td`)(567,`div`,11),RC$1(568,` boolean `),Fu$1()(),rs$1(569,`td`)(570,`div`,12),RC$1(571,` false `),Fu$1()()(),rs$1(572,`tr`)(573,`td`),RC$1(574,`suiBasic`),Fu$1(),rs$1(575,`td`),RC$1(576,`Apply basic style to button`),Fu$1(),rs$1(577,`td`)(578,`div`,11),RC$1(579,` boolean `),Fu$1()(),rs$1(580,`td`)(581,`div`,12),RC$1(582,` false `),Fu$1()()(),rs$1(583,`tr`)(584,`td`),RC$1(585,`suiVertical`),Fu$1(),rs$1(586,`td`),RC$1(587,`Display buttons in a vertical orientation`),Fu$1(),rs$1(588,`td`)(589,`div`,11),RC$1(590,` boolean `),Fu$1()(),rs$1(591,`td`)(592,`div`,12),RC$1(593,` false `),Fu$1()()()()()())}var V0=(()=>{class n{constructor(o){this.snippetBtn=ar,this.snippetBtnFocusable=lr,this.snippetBtnEmphasis=or,this.snippetBtnSecondaryEmphasis=sr,this.snippetBtnAnimated=dr,this.snippetBtnLabeled=mr,this.snippetBtnColourLabeled=rr,this.snippetBtnIcon=ur,this.snippetBtnLabeledIcon=pr,this.snippetBtnBasic=cr,this.snippetBtnBasicEmphasis=vr,this.snippetBtnBasicColours=Sr,this.snippetBtnInverted=gr,this.snippetBtnInvertedBasic=xr,this.snippetBtnGroup=hr,this.snippetBtnGroupIcon=fr,this.snippetBtnGroupConditional=Er,this.snippetBtnGroupConditionalLocalized=Cr,this.snippetBtnActive=br,this.snippetBtnDisabled=yr,this.snippetBtnLoading=Dr,this.snippetBtnSocial=Ir,this.snippetBtnSize=_r,this.snippetBtnFloated=Lr,this.snippetBtnColours=Tr,this.snippetBtnCompact=wr,this.snippetBtnToggle=Mr,this.snippetBtnPositive=Ar,this.snippetBtnNegative=Br,this.snippetBtnFluid=Pr,this.snippetBtnCircular=Fr,this.snippetBtnCircularIcons=zr,this.snippetBtnVertical=Hr,this.snippetBtnVerticalButtons=kr,this.snippetBtnHorizontal=Rr,this.snippetBtnGroupVertical=Gr,this.snippetBtnGroupIcons=qr,this.snippetBtnGroupLabeledIcons=jr,this.snippetBtnGroupMixed=Vr,this.snippetBtnGroupEqualWidth=Or,this.snippetBtnGroupColoured=Nr,this.snippetBtnGroupBasic=Ur,this.snippetBtnGroupBasicColoured=Wr,this.snippetBtnGroupSizes=Qr,this.snippetBtnGroupSizesIcons=Yr,this.snippetBtnGroupSizesOr=Jr,o.setTitle(`Button | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-buttons`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Button`,`subHeader`,`A button indicates a possible user action`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``,`suiState`,`warning`],[`href`,`http://webaim.org/techniques/keyboard/tabindex`],[`sui-message`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,YC,254,46,`div`,1)(2,JC,594,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,Xr,Kr,$r,Zr,e0,t0,i0,n0,a0,l0,o0,s0,d0,m0,r0,u0,p0,c0,v0,S0,g0,x0,h0,f0,E0,C0,b0,y0,D0,I0,_0,L0,T0,w0,M0,A0,B0,P0,F0,z0,H0,k0,R0,G0,q0,j0],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var O0=`<div sui-segment>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var N0=`<div sui-segment
+     suiPlaceholder>
+  <div sui-header
+       suiIcon>
+    <i sui-icon
+       suiOutline
+       suiIconType="pdf file"></i>
+    No documents are listed for this customer.
+  </div>
+  <div sui-button
+       suiEmphasis="primary">
+    Add Document
+  </div>
+</div>
+`;var U0=`<div sui-segment
+     suiPlaceholder>
+  <div sui-header
+       suiIcon>
+    <i sui-icon
+       suiOutline
+       suiIconType="pdf file"></i>
+    No documents are listed for this customer.
+  </div>
+  <div suiSegmentInline>
+    <div sui-button
+         suiEmphasis="primary">
+      Clear Query
+    </div>
+    <div sui-button>
+      Add Document
+    </div>
+  </div>
+</div>
+`;var W0=`<div sui-segment
+     suiPlaceholder>
+  <div sui-grid
+       suiStackable
+       suiWidth="two"
+       suiAlignment="center aligned">
+    <div sui-divider suiDirection="vertical">Or</div>
+    <div suiGridRow
+         suiAlignment="center aligned">
+      <div suiGridColumn>
+        <div sui-header
+             suiIcon>
+          <i sui-icon
+             suiIconType="search"></i>
+          Find Country
+        </div>
+        <div suiFormField>
+          <sui-search
+              suiShowIcon
+              suiPlaceholder="Search countries..."></sui-search>
+        </div>
+      </div>
+      <div suiGridColumn>
+        <div sui-header
+             suiIcon>
+          <i sui-icon
+             suiIconType="world"></i>
+          Add New Country
+        </div>
+        <div sui-button>
+          Create
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var Q0=`<div sui-segment
+     suiRaised>
+  <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+    tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas
+    semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.</p>
+</div>
+`;var Y0=`<div sui-segment
+     suiStacked="stacked">
+  <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+    tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas
+    semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.</p>
+</div>
+`;var J0=`<div sui-segment
+     suiStacked="tall stacked">
+  <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+    tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas
+    semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.</p>
+</div>
+`;var X0=`<div sui-segment
+     suiPiled>
+  <h4 sui-header>A header</h4>
+  <p>Te eum doming eirmod, nominati pertinacia argumentum ad his. Ex eam alia facete scriptorem, est autem
+    aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque
+    electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.</p>
+  <p>Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo.
+    Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide
+    phaedrum, vim vivendum maiestatis in.</p>
+  <p>Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no
+    illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te
+    eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum
+    postulant per id.</p>
+</div>
+`;var K0=`<div sui-segment
+     suiVertical>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+<div sui-segment
+     suiVertical>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+<div sui-segment
+     suiVertical>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var $0=`<div sui-segments>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segment>
+    <p>Bottom</p>
+  </div>
+</div>
+`;var Z0=`<div sui-segments>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segment
+       suiColour="red">
+    <p>Middle</p>
+  </div>
+  <div sui-segment
+       suiColour="blue">
+    <p>Middle</p>
+  </div>
+  <div sui-segment
+       suiColour="green">
+    <p>Middle</p>
+  </div>
+  <div sui-segment
+       suiColour="yellow">
+    <p>Bottom</p>
+  </div>
+</div>
+`;var eu=`<div sui-segments>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segment
+       suiSecondary>
+    <p>Secondary Content</p>
+  </div>
+</div>
+`;var tu=`<div sui-segments>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segments>
+    <div sui-segment>
+      <p>Nested Top</p>
+    </div>
+    <div sui-segment>
+      <p>Nested Middle</p>
+    </div>
+    <div sui-segment>
+      <p>Nested Bottom</p>
+    </div>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segments
+       suiHorizontal>
+    <div sui-segment>
+      <p>Top</p>
+    </div>
+    <div sui-segment>
+      <p>Middle</p>
+    </div>
+    <div sui-segment>
+      <p>Bottom</p>
+    </div>
+  </div>
+  <div sui-segment>
+    <p>Bottom</p>
+  </div>
+</div>
+`;var iu=`<div sui-segments
+     suiHorizontal>
+  <div sui-segment>
+    <doc-wireframe type="short-paragraph"></doc-wireframe>
+  </div>
+  <div sui-segment>
+    <doc-wireframe type="short-paragraph"></doc-wireframe>
+  </div>
+  <div sui-segment>
+    <doc-wireframe type="short-paragraph"></doc-wireframe>
+  </div>
+</div>
+`;var nu=`<div sui-segments
+     suiRaised>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segment>
+    <p>Bottom</p>
+  </div>
+</div>
+`;var au=`<div sui-segments
+     suiStacked>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segment>
+    <p>Bottom</p>
+  </div>
+</div>
+`;var lu=`<div sui-segments
+     suiPiled>
+  <div sui-segment>
+    <p>Top</p>
+  </div>
+  <div sui-segment>
+    <p>Middle</p>
+  </div>
+  <div sui-segment>
+    <p>Bottom</p>
+  </div>
+</div>
+`;var ou=`<div sui-segment
+     disabled>
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var su=`<div sui-segment
+     suiLoading>
+  <doc-wireframe type="paragraph"></doc-wireframe>
+  <doc-wireframe type="paragraph"></doc-wireframe>
+</div>
+`;var du=`<div sui-segment
+     suiInverted>
+  <p>I'm here to tell you something, and you will probably read me first.</p>
+</div>
+`;var mu=`<div sui-segment
+     suiAttached="top attached">
+  <p>This segment is on top</p>
+</div>
+<div sui-segment
+     suiAttached="attached">
+  <p>This segment is attached on both sides</p>
+</div>
+<div sui-segment
+     suiAttached="bottom attached">
+  <p>This segment is on bottom</p>
+</div>
+`;var ru=`<h5 sui-header
+    suiAttached="top attached">
+  Dogs
+</h5>
+<div sui-segment
+     suiAttached="attached">
+  <p>Dogs are one type of animal</p>
+</div>
+<h5 sui-header
+    suiAttached="attached">
+  Cats
+</h5>
+<div sui-segment
+     suiAttached="attached">
+  <p>Cats are thought of as being related to dogs, but only humans think this.</p>
+</div>
+<h5 sui-header
+    suiAttached="attached">
+  Lions
+</h5>
+<div sui-segment
+     suiAttached="attached">
+  <p>Humans don't think of lions as being like cats, but they are.</p>
+</div>
+<div sui-message
+     suiState="warning"
+     suiAttached="bottom attached">
+  <i sui-icon
+     suiIconType="warning"></i>
+  You've reached the end of this content segment!
+</div>
+`;var uu=`<div sui-segment
+     suiPadding="padded">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var pu=`<div sui-segment
+     suiPadding="very padded">
+  <doc-wireframe type="short-paragraph"></doc-wireframe>
+</div>
+`;var cu=`<div sui-segment
+     suiCompact>
+  <p>Pellentesque habitant morbi</p>
+</div>
+`;var vu=`<div sui-segments
+     suiCompact>
+  <div sui-segment>
+    <p>Pellentesque habitant morbi</p>
+  </div>
+  <div sui-segment>
+    <p>Pellentesque habitant morbi</p>
+  </div>
+</div>
+`;var Su=`<div sui-segment suiColour="red">Red</div>
+<div sui-segment suiColour="orange">Orange</div>
+<div sui-segment suiColour="yellow">Yellow</div>
+<div sui-segment suiColour="olive">Olive</div>
+<div sui-segment suiColour="green">Green</div>
+<div sui-segment suiColour="teal">Teal</div>
+<div sui-segment suiColour="blue">Blue</div>
+<div sui-segment suiColour="violet">Violet</div>
+<div sui-segment suiColour="purple">Purple</div>
+<div sui-segment suiColour="pink">Pink</div>
+<div sui-segment suiColour="brown">Brown</div>
+<div sui-segment suiColour="grey">Grey</div>
+<div sui-segment suiColour="black">Black</div>
+`;var gu=`<div sui-segment suiInverted suiColour="red">Red</div>
+<div sui-segment suiInverted suiColour="orange">Orange</div>
+<div sui-segment suiInverted suiColour="yellow">Yellow</div>
+<div sui-segment suiInverted suiColour="olive">Olive</div>
+<div sui-segment suiInverted suiColour="green">Green</div>
+<div sui-segment suiInverted suiColour="teal">Teal</div>
+<div sui-segment suiInverted suiColour="blue">Blue</div>
+<div sui-segment suiInverted suiColour="violet">Violet</div>
+<div sui-segment suiInverted suiColour="purple">Purple</div>
+<div sui-segment suiInverted suiColour="pink">Pink</div>
+<div sui-segment suiInverted suiColour="brown">Brown</div>
+<div sui-segment suiInverted suiColour="grey">Grey</div>
+<div sui-segment suiInverted suiColour="black">Black</div>
+`;var xu=`<div sui-segment>
+  <p>I'm here to tell you something, and you will probably read me first.</p>
+</div>
+<div sui-segment
+     suiSecondary>
+  <p>I am pretty noticeable but you might check out other content before you look at me.</p>
+</div>
+<div sui-segment
+     suiTertiary>
+  <p>If you notice me you must be looking very hard.</p>
+</div>
+`;var hu=`<div sui-segment
+     suiInverted>
+  <p>I'm here to tell you something, and you will probably read me first.</p>
+</div>
+<div sui-segment
+     suiInverted
+     suiSecondary>
+  <p>I am pretty noticeable but you might check out other content before you look at me.</p>
+</div>
+<div sui-segment
+     suiInverted
+     suiTertiary>
+  <p>If you notice me you must be looking very hard.</p>
+</div>
+`;var fu=`<div sui-segment
+     suiInverted
+     suiColour="red">
+  <p>I'm here to tell you something, and you will probably read me first.</p>
+</div>
+<div sui-segment
+     suiInverted
+     suiSecondary
+     suiColour="red">
+  <p>I am pretty noticeable but you might check out other content before you look at me.</p>
+</div>
+<div sui-segment
+     suiInverted
+     suiTertiary
+     suiColour="red">
+  <p>If you notice me you must be looking very hard.</p>
+</div>
+`;var Eu=`<div sui-segment
+     suiCircular>
+  <h2 sui-header>
+    Buy Now
+    <div suiSubHeader>$10.99</div>
+  </h2>
+</div>
+<div sui-segment
+     suiCircular
+     suiInverted>
+  <h2 sui-header
+      suiInverted>
+    Buy Now
+    <div suiSubHeader>$10.99</div>
+  </h2>
+</div>
+`;var Cu=`<div sui-segment
+     suiClearing>
+  <div sui-button
+       suiFloated="right floated">Floated
+  </div>
+</div>
+`;var bu=`<div sui-segment
+     suiFloated="right floated">
+  <p>This segment will appear to the right
+  </p></div>
+<div sui-segment
+     suiFloated="left floated">
+  This segment will appear to the left
+</div>
+`;var yu=`<div sui-segment
+     suiTextAlignment="right aligned">
+  Right
+</div>
+<div sui-segment
+     suiTextAlignment="left aligned">
+  Left
+</div>
+<div sui-segment
+     suiTextAlignment="center aligned">
+  Center
+</div>
+`;var Du=`<div sui-segment
+     suiBasic>
+  <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+    tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas
+    semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.</p>
+</div>
+`;var Iu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-segment-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-segment`,``],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Fu$1())},dependencies:[Dr$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var _u=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-placeholder-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-segment`,``,`suiPlaceholder`,``],[`sui-header`,``,`suiIcon`,``],[`sui-icon`,``,`suiOutline`,``,`suiIconType`,`pdf file`],[`sui-button`,``,`suiEmphasis`,`primary`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),RC$1(3,` No documents are listed for this customer. `),Fu$1(),rs$1(4,`div`,3),RC$1(5,` Add Document `),Fu$1()())},dependencies:[we,Ii$1,Ys$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Lu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-placeholder-alt-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``,`suiPlaceholder`,``],[`sui-header`,``,`suiIcon`,``],[`sui-icon`,``,`suiOutline`,``,`suiIconType`,`pdf file`],[`suiSegmentInline`,``],[`sui-button`,``,`suiEmphasis`,`primary`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2),RC$1(3,` No documents are listed for this customer. `),Fu$1(),rs$1(4,`div`,3)(5,`div`,4),RC$1(6,` Clear Query `),Fu$1(),rs$1(7,`div`,5),RC$1(8,` Add Document `),Fu$1()()())},dependencies:[we,Ii$1,Ys$1,ze$1,nr$1],encapsulation:2,changeDetection:1})}}return n})();var Tu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-placeholder-alt-too-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-segment`,``,`suiPlaceholder`,``],[`sui-grid`,``,`suiStackable`,``,`suiWidth`,`two`,`suiAlignment`,`center aligned`],[`sui-divider`,``,`suiDirection`,`vertical`],[`suiGridRow`,``,`suiAlignment`,`center aligned`],[`suiGridColumn`,``],[`sui-header`,``,`suiIcon`,``],[`sui-icon`,``,`suiIconType`,`search`],[`suiFormField`,``],[`suiShowIcon`,``,`suiPlaceholder`,`Search countries...`],[`sui-icon`,``,`suiIconType`,`world`],[`sui-button`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),RC$1(3,`Or`),Fu$1(),rs$1(4,`div`,3)(5,`div`,4)(6,`div`,5),Hh$1(7,`i`,6),RC$1(8,` Find Country `),Fu$1(),rs$1(9,`div`,7),Hh$1(10,`sui-search`,8),Fu$1()(),rs$1(11,`div`,4)(12,`div`,5),Hh$1(13,`i`,9),RC$1(14,` Add New Country `),Fu$1(),rs$1(15,`div`,10),RC$1(16,` Create `),Fu$1()()()()())},dependencies:[we,mi$1,vi$1,zs$1,Ni$1,Ii$1,Ys$1,He,_i$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var wu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-raised-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiRaised`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Mu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-stacked-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiStacked`,`stacked`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Au=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-tall-stacked-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiStacked`,`tall stacked`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Bu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-piled-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``,`suiPiled`,``],[`sui-header`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h4`,1),RC$1(2,`A header`),Fu$1(),rs$1(3,`p`),RC$1(4,`Te eum doming eirmod, nominati pertinacia argumentum ad his. Ex eam alia facete scriptorem, est autem aliquip detraxit at. Usu ocurreret referrentur at, cu epicurei appellantur vix. Cum ea laoreet recteque electram, eos choro alterum definiebas in. Vim dolorum definiebas an. Mei ex natum rebum iisque.`),Fu$1(),rs$1(5,`p`),RC$1(6,`Audiam quaerendum eu sea, pro omittam definiebas ex. Te est latine definitiones. Quot wisi nulla ex duo. Vis sint solet expetenda ne, his te phaedrum referrentur consectetuer. Id vix fabulas oporteat, ei quo vide phaedrum, vim vivendum maiestatis in.`),Fu$1(),rs$1(7,`p`),RC$1(8,`Eu quo homero blandit intellegebat. Incorrupte consequuntur mei id. Mei ut facer dolores adolescens, no illum aperiri quo, usu odio brute at. Qui te porro electram, ea dico facete utroque quo. Populo quodsi te eam, wisi everti eos ex, eum elitr altera utamur at. Quodsi convenire mnesarchum eu per, quas minimum postulant per id.`),Fu$1()())},dependencies:[Ys$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Pu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-vertical-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-segment`,``,`suiVertical`,``],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Fu$1(),rs$1(2,`div`,0),Hh$1(3,`doc-wireframe`,1),Fu$1(),rs$1(4,`div`,0),Hh$1(5,`doc-wireframe`,1),Fu$1())},dependencies:[Dr$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Fu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-segments-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-segments`,``],[`sui-segment`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,1)(5,`p`),RC$1(6,`Middle`),Fu$1()(),rs$1(7,`div`,1)(8,`p`),RC$1(9,`Middle`),Fu$1()(),rs$1(10,`div`,1)(11,`p`),RC$1(12,`Middle`),Fu$1()(),rs$1(13,`div`,1)(14,`p`),RC$1(15,`Bottom`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var zu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-coloured-group-example`]],standalone:!1,decls:16,vars:0,consts:[[`sui-segments`,``],[`sui-segment`,``],[`sui-segment`,``,`suiColour`,`red`],[`sui-segment`,``,`suiColour`,`blue`],[`sui-segment`,``,`suiColour`,`green`],[`sui-segment`,``,`suiColour`,`yellow`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,2)(5,`p`),RC$1(6,`Middle`),Fu$1()(),rs$1(7,`div`,3)(8,`p`),RC$1(9,`Middle`),Fu$1()(),rs$1(10,`div`,4)(11,`p`),RC$1(12,`Middle`),Fu$1()(),rs$1(13,`div`,5)(14,`p`),RC$1(15,`Bottom`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var Hu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-secondary-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-segments`,``],[`sui-segment`,``],[`sui-segment`,``,`suiSecondary`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,2)(5,`p`),RC$1(6,`Secondary Content`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var ku=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-nested-example`]],standalone:!1,decls:30,vars:0,consts:[[`sui-segments`,``],[`sui-segment`,``],[`sui-segments`,``,`suiHorizontal`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,0)(5,`div`,1)(6,`p`),RC$1(7,`Nested Top`),Fu$1()(),rs$1(8,`div`,1)(9,`p`),RC$1(10,`Nested Middle`),Fu$1()(),rs$1(11,`div`,1)(12,`p`),RC$1(13,`Nested Bottom`),Fu$1()()(),rs$1(14,`div`,1)(15,`p`),RC$1(16,`Middle`),Fu$1()(),rs$1(17,`div`,2)(18,`div`,1)(19,`p`),RC$1(20,`Top`),Fu$1()(),rs$1(21,`div`,1)(22,`p`),RC$1(23,`Middle`),Fu$1()(),rs$1(24,`div`,1)(25,`p`),RC$1(26,`Bottom`),Fu$1()()(),rs$1(27,`div`,1)(28,`p`),RC$1(29,`Bottom`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var Ru=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-horizontal-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-segments`,``,`suiHorizontal`,``],[`sui-segment`,``],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`doc-wireframe`,2),Fu$1(),rs$1(3,`div`,1),Hh$1(4,`doc-wireframe`,2),Fu$1(),rs$1(5,`div`,1),Hh$1(6,`doc-wireframe`,2),Fu$1()())},dependencies:[Dr$1,ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var Gu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-raised-group-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-segments`,``,`suiRaised`,``],[`sui-segment`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,1)(5,`p`),RC$1(6,`Middle`),Fu$1()(),rs$1(7,`div`,1)(8,`p`),RC$1(9,`Bottom`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var qu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-stacked-group-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-segments`,``,`suiStacked`,``],[`sui-segment`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,1)(5,`p`),RC$1(6,`Middle`),Fu$1()(),rs$1(7,`div`,1)(8,`p`),RC$1(9,`Bottom`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var ju=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-piled-group-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-segments`,``,`suiPiled`,``],[`sui-segment`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Top`),Fu$1()(),rs$1(4,`div`,1)(5,`p`),RC$1(6,`Middle`),Fu$1()(),rs$1(7,`div`,1)(8,`p`),RC$1(9,`Bottom`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var Vu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-disabled-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-segment`,``,`disabled`,``],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Fu$1())},dependencies:[Dr$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Ou=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-loading-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiLoading`,``],[`type`,`paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1)(2,`doc-wireframe`,1),Fu$1())},dependencies:[Dr$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Nu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-inverted-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`I'm here to tell you something, and you will probably read me first.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Uu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-attached-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``,`suiAttached`,`top attached`],[`sui-segment`,``,`suiAttached`,`attached`],[`sui-segment`,``,`suiAttached`,`bottom attached`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`This segment is on top`),Fu$1()(),rs$1(3,`div`,1)(4,`p`),RC$1(5,`This segment is attached on both sides`),Fu$1()(),rs$1(6,`div`,2)(7,`p`),RC$1(8,`This segment is on bottom`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Wu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-attached-alt-example`]],standalone:!1,decls:18,vars:0,consts:[[`sui-header`,``,`suiAttached`,`top attached`],[`sui-segment`,``,`suiAttached`,`attached`],[`sui-header`,``,`suiAttached`,`attached`],[`sui-message`,``,`suiState`,`warning`,`suiAttached`,`bottom attached`],[`sui-icon`,``,`suiIconType`,`warning`]],template:function(l,s){l&1&&(rs$1(0,`h5`,0),RC$1(1,` Dogs
+`),Fu$1(),rs$1(2,`div`,1)(3,`p`),RC$1(4,`Dogs are one type of animal`),Fu$1()(),rs$1(5,`h5`,2),RC$1(6,` Cats
+`),Fu$1(),rs$1(7,`div`,1)(8,`p`),RC$1(9,`Cats are thought of as being related to dogs, but only humans think this.`),Fu$1()(),rs$1(10,`h5`,2),RC$1(11,` Lions
+`),Fu$1(),rs$1(12,`div`,1)(13,`p`),RC$1(14,`Humans don't think of lions as being like cats, but they are.`),Fu$1()(),rs$1(15,`div`,3),Hh$1(16,`i`,4),RC$1(17,` You've reached the end of this content segment!
+`),Fu$1())},dependencies:[we,Ys$1,li$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Qu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-padded-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-segment`,``,`suiPadding`,`padded`],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Fu$1())},dependencies:[Dr$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Yu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-padding-alt-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-segment`,``,`suiPadding`,`very padded`],[`type`,`short-paragraph`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`doc-wireframe`,1),Fu$1())},dependencies:[Dr$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Ju=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-compact-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiCompact`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`Pellentesque habitant morbi`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Xu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-compact-alt-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-segments`,``,`suiCompact`,``],[`sui-segment`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`p`),RC$1(3,`Pellentesque habitant morbi`),Fu$1()(),rs$1(4,`div`,1)(5,`p`),RC$1(6,`Pellentesque habitant morbi`),Fu$1()()())},dependencies:[ze$1,Si$1],encapsulation:2,changeDetection:1})}}return n})();var Ku=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-coloured-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-segment`,``,`suiColour`,`red`],[`sui-segment`,``,`suiColour`,`orange`],[`sui-segment`,``,`suiColour`,`yellow`],[`sui-segment`,``,`suiColour`,`olive`],[`sui-segment`,``,`suiColour`,`green`],[`sui-segment`,``,`suiColour`,`teal`],[`sui-segment`,``,`suiColour`,`blue`],[`sui-segment`,``,`suiColour`,`violet`],[`sui-segment`,``,`suiColour`,`purple`],[`sui-segment`,``,`suiColour`,`pink`],[`sui-segment`,``,`suiColour`,`brown`],[`sui-segment`,``,`suiColour`,`grey`],[`sui-segment`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,`Red`),Fu$1(),rs$1(2,`div`,1),RC$1(3,`Orange`),Fu$1(),rs$1(4,`div`,2),RC$1(5,`Yellow`),Fu$1(),rs$1(6,`div`,3),RC$1(7,`Olive`),Fu$1(),rs$1(8,`div`,4),RC$1(9,`Green`),Fu$1(),rs$1(10,`div`,5),RC$1(11,`Teal`),Fu$1(),rs$1(12,`div`,6),RC$1(13,`Blue`),Fu$1(),rs$1(14,`div`,7),RC$1(15,`Violet`),Fu$1(),rs$1(16,`div`,8),RC$1(17,`Purple`),Fu$1(),rs$1(18,`div`,9),RC$1(19,`Pink`),Fu$1(),rs$1(20,`div`,10),RC$1(21,`Brown`),Fu$1(),rs$1(22,`div`,11),RC$1(23,`Grey`),Fu$1(),rs$1(24,`div`,12),RC$1(25,`Black`),Fu$1())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var $u=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-coloured-inverted-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``,`suiColour`,`red`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`orange`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`yellow`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`olive`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`green`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`teal`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`blue`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`violet`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`purple`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`pink`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`brown`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`grey`],[`sui-segment`,``,`suiInverted`,``,`suiColour`,`black`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,`Red`),Fu$1(),rs$1(2,`div`,1),RC$1(3,`Orange`),Fu$1(),rs$1(4,`div`,2),RC$1(5,`Yellow`),Fu$1(),rs$1(6,`div`,3),RC$1(7,`Olive`),Fu$1(),rs$1(8,`div`,4),RC$1(9,`Green`),Fu$1(),rs$1(10,`div`,5),RC$1(11,`Teal`),Fu$1(),rs$1(12,`div`,6),RC$1(13,`Blue`),Fu$1(),rs$1(14,`div`,7),RC$1(15,`Violet`),Fu$1(),rs$1(16,`div`,8),RC$1(17,`Purple`),Fu$1(),rs$1(18,`div`,9),RC$1(19,`Pink`),Fu$1(),rs$1(20,`div`,10),RC$1(21,`Brown`),Fu$1(),rs$1(22,`div`,11),RC$1(23,`Grey`),Fu$1(),rs$1(24,`div`,12),RC$1(25,`Black`),Fu$1())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var Zu=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-emphasis-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``],[`sui-segment`,``,`suiSecondary`,``],[`sui-segment`,``,`suiTertiary`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`I'm here to tell you something, and you will probably read me first.`),Fu$1()(),rs$1(3,`div`,1)(4,`p`),RC$1(5,`I am pretty noticeable but you might check out other content before you look at me.`),Fu$1()(),rs$1(6,`div`,2)(7,`p`),RC$1(8,`If you notice me you must be looking very hard.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var ep=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-emphasis-inverted-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-segment`,``,`suiInverted`,``,`suiSecondary`,``],[`sui-segment`,``,`suiInverted`,``,`suiTertiary`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`I'm here to tell you something, and you will probably read me first.`),Fu$1()(),rs$1(3,`div`,1)(4,`p`),RC$1(5,`I am pretty noticeable but you might check out other content before you look at me.`),Fu$1()(),rs$1(6,`div`,2)(7,`p`),RC$1(8,`If you notice me you must be looking very hard.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var tp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-emphasis-inverted-coloured-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``,`suiColour`,`red`],[`sui-segment`,``,`suiInverted`,``,`suiSecondary`,``,`suiColour`,`red`],[`sui-segment`,``,`suiInverted`,``,`suiTertiary`,``,`suiColour`,`red`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`I'm here to tell you something, and you will probably read me first.`),Fu$1()(),rs$1(3,`div`,1)(4,`p`),RC$1(5,`I am pretty noticeable but you might check out other content before you look at me.`),Fu$1()(),rs$1(6,`div`,2)(7,`p`),RC$1(8,`If you notice me you must be looking very hard.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var ip=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-circular-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-segment`,``,`suiCircular`,``],[`sui-header`,``],[`suiSubHeader`,``],[`sui-segment`,``,`suiCircular`,``,`suiInverted`,``],[`sui-header`,``,`suiInverted`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h2`,1),RC$1(2,` Buy Now `),rs$1(3,`div`,2),RC$1(4,`$10.99`),Fu$1()()(),rs$1(5,`div`,3)(6,`h2`,4),RC$1(7,` Buy Now `),rs$1(8,`div`,2),RC$1(9,`$10.99`),Fu$1()()())},dependencies:[Ys$1,Zs$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var np=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-clearing-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiClearing`,``],[`sui-button`,``,`suiFloated`,`right floated`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),RC$1(2,`Floated `),Fu$1()())},dependencies:[Ii$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var ap=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-floated-example`]],standalone:!1,decls:5,vars:0,consts:[[`sui-segment`,``,`suiFloated`,`right floated`],[`sui-segment`,``,`suiFloated`,`left floated`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`This segment will appear to the right `),Fu$1()(),rs$1(3,`div`,1),RC$1(4,` This segment will appear to the left
+`),Fu$1())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var lp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-text-alignment-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-segment`,``,`suiTextAlignment`,`right aligned`],[`sui-segment`,``,`suiTextAlignment`,`left aligned`],[`sui-segment`,``,`suiTextAlignment`,`center aligned`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,` Right
+`),Fu$1(),rs$1(2,`div`,1),RC$1(3,` Left
+`),Fu$1(),rs$1(4,`div`,2),RC$1(5,` Center
+`),Fu$1())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();var op=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment-basic-example`]],standalone:!1,decls:3,vars:0,consts:[[`sui-segment`,``,`suiBasic`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,`Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.`),Fu$1()())},dependencies:[ze$1],encapsulation:2,changeDetection:1})}}return n})();function Pb(n,p){n&1&&Hh$1(0,`doc-segment-segment-example`)}function Fb(n,p){n&1&&Hh$1(0,`doc-segment-placeholder-example`)}function zb(n,p){n&1&&Hh$1(0,`doc-segment-placeholder-alt-example`)}function Hb(n,p){n&1&&Hh$1(0,`doc-segment-placeholder-alt-too-example`)}function kb(n,p){n&1&&Hh$1(0,`doc-segment-raised-example`)}function Rb(n,p){n&1&&Hh$1(0,`doc-segment-stacked-example`)}function Gb(n,p){n&1&&Hh$1(0,`doc-segment-tall-stacked-example`)}function qb(n,p){n&1&&Hh$1(0,`doc-segment-piled-example`)}function jb(n,p){n&1&&Hh$1(0,`doc-segment-vertical-example`)}function Vb(n,p){n&1&&Hh$1(0,`doc-segment-segments-example`)}function Ob(n,p){n&1&&Hh$1(0,`doc-segment-coloured-group-example`)}function Nb(n,p){n&1&&Hh$1(0,`doc-segment-secondary-example`)}function Ub(n,p){n&1&&Hh$1(0,`doc-segment-nested-example`)}function Wb(n,p){n&1&&Hh$1(0,`doc-segment-horizontal-example`)}function Qb(n,p){n&1&&Hh$1(0,`doc-segment-raised-group-example`)}function Yb(n,p){n&1&&Hh$1(0,`doc-segment-stacked-group-example`)}function Jb(n,p){n&1&&Hh$1(0,`doc-segment-piled-group-example`)}function Xb(n,p){n&1&&Hh$1(0,`doc-segment-disabled-example`)}function Kb(n,p){n&1&&Hh$1(0,`doc-segment-loading-example`)}function $b(n,p){n&1&&Hh$1(0,`doc-segment-inverted-example`)}function Zb(n,p){n&1&&Hh$1(0,`doc-segment-attached-example`)}function e3(n,p){n&1&&Hh$1(0,`doc-segment-attached-alt-example`)}function t3(n,p){n&1&&Hh$1(0,`doc-segment-padded-example`)}function i3(n,p){n&1&&Hh$1(0,`doc-segment-padding-alt-example`)}function n3(n,p){n&1&&Hh$1(0,`doc-segment-compact-example`)}function a3(n,p){n&1&&Hh$1(0,`doc-segment-compact-alt-example`)}function l3(n,p){n&1&&Hh$1(0,`doc-segment-coloured-example`)}function o3(n,p){n&1&&Hh$1(0,`doc-segment-coloured-inverted-example`)}function s3(n,p){n&1&&Hh$1(0,`doc-segment-emphasis-example`)}function d3(n,p){n&1&&Hh$1(0,`doc-segment-emphasis-inverted-example`)}function m3(n,p){n&1&&Hh$1(0,`doc-segment-emphasis-inverted-coloured-example`)}function r3(n,p){n&1&&Hh$1(0,`doc-segment-circular-example`)}function u3(n,p){n&1&&Hh$1(0,`doc-segment-clearing-example`)}function p3(n,p){n&1&&Hh$1(0,`doc-segment-floated-example`)}function c3(n,p){n&1&&Hh$1(0,`doc-segment-text-alignment-example`)}function v3(n,p){n&1&&Hh$1(0,`doc-segment-basic-example`)}function S3(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Segment`),Fu$1(),rs$1(6,`p`),RC$1(7,`A segment of content.`),Fu$1(),Lh(8,Pb,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3)(10,`h3`,4),RC$1(11,`Placeholder Segment`),Fu$1(),rs$1(12,`p`),RC$1(13,`A segment can be used to reserve space for conditionally displayed content.`),Fu$1(),Lh(14,Fb,1,0,`ng-template`,5),Fu$1(),rs$1(15,`doc-code-sample`,3),Lh(16,zb,1,0,`ng-template`,5),Fu$1(),rs$1(17,`doc-code-sample`,3),Lh(18,Hb,1,0,`ng-template`,5),Fu$1(),rs$1(19,`doc-code-sample`,3)(20,`h3`,4),RC$1(21,`Raised`),Fu$1(),rs$1(22,`p`),RC$1(23,`A segment may be formatted to raise above the page.`),Fu$1(),Lh(24,kb,1,0,`ng-template`,5),Fu$1(),rs$1(25,`doc-code-sample`,3)(26,`h3`,4),RC$1(27,`Stacked`),Fu$1(),rs$1(28,`p`),RC$1(29,`A segment can be formatted to show it contains multiple pages.`),Fu$1(),Lh(30,Rb,1,0,`ng-template`,5),Fu$1(),rs$1(31,`doc-code-sample`,3),Lh(32,Gb,1,0,`ng-template`,5),Fu$1(),rs$1(33,`doc-code-sample`,3)(34,`h3`,4),RC$1(35,`Piled`),Fu$1(),rs$1(36,`p`),RC$1(37,`A segment can be formatted to look like a pile of pages.`),Fu$1(),Lh(38,qb,1,0,`ng-template`,5),Fu$1(),rs$1(39,`doc-code-sample`,3)(40,`h3`,4),RC$1(41,`Vertical Segment`),Fu$1(),rs$1(42,`p`),RC$1(43,`A vertical segment formats content to be aligned as part of a vertical group.`),Fu$1(),Lh(44,jb,1,0,`ng-template`,5),Fu$1(),Hh$1(45,`br`),rs$1(46,`h2`,2),RC$1(47,`Groups`),Fu$1(),rs$1(48,`doc-code-sample`,3)(49,`h3`,4),RC$1(50,`Vertical Segment`),Fu$1(),rs$1(51,`p`),RC$1(52,`A vertical segment formats content to be aligned as part of a vertical group.`),Fu$1(),Lh(53,Vb,1,0,`ng-template`,5),Fu$1(),rs$1(54,`doc-code-sample`,3),Lh(55,Ob,1,0,`ng-template`,5),Fu$1(),rs$1(56,`doc-code-sample`,3),Lh(57,Nb,1,0,`ng-template`,5),Fu$1(),rs$1(58,`doc-code-sample`,3)(59,`h3`,4),RC$1(60,`Nested Segments`),Fu$1(),rs$1(61,`p`),RC$1(62,`A group of segments can be nested in another group of segments.`),Fu$1(),Lh(63,Ub,1,0,`ng-template`,5),Fu$1(),rs$1(64,`doc-code-sample`,3)(65,`h3`,4),RC$1(66,`Horizontal Segments`),Fu$1(),rs$1(67,`p`),RC$1(68,`A segment group can appear horizontally.`),Fu$1(),Lh(69,Wb,1,0,`ng-template`,5),Fu$1(),rs$1(70,`doc-code-sample`,3)(71,`h3`,4),RC$1(72,`Raised Segments`),Fu$1(),rs$1(73,`p`),RC$1(74,`A group of segments can be raised.`),Fu$1(),Lh(75,Qb,1,0,`ng-template`,5),Fu$1(),rs$1(76,`doc-code-sample`,3)(77,`h3`,4),RC$1(78,`Stacked Segments`),Fu$1(),rs$1(79,`p`),RC$1(80,`A group of segments can be stacked.`),Fu$1(),Lh(81,Yb,1,0,`ng-template`,5),Fu$1(),rs$1(82,`doc-code-sample`,3)(83,`h3`,4),RC$1(84,`Piled Segments`),Fu$1(),rs$1(85,`p`),RC$1(86,`A group of segments can be piled.`),Fu$1(),Lh(87,Jb,1,0,`ng-template`,5),Fu$1(),Hh$1(88,`br`),rs$1(89,`h2`,2),RC$1(90,`States`),Fu$1(),rs$1(91,`doc-code-sample`,3)(92,`h3`,4),RC$1(93,`Disabled`),Fu$1(),rs$1(94,`p`),RC$1(95,`A segment may show its content is disabled.`),Fu$1(),Lh(96,Xb,1,0,`ng-template`,5),Fu$1(),rs$1(97,`doc-code-sample`,3)(98,`h3`,4),RC$1(99,`Loading`),Fu$1(),rs$1(100,`p`),RC$1(101,`A segment may show its content is being loaded.`),Fu$1(),Lh(102,Kb,1,0,`ng-template`,5),Fu$1(),Hh$1(103,`br`),rs$1(104,`h2`,2),RC$1(105,`Variations`),Fu$1(),rs$1(106,`doc-code-sample`,3)(107,`h3`,4),RC$1(108,`Inverted`),Fu$1(),rs$1(109,`p`),RC$1(110,`A segment can have its colours inverted for contrast.`),Fu$1(),Lh(111,$b,1,0,`ng-template`,5),Fu$1(),rs$1(112,`doc-code-sample`,3)(113,`h3`,4),RC$1(114,`Attached`),Fu$1(),rs$1(115,`p`),RC$1(116,`A segment can be attached to other content on a page.`),Fu$1(),rs$1(117,`div`,6),RC$1(118,` Attached segments are designed to be used with other `),rs$1(119,`code`),RC$1(120,`attached`),Fu$1(),RC$1(121,` variations like attached header or attached messages. `),Fu$1(),Hh$1(122,`br`),Lh(123,Zb,1,0,`ng-template`,5),Fu$1(),rs$1(124,`doc-code-sample`,3),Lh(125,e3,1,0,`ng-template`,5),Fu$1(),rs$1(126,`doc-code-sample`,3)(127,`h3`,4),RC$1(128,`Padded`),Fu$1(),rs$1(129,`p`),RC$1(130,`A segment can increase its padding.`),Fu$1(),Lh(131,t3,1,0,`ng-template`,5),Fu$1(),rs$1(132,`doc-code-sample`,3),Lh(133,i3,1,0,`ng-template`,5),Fu$1(),rs$1(134,`doc-code-sample`,3)(135,`h3`,4),RC$1(136,`Compact`),Fu$1(),rs$1(137,`p`),RC$1(138,`A segment may take up only as much space as is necessary.`),Fu$1(),Lh(139,n3,1,0,`ng-template`,5),Fu$1(),rs$1(140,`doc-code-sample`,3),Lh(141,a3,1,0,`ng-template`,5),Fu$1(),rs$1(142,`doc-code-sample`,3)(143,`h3`,4),RC$1(144,`Coloured`),Fu$1(),rs$1(145,`p`),RC$1(146,`A segment can be coloured.`),Fu$1(),Lh(147,l3,1,0,`ng-template`,5),Fu$1(),rs$1(148,`doc-code-sample`,3)(149,`p`),RC$1(150,`These colours can be inverted.`),Fu$1(),Lh(151,o3,1,0,`ng-template`,5),Fu$1(),rs$1(152,`doc-code-sample`,3)(153,`h3`,4),RC$1(154,`Emphasis`),Fu$1(),rs$1(155,`p`),RC$1(156,`A segment can be formatted to appear more or less noticeable.`),Fu$1(),Lh(157,s3,1,0,`ng-template`,5),Fu$1(),rs$1(158,`doc-code-sample`,3)(159,`p`),RC$1(160,`Inverted colours may also be more or less noticeable.`),Fu$1(),Lh(161,d3,1,0,`ng-template`,5),Fu$1(),rs$1(162,`doc-code-sample`,3),Lh(163,m3,1,0,`ng-template`,5),Fu$1(),rs$1(164,`doc-code-sample`,3)(165,`h3`,4),RC$1(166,`Circular`),Fu$1(),rs$1(167,`p`),RC$1(168,`A segment can be formatted to appear more or less noticeable.`),Fu$1(),Lh(169,r3,1,0,`ng-template`,5),Fu$1(),rs$1(170,`doc-code-sample`,3)(171,`h3`,4),RC$1(172,`Clearing`),Fu$1(),rs$1(173,`p`),RC$1(174,`A segment can clear floated content.`),Fu$1(),Lh(175,u3,1,0,`ng-template`,5),Fu$1(),rs$1(176,`doc-code-sample`,3)(177,`h3`,4),RC$1(178,`Floated`),Fu$1(),rs$1(179,`p`),RC$1(180,`A segment can appear to the left or right of other content.`),Fu$1(),Lh(181,p3,1,0,`ng-template`,5),Fu$1(),rs$1(182,`doc-code-sample`,3)(183,`h3`,4),RC$1(184,`Text Alignment`),Fu$1(),rs$1(185,`p`),RC$1(186,`A segment can have its text aligned to a side`),Fu$1(),Lh(187,c3,1,0,`ng-template`,5),Fu$1(),rs$1(188,`doc-code-sample`,3)(189,`h3`,4),RC$1(190,`Basic`),Fu$1(),rs$1(191,`p`),RC$1(192,`A basic segment has no special formatting.`),Fu$1(),Lh(193,v3,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetSegment),HD(6),Bh(`templateCode`,o.snippetPlaceholder),HD(6),Bh(`templateCode`,o.snippetPlaceholderAlt),HD(2),Bh(`templateCode`,o.snippetPlaceholderAltToo),HD(2),Bh(`templateCode`,o.snippetRaised),HD(6),Bh(`templateCode`,o.snippetStacked),HD(6),Bh(`templateCode`,o.snippetTallStacked),HD(2),Bh(`templateCode`,o.snippetPiled),HD(6),Bh(`templateCode`,o.snippetVertical),HD(9),Bh(`templateCode`,o.snippetSegments),HD(6),Bh(`templateCode`,o.snippetColouredSegments),HD(2),Bh(`templateCode`,o.snippetSecondary),HD(2),Bh(`templateCode`,o.snippetNested),HD(6),Bh(`templateCode`,o.snippetHorizontal),HD(6),Bh(`templateCode`,o.snippetRaisedGroup),HD(6),Bh(`templateCode`,o.snippetStackedGroup),HD(6),Bh(`templateCode`,o.snippetPiledGroup),HD(9),Bh(`templateCode`,o.snippetDisabled),HD(6),Bh(`templateCode`,o.snippetLoading),HD(9),Bh(`templateCode`,o.snippetInverted),HD(6),Bh(`templateCode`,o.snippetAttached),HD(12),Bh(`templateCode`,o.snippetAttachedAlt),HD(2),Bh(`templateCode`,o.snippetPadded),HD(6),Bh(`templateCode`,o.snippetPaddedAlt),HD(2),Bh(`templateCode`,o.snippetCompact),HD(6),Bh(`templateCode`,o.snippetCompactAlt),HD(2),Bh(`templateCode`,o.snippetColoured),HD(6),Bh(`templateCode`,o.snippetColouredInverted),HD(4),Bh(`templateCode`,o.snippetEmphasis),HD(6),Bh(`templateCode`,o.snippetEmphasisInverted),HD(4),Bh(`templateCode`,o.snippetEmphasisInvertedColoured),HD(2),Bh(`templateCode`,o.snippetCircular),HD(6),Bh(`templateCode`,o.snippetClearing),HD(6),Bh(`templateCode`,o.snippetFloated),HD(6),Bh(`templateCode`,o.snippetTextAlignment),HD(6),Bh(`templateCode`,o.snippetBasic)}}function g3(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-segment`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,7)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiColour`),Fu$1(),rs$1(20,`td`),RC$1(21,`Set the segment colour. Allowed values could be `),rs$1(22,`span`,8),RC$1(23,`red`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,8),RC$1(26,`orange`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,8),RC$1(29,`yellow`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,8),RC$1(32,`olive`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,8),RC$1(35,`green`),Fu$1(),RC$1(36,` | `),rs$1(37,`span`,8),RC$1(38,`teal`),Fu$1(),RC$1(39,` | `),rs$1(40,`span`,8),RC$1(41,`blue`),Fu$1(),RC$1(42,` | `),rs$1(43,`span`,8),RC$1(44,`violet`),Fu$1(),RC$1(45,` | `),rs$1(46,`span`,8),RC$1(47,`purple`),Fu$1(),RC$1(48,` | `),rs$1(49,`span`,8),RC$1(50,`pink`),Fu$1(),RC$1(51,` | `),rs$1(52,`span`,8),RC$1(53,`brown`),Fu$1(),RC$1(54,` | `),rs$1(55,`span`,8),RC$1(56,`grey`),Fu$1(),RC$1(57,` | `),rs$1(58,`span`,8),RC$1(59,`black`),Fu$1(),RC$1(60,` | `),rs$1(61,`span`,8),RC$1(62,`null`),Fu$1()(),rs$1(63,`td`)(64,`div`,9),RC$1(65,` string `),Fu$1()(),rs$1(66,`td`)(67,`div`,10),RC$1(68,` null `),Fu$1()()(),rs$1(69,`tr`)(70,`td`),RC$1(71,`suiAttached`),Fu$1(),rs$1(72,`td`),RC$1(73,`Set the segment attachment. Allowed values could be `),rs$1(74,`span`,8),RC$1(75,`top attached`),Fu$1(),RC$1(76,` | `),rs$1(77,`span`,8),RC$1(78,`attached`),Fu$1(),RC$1(79,` | `),rs$1(80,`span`,8),RC$1(81,`bottom attached`),Fu$1(),RC$1(82,` | `),rs$1(83,`span`,8),RC$1(84,`null`),Fu$1()(),rs$1(85,`td`)(86,`div`,9),RC$1(87,` string `),Fu$1()(),rs$1(88,`td`)(89,`div`,10),RC$1(90,` null `),Fu$1()()(),rs$1(91,`tr`)(92,`td`),RC$1(93,`suiStacked`),Fu$1(),rs$1(94,`td`),RC$1(95,`Set the segment stack. Allowed values could be `),rs$1(96,`span`,8),RC$1(97,`stacked`),Fu$1(),RC$1(98,` | `),rs$1(99,`span`,8),RC$1(100,`tall stacked`),Fu$1(),RC$1(101,` | `),rs$1(102,`span`,8),RC$1(103,`null`),Fu$1()(),rs$1(104,`td`)(105,`div`,9),RC$1(106,` string `),Fu$1()(),rs$1(107,`td`)(108,`div`,10),RC$1(109,` null `),Fu$1()()(),rs$1(110,`tr`)(111,`td`),RC$1(112,`suiPadding`),Fu$1(),rs$1(113,`td`),RC$1(114,`Set the segment padding. Allowed values could be `),rs$1(115,`span`,8),RC$1(116,`padded`),Fu$1(),RC$1(117,` | `),rs$1(118,`span`,8),RC$1(119,`very padded`),Fu$1(),RC$1(120,` | `),rs$1(121,`span`,8),RC$1(122,`null`),Fu$1()(),rs$1(123,`td`)(124,`div`,9),RC$1(125,` string `),Fu$1()(),rs$1(126,`td`)(127,`div`,10),RC$1(128,` null `),Fu$1()()(),rs$1(129,`tr`)(130,`td`),RC$1(131,`suiTextAlignment`),Fu$1(),rs$1(132,`td`),RC$1(133,`Set the segment text alignment. Allowed values could be `),rs$1(134,`span`,8),RC$1(135,`left aligned`),Fu$1(),RC$1(136,` | `),rs$1(137,`span`,8),RC$1(138,`center aligned`),Fu$1(),RC$1(139,` | `),rs$1(140,`span`,8),RC$1(141,`right aligned`),Fu$1(),RC$1(142,` | `),rs$1(143,`span`,8),RC$1(144,`null`),Fu$1()(),rs$1(145,`td`)(146,`div`,9),RC$1(147,` string `),Fu$1()(),rs$1(148,`td`)(149,`div`,10),RC$1(150,` null `),Fu$1()()(),rs$1(151,`tr`)(152,`td`),RC$1(153,`suiFloated`),Fu$1(),rs$1(154,`td`),RC$1(155,`Set the segment float. Allowed values could be `),rs$1(156,`span`,8),RC$1(157,`left floated`),Fu$1(),RC$1(158,` | `),rs$1(159,`span`,8),RC$1(160,`right floated`),Fu$1(),RC$1(161,` | `),rs$1(162,`span`,8),RC$1(163,`null`),Fu$1()(),rs$1(164,`td`)(165,`div`,9),RC$1(166,` string `),Fu$1()(),rs$1(167,`td`)(168,`div`,10),RC$1(169,` null `),Fu$1()()(),rs$1(170,`tr`)(171,`td`),RC$1(172,`suiPlaceholder`),Fu$1(),rs$1(173,`td`),RC$1(174,` Determine if the segment is a placeholder `),Fu$1(),rs$1(175,`td`)(176,`div`,9),RC$1(177,` boolean `),Fu$1()(),rs$1(178,`td`)(179,`div`,10),RC$1(180,` false `),Fu$1()()(),rs$1(181,`tr`)(182,`td`),RC$1(183,`suiRaised`),Fu$1(),rs$1(184,`td`),RC$1(185,` Determine if the segment is raised `),Fu$1(),rs$1(186,`td`)(187,`div`,9),RC$1(188,` boolean `),Fu$1()(),rs$1(189,`td`)(190,`div`,10),RC$1(191,` false `),Fu$1()()(),rs$1(192,`tr`)(193,`td`),RC$1(194,`suiPiled`),Fu$1(),rs$1(195,`td`),RC$1(196,` Determine if the segment is piled `),Fu$1(),rs$1(197,`td`)(198,`div`,9),RC$1(199,` boolean `),Fu$1()(),rs$1(200,`td`)(201,`div`,10),RC$1(202,` false `),Fu$1()()(),rs$1(203,`tr`)(204,`td`),RC$1(205,`suiVertical`),Fu$1(),rs$1(206,`td`),RC$1(207,` Determine if the segment is vertical `),Fu$1(),rs$1(208,`td`)(209,`div`,9),RC$1(210,` boolean `),Fu$1()(),rs$1(211,`td`)(212,`div`,10),RC$1(213,` false `),Fu$1()()(),rs$1(214,`tr`)(215,`td`),RC$1(216,`suiInverted`),Fu$1(),rs$1(217,`td`),RC$1(218,` Determine if the segment is inverted `),Fu$1(),rs$1(219,`td`)(220,`div`,9),RC$1(221,` boolean `),Fu$1()(),rs$1(222,`td`)(223,`div`,10),RC$1(224,` false `),Fu$1()()(),rs$1(225,`tr`)(226,`td`),RC$1(227,`disabled`),Fu$1(),rs$1(228,`td`),RC$1(229,` Determine if the segment is disabled `),Fu$1(),rs$1(230,`td`)(231,`div`,9),RC$1(232,` boolean `),Fu$1()(),rs$1(233,`td`)(234,`div`,10),RC$1(235,` false `),Fu$1()()(),rs$1(236,`tr`)(237,`td`),RC$1(238,`suiLoading`),Fu$1(),rs$1(239,`td`),RC$1(240,` Determine if the segment is shown as loading `),Fu$1(),rs$1(241,`td`)(242,`div`,9),RC$1(243,` boolean `),Fu$1()(),rs$1(244,`td`)(245,`div`,10),RC$1(246,` false `),Fu$1()()(),rs$1(247,`tr`)(248,`td`),RC$1(249,`suiCompact`),Fu$1(),rs$1(250,`td`),RC$1(251,` Determine if the segment is compact `),Fu$1(),rs$1(252,`td`)(253,`div`,9),RC$1(254,` boolean `),Fu$1()(),rs$1(255,`td`)(256,`div`,10),RC$1(257,` false `),Fu$1()()(),rs$1(258,`tr`)(259,`td`),RC$1(260,`suiCircular`),Fu$1(),rs$1(261,`td`),RC$1(262,` Determine if the segment is circular `),Fu$1(),rs$1(263,`td`)(264,`div`,9),RC$1(265,` boolean `),Fu$1()(),rs$1(266,`td`)(267,`div`,10),RC$1(268,` false `),Fu$1()()(),rs$1(269,`tr`)(270,`td`),RC$1(271,`suiBasic`),Fu$1(),rs$1(272,`td`),RC$1(273,` Determine if the segment is basic `),Fu$1(),rs$1(274,`td`)(275,`div`,9),RC$1(276,` boolean `),Fu$1()(),rs$1(277,`td`)(278,`div`,10),RC$1(279,` false `),Fu$1()()(),rs$1(280,`tr`)(281,`td`),RC$1(282,`suiClearing`),Fu$1(),rs$1(283,`td`),RC$1(284,` Determine if the segment is spaced `),Fu$1(),rs$1(285,`td`)(286,`div`,9),RC$1(287,` boolean `),Fu$1()(),rs$1(288,`td`)(289,`div`,10),RC$1(290,` false `),Fu$1()()(),rs$1(291,`tr`)(292,`td`),RC$1(293,`suiSecondary`),Fu$1(),rs$1(294,`td`),RC$1(295,` Determine if the segment is secondary `),Fu$1(),rs$1(296,`td`)(297,`div`,9),RC$1(298,` boolean `),Fu$1()(),rs$1(299,`td`)(300,`div`,10),RC$1(301,` false `),Fu$1()()(),rs$1(302,`tr`)(303,`td`),RC$1(304,`suiTertiary`),Fu$1(),rs$1(305,`td`),RC$1(306,` Determine if the segment is tertiary `),Fu$1(),rs$1(307,`td`)(308,`div`,9),RC$1(309,` boolean `),Fu$1()(),rs$1(310,`td`)(311,`div`,10),RC$1(312,` false `),Fu$1()()()()(),Hh$1(313,`br`),rs$1(314,`h2`,2),RC$1(315,`sui-segments`),Fu$1(),rs$1(316,`h4`,4),RC$1(317,`Properties`),Fu$1(),rs$1(318,`table`,7)(319,`thead`)(320,`tr`)(321,`th`),RC$1(322,`Property`),Fu$1(),rs$1(323,`th`),RC$1(324,`Description`),Fu$1(),rs$1(325,`th`),RC$1(326,`Type`),Fu$1(),rs$1(327,`th`),RC$1(328,`Default`),Fu$1()()(),rs$1(329,`tbody`)(330,`tr`)(331,`td`),RC$1(332,`suiHorizontal`),Fu$1(),rs$1(333,`td`),RC$1(334,` Determine if the segment group is horizontal `),Fu$1(),rs$1(335,`td`)(336,`div`,9),RC$1(337,` boolean `),Fu$1()(),rs$1(338,`td`)(339,`div`,10),RC$1(340,` false `),Fu$1()()(),rs$1(341,`tr`)(342,`td`),RC$1(343,`suiRaised`),Fu$1(),rs$1(344,`td`),RC$1(345,` Determine if the segment group is raised `),Fu$1(),rs$1(346,`td`)(347,`div`,9),RC$1(348,` boolean `),Fu$1()(),rs$1(349,`td`)(350,`div`,10),RC$1(351,` false `),Fu$1()()(),rs$1(352,`tr`)(353,`td`),RC$1(354,`suiStacked`),Fu$1(),rs$1(355,`td`),RC$1(356,` Determine if the segment group is stacked `),Fu$1(),rs$1(357,`td`)(358,`div`,9),RC$1(359,` boolean `),Fu$1()(),rs$1(360,`td`)(361,`div`,10),RC$1(362,` false `),Fu$1()()(),rs$1(363,`tr`)(364,`td`),RC$1(365,`suiPiled`),Fu$1(),rs$1(366,`td`),RC$1(367,` Determine if the segment group is piled `),Fu$1(),rs$1(368,`td`)(369,`div`,9),RC$1(370,` boolean `),Fu$1()(),rs$1(371,`td`)(372,`div`,10),RC$1(373,` false `),Fu$1()()(),rs$1(374,`tr`)(375,`td`),RC$1(376,`suiCompact`),Fu$1(),rs$1(377,`td`),RC$1(378,` Determine if the segment group is compact `),Fu$1(),rs$1(379,`td`)(380,`div`,9),RC$1(381,` boolean `),Fu$1()(),rs$1(382,`td`)(383,`div`,10),RC$1(384,` false `),Fu$1()()()()(),Hh$1(385,`br`),rs$1(386,`h2`,2),RC$1(387,`suiSegmentInline`),Fu$1(),rs$1(388,`h4`,4),RC$1(389,`Properties`),Fu$1(),rs$1(390,`table`,7)(391,`thead`)(392,`tr`)(393,`th`),RC$1(394,`Property`),Fu$1(),rs$1(395,`th`),RC$1(396,`Description`),Fu$1(),rs$1(397,`th`),RC$1(398,`Type`),Fu$1(),rs$1(399,`th`),RC$1(400,`Default`),Fu$1()()(),Hh$1(401,`tbody`),rs$1(402,`tfoot`,11)(403,`tr`)(404,`th`,12)(405,`div`,13),RC$1(406,`No properties for this directive`),Fu$1()()()()()())}var sp=(()=>{class n{constructor(o){this.snippetSegment=O0,this.snippetPlaceholder=N0,this.snippetPlaceholderAlt=U0,this.snippetPlaceholderAltToo=W0,this.snippetRaised=Q0,this.snippetStacked=Y0,this.snippetTallStacked=J0,this.snippetPiled=X0,this.snippetVertical=K0,this.snippetSegments=$0,this.snippetColouredSegments=Z0,this.snippetSecondary=eu,this.snippetNested=tu,this.snippetHorizontal=iu,this.snippetRaisedGroup=nu,this.snippetStackedGroup=au,this.snippetPiledGroup=lu,this.snippetDisabled=ou,this.snippetLoading=su,this.snippetInverted=du,this.snippetAttached=mu,this.snippetAttachedAlt=ru,this.snippetPadded=uu,this.snippetPaddedAlt=pu,this.snippetCompact=cu,this.snippetCompactAlt=vu,this.snippetColoured=Su,this.snippetColouredInverted=gu,this.snippetEmphasis=xu,this.snippetEmphasisInverted=hu,this.snippetEmphasisInvertedColoured=fu,this.snippetCircular=Eu,this.snippetClearing=Cu,this.snippetFloated=bu,this.snippetTextAlignment=yu,this.snippetBasic=Du,o.setTitle(`Segment | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-segment`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Segment`,`subHeader`,`A segment is used to create a grouping of related content`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`],[1,`full-width`],[`colspan`,`4`],[2,`text-align`,`center`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,S3,194,36,`div`,1)(2,g3,407,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,Iu,_u,Lu,Tu,wu,Mu,Au,Bu,Pu,Fu,zu,Hu,ku,Ru,Gu,qu,ju,Vu,Ou,Nu,Uu,Wu,Qu,Yu,Ju,Xu,Ku,$u,Zu,ep,tp,ip,np,ap,lp,op],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var dp=`<doc-wireframe type="short-paragraph"></doc-wireframe>
+<div sui-divider></div>
+<doc-wireframe type="short-paragraph"></doc-wireframe>
+`;var mp=`<div sui-segment>
+  <div sui-grid
+       suiWidth="two"
+       suiRelaxation="very relaxed">
+    <div suiGridColumn>
+      <div sui-placeholder>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+      </div>
+      <div sui-placeholder>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+      </div>
+    </div>
+    <div suiGridColumn>
+      <div sui-placeholder>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+      </div>
+      <div sui-placeholder>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+        <p suiPlaceholderLine></p>
+      </div>
+    </div>
+  </div>
+  <div sui-divider
+       suiDirection="vertical">
+    and
+  </div>
+</div>
+`;var rp=`<div sui-segment
+     suiPlaceholder>
+  <div sui-grid
+       suiStackable
+       suiWidth="two"
+       suiRelaxation="very relaxed">
+    <div suiGridColumn>
+      <div sui-form>
+        <div suiFormField>
+          <label>Username</label>
+          <div sui-input
+               suiIcon="left icon">
+            <input type="text" placeholder="Username">
+            <i sui-icon
+               suiIconType="user"></i>
+          </div>
+        </div>
+        <div suiFormField>
+          <label>Password</label>
+          <div sui-input
+               suiIcon="left icon">
+            <input type="password">
+            <i sui-icon
+               suiIconType="lock"></i>
+          </div>
+        </div>
+        <div sui-button
+             class="submit"
+             suiColour="blue">
+          Login
+        </div>
+      </div>
+    </div>
+    <div suiGridColumn
+         suiAlignment="middle aligned">
+      <div sui-button
+           suiSize="big">
+        <i sui-icon
+           suiIconType="signup"></i>
+        Sign Up
+      </div>
+    </div>
+  </div>
+  <div sui-divider
+       suiDirection="vertical">
+    or
+  </div>
+</div>
+`;var up=`<div sui-segment
+     suiBasic
+     suiTextAlignment="center aligned">
+  <div sui-input
+       suiIcon="left icon"
+       suiAction="action">
+    <i sui-icon
+       suiIconType="search"></i>
+    <input type="text" placeholder="Order #">
+    <div sui-button class="submit"
+         suiColour="blue">
+      Search
+    </div>
+  </div>
+  <div sui-divider
+       suiDirection="horizontal">
+    or
+  </div>
+  <div sui-button
+       suiIcon
+       suiColour="teal"
+       suiLabeled="labeled">
+    Create New Order
+    <i sui-icon
+       suiIconType="add"></i>
+  </div>
+</div>
+`;var pp=`<h4 sui-divider
+    suiHeader
+    suiDirection="horizontal">
+  <i sui-icon
+     suiIconType="tag"></i>
+  Description
+</h4>
+<p>Doggie treats are good for all times of the year. Proven to be eaten by 99.9% of all dogs worldwide.</p>
+<h4 sui-divider
+    suiHeader
+    suiDirection="horizontal">
+  <i sui-icon
+     suiIconType="bar chart"></i>
+  Specifications
+</h4>
+<table class="ui definition table">
+  <tbody>
+  <tr>
+    <td class="two wide column">Size</td>
+    <td>1" x 2"</td>
+  </tr>
+  <tr>
+    <td>Weight</td>
+    <td>6 ounces</td>
+  </tr>
+  <tr>
+    <td>Colour</td>
+    <td>Yellowish</td>
+  </tr>
+  <tr>
+    <td>Odor</td>
+    <td>Not Much Usually</td>
+  </tr>
+  </tbody>
+</table>
+`;var cp=`<div sui-segment
+     suiInverted>
+  <div sui-placeholder
+       suiInverted>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+  </div>
+  <div sui-divider
+       suiInverted>
+  </div>
+  <div sui-placeholder
+       suiInverted>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+  </div>
+  <div sui-divider
+       suiInverted
+       suiDirection="horizontal">
+    Horizontal
+  </div>
+</div>
+`;var vp=`<div sui-segment>
+  Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam
+  malesuada erat ut turpis. Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.
+  <div sui-divider
+       suiFitted>
+  </div>
+  Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam
+  malesuada erat ut turpis. Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.
+</div>
+`;var Sp=`<h3 sui-header>Section One</h3>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-divider
+     suiHidden>
+</div>
+<h3 sui-header>Section Two</h3>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var gp=`<h3 sui-header>Section One</h3>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+<div sui-divider
+     suiSection>
+</div>
+<h3 sui-header>Section Two</h3>
+<div sui-placeholder>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+  <p suiPlaceholderLine></p>
+</div>
+`;var xp=`<div sui-segment>
+  <h1 sui-header
+      suiFloated="right floated">Floated Content</h1>
+  <div sui-divider
+       suiClearing></div>
+  <div sui-placeholder>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+    <p suiPlaceholderLine></p>
+  </div>
+</div>
+`;var hp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-standard-example`]],standalone:!1,decls:3,vars:0,consts:[[`type`,`short-paragraph`],[`sui-divider`,``]],template:function(l,s){l&1&&Hh$1(0,`doc-wireframe`,0)(1,`div`,1)(2,`doc-wireframe`,0)},dependencies:[Dr$1,_i$1],encapsulation:2,changeDetection:1})}}return n})();var fp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-vertical-example`]],standalone:!1,decls:26,vars:0,consts:[[`sui-segment`,``],[`sui-grid`,``,`suiWidth`,`two`,`suiRelaxation`,`very relaxed`],[`suiGridColumn`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-divider`,``,`suiDirection`,`vertical`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),Hh$1(4,`p`,4)(5,`p`,4)(6,`p`,4)(7,`p`,4),Fu$1(),rs$1(8,`div`,3),Hh$1(9,`p`,4)(10,`p`,4)(11,`p`,4)(12,`p`,4),Fu$1()(),rs$1(13,`div`,2)(14,`div`,3),Hh$1(15,`p`,4)(16,`p`,4)(17,`p`,4)(18,`p`,4),Fu$1(),rs$1(19,`div`,3),Hh$1(20,`p`,4)(21,`p`,4)(22,`p`,4)(23,`p`,4),Fu$1()()(),rs$1(24,`div`,5),RC$1(25,` and `),Fu$1()())},dependencies:[mi$1,vi$1,_i$1,ze$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Ep=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-vertical-form-example`]],standalone:!1,decls:24,vars:0,consts:[[`sui-segment`,``,`suiPlaceholder`,``],[`sui-grid`,``,`suiStackable`,``,`suiWidth`,`two`,`suiRelaxation`,`very relaxed`],[`suiGridColumn`,``],[`sui-form`,``],[`suiFormField`,``],[`sui-input`,``,`suiIcon`,`left icon`],[`type`,`text`,`placeholder`,`Username`],[`sui-icon`,``,`suiIconType`,`user`],[`type`,`password`],[`sui-icon`,``,`suiIconType`,`lock`],[`sui-button`,``,`suiColour`,`blue`,1,`submit`],[`suiGridColumn`,``,`suiAlignment`,`middle aligned`],[`sui-button`,``,`suiSize`,`big`],[`sui-icon`,``,`suiIconType`,`signup`],[`sui-divider`,``,`suiDirection`,`vertical`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3)(4,`div`,4)(5,`label`),RC$1(6,`Username`),Fu$1(),rs$1(7,`div`,5),Hh$1(8,`input`,6)(9,`i`,7),Fu$1()(),rs$1(10,`div`,4)(11,`label`),RC$1(12,`Password`),Fu$1(),rs$1(13,`div`,5),Hh$1(14,`input`,8)(15,`i`,9),Fu$1()(),rs$1(16,`div`,10),RC$1(17,` Login `),Fu$1()()(),rs$1(18,`div`,11)(19,`div`,12),Hh$1(20,`i`,13),RC$1(21,` Sign Up `),Fu$1()()(),rs$1(22,`div`,14),RC$1(23,` or `),Fu$1()())},dependencies:[we,mi$1,vi$1,Ni$1,wi$1,ke,Ii$1,_i$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Cp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-horizontal-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-segment`,``,`suiBasic`,``,`suiTextAlignment`,`center aligned`],[`sui-input`,``,`suiIcon`,`left icon`,`suiAction`,`action`],[`sui-icon`,``,`suiIconType`,`search`],[`type`,`text`,`placeholder`,`Order #`],[`sui-button`,``,`suiColour`,`blue`,1,`submit`],[`sui-divider`,``,`suiDirection`,`horizontal`],[`sui-button`,``,`suiIcon`,``,`suiColour`,`teal`,`suiLabeled`,`labeled`],[`sui-icon`,``,`suiIconType`,`add`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`i`,2)(3,`input`,3),rs$1(4,`div`,4),RC$1(5,` Search `),Fu$1()(),rs$1(6,`div`,5),RC$1(7,` or `),Fu$1(),rs$1(8,`div`,6),RC$1(9,` Create New Order `),Hh$1(10,`i`,7),Fu$1()())},dependencies:[we,ke,Ii$1,_i$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var bp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-horizontal-table-example`]],standalone:!1,decls:30,vars:0,consts:[[`sui-divider`,``,`suiHeader`,``,`suiDirection`,`horizontal`],[`sui-icon`,``,`suiIconType`,`tag`],[`sui-icon`,``,`suiIconType`,`bar chart`],[1,`ui`,`definition`,`table`],[1,`two`,`wide`,`column`]],template:function(l,s){l&1&&(rs$1(0,`h4`,0),Hh$1(1,`i`,1),RC$1(2,` Description
+`),Fu$1(),rs$1(3,`p`),RC$1(4,`Doggie treats are good for all times of the year. Proven to be eaten by 99.9% of all dogs worldwide.`),Fu$1(),rs$1(5,`h4`,0),Hh$1(6,`i`,2),RC$1(7,` Specifications
+`),Fu$1(),rs$1(8,`table`,3)(9,`tbody`)(10,`tr`)(11,`td`,4),RC$1(12,`Size`),Fu$1(),rs$1(13,`td`),RC$1(14,`1" x 2"`),Fu$1()(),rs$1(15,`tr`)(16,`td`),RC$1(17,`Weight`),Fu$1(),rs$1(18,`td`),RC$1(19,`6 ounces`),Fu$1()(),rs$1(20,`tr`)(21,`td`),RC$1(22,`Colour`),Fu$1(),rs$1(23,`td`),RC$1(24,`Yellowish`),Fu$1()(),rs$1(25,`tr`)(26,`td`),RC$1(27,`Odor`),Fu$1(),rs$1(28,`td`),RC$1(29,`Not Much Usually`),Fu$1()()()())},dependencies:[we,_i$1],encapsulation:2,changeDetection:1})}}return n})();var yp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-inverted-example`]],standalone:!1,decls:12,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-placeholder`,``,`suiInverted`,``],[`suiPlaceholderLine`,``],[`sui-divider`,``,`suiInverted`,``],[`sui-divider`,``,`suiInverted`,``,`suiDirection`,`horizontal`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`p`,2)(3,`p`,2)(4,`p`,2),Fu$1(),Hh$1(5,`div`,3),rs$1(6,`div`,1),Hh$1(7,`p`,2)(8,`p`,2)(9,`p`,2),Fu$1(),rs$1(10,`div`,4),RC$1(11,` Horizontal `),Fu$1()())},dependencies:[_i$1,ze$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Dp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-fitted-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-segment`,``],[`sui-divider`,``,`suiFitted`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede. `),Hh$1(2,`div`,1),RC$1(3,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.
+`),Fu$1())},dependencies:[_i$1,ze$1],encapsulation:2,changeDetection:1})}}return n})();var Ip=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-hidden-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-header`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-divider`,``,`suiHidden`,``]],template:function(l,s){l&1&&(rs$1(0,`h3`,0),RC$1(1,`Section One`),Fu$1(),rs$1(2,`div`,1),Hh$1(3,`p`,2)(4,`p`,2)(5,`p`,2),Fu$1(),Hh$1(6,`div`,3),rs$1(7,`h3`,0),RC$1(8,`Section Two`),Fu$1(),rs$1(9,`div`,1),Hh$1(10,`p`,2)(11,`p`,2)(12,`p`,2),Fu$1())},dependencies:[Ys$1,_i$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var _p=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-section-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-header`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``],[`sui-divider`,``,`suiSection`,``]],template:function(l,s){l&1&&(rs$1(0,`h3`,0),RC$1(1,`Section One`),Fu$1(),rs$1(2,`div`,1),Hh$1(3,`p`,2)(4,`p`,2)(5,`p`,2),Fu$1(),Hh$1(6,`div`,3),rs$1(7,`h3`,0),RC$1(8,`Section Two`),Fu$1(),rs$1(9,`div`,1),Hh$1(10,`p`,2)(11,`p`,2)(12,`p`,2),Fu$1())},dependencies:[Ys$1,_i$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var Lp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider-div-clearing-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-segment`,``],[`sui-header`,``,`suiFloated`,`right floated`],[`sui-divider`,``,`suiClearing`,``],[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h1`,1),RC$1(2,`Floated Content`),Fu$1(),Hh$1(3,`div`,2),rs$1(4,`div`,3),Hh$1(5,`p`,4)(6,`p`,4)(7,`p`,4),Fu$1()())},dependencies:[Ys$1,_i$1,ze$1,tt,Ze],encapsulation:2,changeDetection:1})}}return n})();function T3(n,p){n&1&&Hh$1(0,`doc-divider-div-standard-example`)}function w3(n,p){n&1&&Hh$1(0,`doc-divider-div-vertical-example`)}function M3(n,p){n&1&&Hh$1(0,`doc-divider-div-vertical-form-example`)}function A3(n,p){n&1&&Hh$1(0,`doc-divider-div-horizontal-example`)}function B3(n,p){n&1&&Hh$1(0,`doc-divider-div-horizontal-table-example`)}function P3(n,p){n&1&&Hh$1(0,`doc-divider-div-inverted-example`)}function F3(n,p){n&1&&Hh$1(0,`doc-divider-div-fitted-example`)}function z3(n,p){n&1&&Hh$1(0,`doc-divider-div-hidden-example`)}function H3(n,p){n&1&&Hh$1(0,`doc-divider-div-section-example`)}function k3(n,p){n&1&&Hh$1(0,`doc-divider-div-clearing-example`)}function R3(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Divider`),Fu$1(),rs$1(6,`p`),RC$1(7,` A standard divider `),Fu$1(),rs$1(8,`div`,5),RC$1(9,` To add a divider between parts of a grid use a `),rs$1(10,`code`),RC$1(11,`divided grid`),Fu$1(),RC$1(12,` variation. `),Fu$1(),Lh(13,T3,1,0,`ng-template`,6),Fu$1(),rs$1(14,`doc-code-sample`,3)(15,`h3`,4),RC$1(16,`Vertical Divider`),Fu$1(),rs$1(17,`p`),RC$1(18,` A divider can segment content vertically `),Fu$1(),rs$1(19,`div`,7),RC$1(20,` Vertical dividers requires position: relative on the element that you would like to contain the divider `),Fu$1(),rs$1(21,`div`,5),RC$1(22,` Due to a change in W3C implementation of absolutely positioned elements in flex containers vertical dividers now currently only support 50/50 splits automatically, and only if not positioned `),rs$1(23,`b`),RC$1(24,`as direct children of flex containers`),Fu$1(),RC$1(25,` (like grid). `),Fu$1(),Lh(26,w3,1,0,`ng-template`,6),Fu$1(),rs$1(27,`doc-code-sample`,3)(28,`div`,8),RC$1(29,` A vertical divider will automatically swap to a horizontal divider at mobile resolutions when used inside a `),rs$1(30,`code`),RC$1(31,`stackable grid`),Fu$1()(),Lh(32,M3,1,0,`ng-template`,6),Fu$1(),rs$1(33,`doc-code-sample`,3)(34,`h3`,4),RC$1(35,`Horizontal Divider`),Fu$1(),rs$1(36,`p`),RC$1(37,` A divider can segment content horizontally `),Fu$1(),rs$1(38,`div`,7),RC$1(39,` Horizontal dividers can also be used in combination with headers and icons to create different styles of dividers. `),Fu$1(),rs$1(40,`div`,8),RC$1(41,` Dividers will automatically vary the size of their dividing rules to match the length of your text `),Fu$1(),Lh(42,A3,1,0,`ng-template`,6),Fu$1(),rs$1(43,`doc-code-sample`,3),Lh(44,B3,1,0,`ng-template`,6),Fu$1(),rs$1(45,`h2`,2),RC$1(46,`Variations`),Fu$1(),rs$1(47,`doc-code-sample`,3)(48,`h3`,4),RC$1(49,`Inverted`),Fu$1(),rs$1(50,`p`),RC$1(51,` A divider can have its colours inverted `),Fu$1(),Lh(52,P3,1,0,`ng-template`,6),Fu$1(),rs$1(53,`doc-code-sample`,3)(54,`h3`,4),RC$1(55,`Fitted`),Fu$1(),rs$1(56,`p`),RC$1(57,` A divider can be fitted, without any space above or below it. `),Fu$1(),Lh(58,F3,1,0,`ng-template`,6),Fu$1(),rs$1(59,`doc-code-sample`,3)(60,`h3`,4),RC$1(61,`Hidden`),Fu$1(),rs$1(62,`p`),RC$1(63,` A hidden divider divides content without creating a dividing line `),Fu$1(),Lh(64,z3,1,0,`ng-template`,6),Fu$1(),rs$1(65,`doc-code-sample`,3)(66,`h3`,4),RC$1(67,`Section`),Fu$1(),rs$1(68,`p`),RC$1(69,` A divider can provide greater margins to divide sections of content `),Fu$1(),Lh(70,H3,1,0,`ng-template`,6),Fu$1(),rs$1(71,`doc-code-sample`,3)(72,`h3`,4),RC$1(73,`Clearing`),Fu$1(),rs$1(74,`p`),RC$1(75,` A divider can clear the contents above it `),Fu$1(),Lh(76,k3,1,0,`ng-template`,6),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetStandard),HD(11),Bh(`templateCode`,o.snippetVertical),HD(13),Bh(`templateCode`,o.snippetVerticalForm),HD(6),Bh(`templateCode`,o.snippetHorizontal),HD(10),Bh(`templateCode`,o.snippetHorizontalTable),HD(4),Bh(`templateCode`,o.snippetDividerInverted),HD(6),Bh(`templateCode`,o.snippetDividerFitted),HD(6),Bh(`templateCode`,o.snippetDividerHidden),HD(6),Bh(`templateCode`,o.snippetDividerSection),HD(6),Bh(`templateCode`,o.snippetDividerClearing)}}function G3(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-divider`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,9)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiDirection`),Fu$1(),rs$1(20,`td`),RC$1(21,` Set the divider direction. Allowed values could be `),rs$1(22,`span`,10),RC$1(23,`'vertical'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,10),RC$1(26,`'horizontal'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,10),RC$1(29,`null`),Fu$1()(),rs$1(30,`td`)(31,`div`,11),RC$1(32,` string `),Fu$1()(),rs$1(33,`td`)(34,`div`,12),RC$1(35,` null `),Fu$1()()(),rs$1(36,`tr`)(37,`td`),RC$1(38,`suiHeader`),Fu$1(),rs$1(39,`td`),RC$1(40,` Set whether or not the divider should be of header style `),Fu$1(),rs$1(41,`td`)(42,`div`,11),RC$1(43,` boolean `),Fu$1()(),rs$1(44,`td`)(45,`div`,12),RC$1(46,` false `),Fu$1()()(),rs$1(47,`tr`)(48,`td`),RC$1(49,`suiInverted`),Fu$1(),rs$1(50,`td`),RC$1(51,` Set whether or not to invert the colours `),Fu$1(),rs$1(52,`td`)(53,`div`,11),RC$1(54,` boolean `),Fu$1()(),rs$1(55,`td`)(56,`div`,12),RC$1(57,` false `),Fu$1()()(),rs$1(58,`tr`)(59,`td`),RC$1(60,`suiFitted`),Fu$1(),rs$1(61,`td`),RC$1(62,` Set whether or not the divider should limit space above and below `),Fu$1(),rs$1(63,`td`)(64,`div`,11),RC$1(65,` boolean `),Fu$1()(),rs$1(66,`td`)(67,`div`,12),RC$1(68,` false `),Fu$1()()(),rs$1(69,`tr`)(70,`td`),RC$1(71,`suiHidden`),Fu$1(),rs$1(72,`td`),RC$1(73,` Set whether or not the divider should divide without being visible `),Fu$1(),rs$1(74,`td`)(75,`div`,11),RC$1(76,` boolean `),Fu$1()(),rs$1(77,`td`)(78,`div`,12),RC$1(79,` false `),Fu$1()()(),rs$1(80,`tr`)(81,`td`),RC$1(82,`suiSection`),Fu$1(),rs$1(83,`td`),RC$1(84,` Set whether or not the divider should increase margins `),Fu$1(),rs$1(85,`td`)(86,`div`,11),RC$1(87,` boolean `),Fu$1()(),rs$1(88,`td`)(89,`div`,12),RC$1(90,` false `),Fu$1()()(),rs$1(91,`tr`)(92,`td`),RC$1(93,`suiClearing`),Fu$1(),rs$1(94,`td`),RC$1(95,` Set whether or not the divider should clear the content above `),Fu$1(),rs$1(96,`td`)(97,`div`,11),RC$1(98,` boolean `),Fu$1()(),rs$1(99,`td`)(100,`div`,12),RC$1(101,` false `),Fu$1()()()()()())}var Tp=(()=>{class n{constructor(o){this.snippetStandard=dp,this.snippetVertical=mp,this.snippetVerticalForm=rp,this.snippetHorizontal=up,this.snippetHorizontalTable=pp,this.snippetDividerInverted=cp,this.snippetDividerFitted=vp,this.snippetDividerHidden=Sp,this.snippetDividerSection=gp,this.snippetDividerClearing=xp,o.setTitle(`Divider | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-divider`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Divider`,`subHeader`,`A divider visually segments content into groups`,`semanticUrl`,`https://semantic-ui.com/elements/divider.html`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`sui-message`,``,`suiState`,`warning`],[`docDemo`,``],[`sui-message`,``],[`sui-message`,``,`suiState`,`info`],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,R3,77,10,`div`,1)(2,G3,102,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,hp,fp,Ep,Cp,bp,yp,Dp,Ip,_p,Lp],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var wp=`<div sui-container>
+  <p>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo
+    ligula eget dolor. Aenean massa <b>strong</b>. Cum sociis natoque
+    penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec
+    quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla
+    consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec,
+    vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis
+    vitae, justo. Nullam dictum felis eu pede
+    <a href="javascript:void 0">link</a> mollis pretium. Integer tincidunt.
+    Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend
+    tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac,
+    enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus.
+    Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean
+    imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies
+    nisi.
+  </p>
+</div>
+`;var Mp=`<div sui-container
+     suiText>
+  <h2 sui-header>Header</h2>
+  <p>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo
+    ligula eget dolor. Aenean massa <b>strong</b>. Cum sociis natoque
+    penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec
+    quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla
+    consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec,
+    vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis
+    vitae, justo. Nullam dictum felis eu pede
+    <a href="javascript:void 0">link</a> mollis pretium. Integer tincidunt.
+    Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend
+    tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac,
+    enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus.
+    Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean
+    imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies
+    nisi.
+  </p>
+  <p>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo
+    ligula eget dolor. Aenean massa <b>strong</b>. Cum sociis natoque
+    penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec
+    quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla
+    consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec,
+    vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis
+    vitae, justo. Nullam dictum felis eu pede
+    <a href="javascript:void 0">link</a> mollis pretium. Integer tincidunt.
+    Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend
+    tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac,
+    enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus.
+    Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean
+    imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies
+    nisi.
+  </p>
+</div>
+`;var Ap=`<div sui-container
+     suiAlignment="left aligned">
+  Left Aligned
+</div>
+<div sui-container
+     suiAlignment="center aligned">
+  Center Aligned
+</div>
+<div sui-container
+     suiAlignment="right aligned">
+  Right Aligned
+</div>
+<div sui-divider></div>
+<div sui-container
+     suiAlignment="justified">
+  <p>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo
+    ligula eget dolor. Aenean massa <b>strong</b>. Cum sociis natoque
+    penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec
+    quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla
+    consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec,
+    vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis
+    vitae, justo. Nullam dictum felis eu pede
+    <a href="javascript:void 0">link</a> mollis pretium. Integer tincidunt.
+    Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend
+    tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac,
+    enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus.
+    Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean
+    imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper
+    ultricies nisi.
+  </p>
+  <p>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo
+    ligula eget dolor. Aenean massa <b>strong</b>. Cum sociis natoque
+    penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec
+    quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla
+    consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec,
+    vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis
+    vitae, justo. Nullam dictum felis eu pede
+    <a href="javascript:void 0">link</a> mollis pretium. Integer tincidunt.
+    Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend
+    tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac,
+    enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus.
+    Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean
+    imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper
+    ultricies nisi.
+  </p>
+</div>
+`;var Bp=`<div sui-container
+     suiFluid>
+  <h2 sui-header>Dogs Roles with Humans</h2>
+  <p>
+    Domestic dogs inherited complex behaviors, such as bite inhibition, from
+    their wolf ancestors, which would have been pack hunters with complex body
+    language. These sophisticated forms of social cognition and communication
+    may account for their trainability, playfulness, and ability to fit into
+    human households and social situations, and these attributes have given
+    dogs a relationship with humans that has enabled them to become one of the
+    most successful species on the planet today.
+  </p>
+  <p>
+    The dogs' value to early human hunter-gatherers led to them quickly
+    becoming ubiquitous across world cultures. Dogs perform many roles for
+    people, such as hunting, herding, pulling loads, protection, assisting
+    police and military, companionship, and, more recently, aiding handicapped
+    individuals. This impact on human society has given them the nickname
+    "man's best friend" in the Western world. In some cultures, however, dogs
+    are also a source of meat.
+  </p>
+</div>
+`;var Pp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-container-std-container-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-container`,``],[`href`,`javascript:void 0`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`p`),RC$1(2,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa `),rs$1(3,`b`),RC$1(4,`strong`),Fu$1(),RC$1(5,`. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede `),rs$1(6,`a`,1),RC$1(7,`link`),Fu$1(),RC$1(8,` mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `),Fu$1()())},dependencies:[ki$1],encapsulation:2,changeDetection:1})}}return n})();var Fp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-container-text-container-example`]],standalone:!1,decls:19,vars:0,consts:[[`sui-container`,``,`suiText`,``],[`sui-header`,``],[`href`,`javascript:void 0`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h2`,1),RC$1(2,`Header`),Fu$1(),rs$1(3,`p`),RC$1(4,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa `),rs$1(5,`b`),RC$1(6,`strong`),Fu$1(),RC$1(7,`. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede `),rs$1(8,`a`,2),RC$1(9,`link`),Fu$1(),RC$1(10,` mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `),Fu$1(),rs$1(11,`p`),RC$1(12,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa `),rs$1(13,`b`),RC$1(14,`strong`),Fu$1(),RC$1(15,`. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede `),rs$1(16,`a`,2),RC$1(17,`link`),Fu$1(),RC$1(18,` mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `),Fu$1()())},dependencies:[Ys$1,ki$1],encapsulation:2,changeDetection:1})}}return n})();var zp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-container-text-alignment-example`]],standalone:!1,decls:24,vars:0,consts:[[`sui-container`,``,`suiAlignment`,`left aligned`],[`sui-container`,``,`suiAlignment`,`center aligned`],[`sui-container`,``,`suiAlignment`,`right aligned`],[`sui-divider`,``],[`sui-container`,``,`suiAlignment`,`justified`],[`href`,`javascript:void 0`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),RC$1(1,` Left Aligned
+`),Fu$1(),rs$1(2,`div`,1),RC$1(3,` Center Aligned
+`),Fu$1(),rs$1(4,`div`,2),RC$1(5,` Right Aligned
+`),Fu$1(),Hh$1(6,`div`,3),rs$1(7,`div`,4)(8,`p`),RC$1(9,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa `),rs$1(10,`b`),RC$1(11,`strong`),Fu$1(),RC$1(12,`. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede `),rs$1(13,`a`,5),RC$1(14,`link`),Fu$1(),RC$1(15,` mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `),Fu$1(),rs$1(16,`p`),RC$1(17,` Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa `),rs$1(18,`b`),RC$1(19,`strong`),Fu$1(),RC$1(20,`. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede `),rs$1(21,`a`,5),RC$1(22,`link`),Fu$1(),RC$1(23,` mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `),Fu$1()())},dependencies:[_i$1,ki$1],encapsulation:2,changeDetection:1})}}return n})();var Hp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-container-fluid-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-container`,``,`suiFluid`,``],[`sui-header`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`h2`,1),RC$1(2,`Dogs Roles with Humans`),Fu$1(),rs$1(3,`p`),RC$1(4,` Domestic dogs inherited complex behaviors, such as bite inhibition, from their wolf ancestors, which would have been pack hunters with complex body language. These sophisticated forms of social cognition and communication may account for their trainability, playfulness, and ability to fit into human households and social situations, and these attributes have given dogs a relationship with humans that has enabled them to become one of the most successful species on the planet today. `),Fu$1(),rs$1(5,`p`),RC$1(6,` The dogs' value to early human hunter-gatherers led to them quickly becoming ubiquitous across world cultures. Dogs perform many roles for people, such as hunting, herding, pulling loads, protection, assisting police and military, companionship, and, more recently, aiding handicapped individuals. This impact on human society has given them the nickname "man's best friend" in the Western world. In some cultures, however, dogs are also a source of meat. `),Fu$1()())},dependencies:[Ys$1,ki$1],encapsulation:2,changeDetection:1})}}return n})();function U3(n,p){n&1&&Hh$1(0,`doc-container-std-container-example`)}function W3(n,p){n&1&&Hh$1(0,`doc-container-text-container-example`)}function Q3(n,p){n&1&&Hh$1(0,`doc-container-text-alignment-example`)}function Y3(n,p){n&1&&Hh$1(0,`doc-container-fluid-example`)}function J3(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Container`),Fu$1(),rs$1(6,`p`),RC$1(7,`A standard container`),Fu$1(),Lh(8,U3,1,0,`ng-template`,5),Fu$1(),rs$1(9,`doc-code-sample`,3)(10,`h3`,4),RC$1(11,`Text Container`),Fu$1(),rs$1(12,`p`),RC$1(13,`A button can be formatted to show different levels of emphasis`),Fu$1(),Lh(14,W3,1,0,`ng-template`,5),Fu$1(),rs$1(15,`h2`,2),RC$1(16,`Variations`),Fu$1(),rs$1(17,`doc-code-sample`,3)(18,`h3`,4),RC$1(19,`Text Alignment`),Fu$1(),rs$1(20,`p`),RC$1(21,`A container can specify its text alignment`),Fu$1(),Lh(22,Q3,1,0,`ng-template`,5),Fu$1(),rs$1(23,`doc-code-sample`,3)(24,`h3`,4),RC$1(25,`Fluid`),Fu$1(),rs$1(26,`p`),RC$1(27,`A fluid container has no maximum width`),Fu$1(),Lh(28,Y3,1,0,`ng-template`,5),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetStd),HD(6),Bh(`templateCode`,o.snippetText),HD(8),Bh(`templateCode`,o.snippetAligned),HD(6),Bh(`templateCode`,o.snippetFluid)}}function X3(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-container`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,6)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiAlignment`),Fu$1(),rs$1(20,`td`),RC$1(21,` Align container text. . Allowed values could be `),rs$1(22,`span`,7),RC$1(23,`'left aligned'`),Fu$1(),RC$1(24,` | `),rs$1(25,`span`,7),RC$1(26,`'right aligned'`),Fu$1(),RC$1(27,` | `),rs$1(28,`span`,7),RC$1(29,`'center aligned'`),Fu$1(),RC$1(30,` | `),rs$1(31,`span`,7),RC$1(32,`'justified'`),Fu$1(),RC$1(33,` | `),rs$1(34,`span`,7),RC$1(35,`null`),Fu$1()(),rs$1(36,`td`)(37,`div`,8),RC$1(38,` string `),Fu$1()(),rs$1(39,`td`)(40,`div`,9),RC$1(41,` null `),Fu$1()()(),rs$1(42,`tr`)(43,`td`),RC$1(44,`suiText`),Fu$1(),rs$1(45,`td`),RC$1(46,` Reduce maximum width to more naturally accommodate text. `),Fu$1(),rs$1(47,`td`)(48,`div`,8),RC$1(49,` boolean `),Fu$1()(),rs$1(50,`td`)(51,`div`,9),RC$1(52,` false `),Fu$1()()(),rs$1(53,`tr`)(54,`td`),RC$1(55,`suiFluid`),Fu$1(),rs$1(56,`td`),RC$1(57,` The container will fill the complete width of its surrounding element `),Fu$1(),rs$1(58,`td`)(59,`div`,8),RC$1(60,` boolean `),Fu$1()(),rs$1(61,`td`)(62,`div`,9),RC$1(63,` false `),Fu$1()()()()()())}var kp=(()=>{class n{constructor(o){this.snippetStd=wp,this.snippetText=Mp,this.snippetAligned=Ap,this.snippetFluid=Bp,o.setTitle(`Container | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-container`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Container`,`subHeader`,`A container limits content to a maximum width`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,J3,29,4,`div`,1)(2,X3,64,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,Pp,Fp,zp,Hp],encapsulation:2,changeDetection:1})}}return n})();var Rp=`<div sui-placeholder>
+  <div suiPlaceholderHeader
+       suiImage>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+  <div suiPlaceholderParagraph>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+`;var Gp=`<div sui-grid
+     suiStackable
+     suiWidth="three">
+  <div suiGridColumn>
+    <div sui-segment
+         suiRaised>
+      <div sui-placeholder>
+        <div suiPlaceholderHeader
+             suiImage>
+          <div suiPlaceholderLine></div>
+          <div suiPlaceholderLine></div>
+        </div>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine
+               suiLength="medium"></div>
+          <div suiPlaceholderLine
+               suiLength="short"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiGridColumn>
+    <div sui-segment
+         suiRaised>
+      <div sui-placeholder>
+        <div suiPlaceholderHeader
+             suiImage>
+          <div suiPlaceholderLine></div>
+          <div suiPlaceholderLine></div>
+        </div>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine
+               suiLength="medium"></div>
+          <div suiPlaceholderLine
+               suiLength="short"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div suiGridColumn>
+    <div sui-segment
+         suiRaised>
+      <div sui-placeholder>
+        <div suiPlaceholderHeader
+             suiImage>
+          <div suiPlaceholderLine></div>
+          <div suiPlaceholderLine></div>
+        </div>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine
+               suiLength="medium"></div>
+          <div suiPlaceholderLine
+               suiLength="short"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var qp=`<div sui-grid
+     suiStackable
+     suiDoubling
+     class="three">
+  <div sui-card>
+    <div suiCardImage>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiSquare></div>
+      </div>
+    </div>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiCardHeader>
+          <div suiPlaceholderLine
+               suiLength="very short"></div>
+          <div suiPlaceholderLine
+               suiLength="medium"></div>
+        </div>
+        <div suiPlaceholderParagraph>
+          <div suiPlaceholderLine
+               suiLength="short"></div>
+        </div>
+      </div>
+    </div>
+    <div suiCardExtra>
+      <div sui-button
+           disabled
+           suiEmphasis="primary">
+        Add
+      </div>
+      <div sui-button
+           disabled>
+        Delete
+      </div>
+    </div>
+  </div>
+</div>
+`;var jp=`<div sui-placeholder>
+  <div suiPlaceholderLine></div>
+  <div suiPlaceholderLine></div>
+  <div suiPlaceholderLine></div>
+  <div suiPlaceholderLine></div>
+  <div suiPlaceholderLine></div>
+</div>
+`;var Vp=`<div sui-placeholder>
+  <div suiPlaceholderHeader
+       suiImage>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+`;var Op=`<div sui-placeholder>
+  <div suiPlaceholderHeader>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+`;var Np=`<div sui-placeholder>
+  <div suiPlaceholderParagraph>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+  <div suiPlaceholderParagraph>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+`;var Up=`<div sui-placeholder>
+  <div suiPlaceholderImage></div>
+</div>
+`;var Wp=`<div sui-cards
+     suiWidth="three">
+  <div sui-card>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiSquare></div>
+      </div>
+    </div>
+  </div>
+  <div sui-card>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiSquare></div>
+      </div>
+    </div>
+  </div>
+  <div sui-card>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiSquare></div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var Qp=`<div sui-cards
+     suiWidth="three">
+  <div sui-card>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiRectangular></div>
+      </div>
+    </div>
+  </div>
+  <div sui-card>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiRectangular></div>
+      </div>
+    </div>
+  </div>
+  <div sui-card>
+    <div suiCardContent>
+      <div sui-placeholder>
+        <div suiPlaceholderImage
+             suiRectangular></div>
+      </div>
+    </div>
+  </div>
+</div>
+`;var Yp=`<div sui-placeholder>
+  <div suiPlaceholderLine
+       suiLength="full"></div>
+  <div suiPlaceholderLine
+       suiLength="very long"></div>
+  <div suiPlaceholderLine
+       suiLength="long"></div>
+  <div suiPlaceholderLine
+       suiLength="medium"></div>
+  <div suiPlaceholderLine
+       suiLength="short"></div>
+  <div suiPlaceholderLine
+       suiLength="very short"></div>
+</div>
+`;var Jp=`<div sui-placeholder>
+  <div suiPlaceholderHeader
+       suiImage>
+    <div suiPlaceholderLine
+         suiLength="medium"></div>
+    <div suiPlaceholderLine
+         suiLength="full"></div>
+  </div>
+  <div suiPlaceholderParagraph>
+    <div suiPlaceholderLine
+         suiLength="medium"></div>
+    <div suiPlaceholderLine
+         suiLength="full"></div>
+  </div>
+</div>
+`;var Xp=`<div sui-placeholder
+     suiFluid>
+  <div suiPlaceholderHeader
+       suiImage>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+  <div suiPlaceholderParagraph>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+    <div suiPlaceholderLine></div>
+  </div>
+</div>
+`;var Kp=`<div sui-segment
+     suiInverted>
+  <div sui-placeholder
+       suiInverted>
+    <div suiPlaceholderHeader
+         suiImage>
+      <div suiPlaceholderLine></div>
+      <div suiPlaceholderLine></div>
+    </div>
+    <div suiPlaceholderParagraph>
+      <div suiPlaceholderLine></div>
+      <div suiPlaceholderLine></div>
+      <div suiPlaceholderLine></div>
+    </div>
+  </div>
+</div>
+`;var $p=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-placeholder-example`]],standalone:!1,decls:10,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderHeader`,``,`suiImage`,``],[`suiPlaceholderLine`,``],[`suiPlaceholderParagraph`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`div`,2)(3,`div`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`div`,2)(6,`div`,2)(7,`div`,2)(8,`div`,2)(9,`div`,2),Fu$1()())},dependencies:[tt,Ye,Ze,it],encapsulation:2,changeDetection:1})}}return n})();var Zp=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-grid-placeholder-example`]],standalone:!1,decls:28,vars:0,consts:[[`sui-grid`,``,`suiStackable`,``,`suiWidth`,`three`],[`suiGridColumn`,``],[`sui-segment`,``,`suiRaised`,``],[`sui-placeholder`,``],[`suiPlaceholderHeader`,``,`suiImage`,``],[`suiPlaceholderLine`,``],[`suiPlaceholderParagraph`,``],[`suiPlaceholderLine`,``,`suiLength`,`medium`],[`suiPlaceholderLine`,``,`suiLength`,`short`]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3)(4,`div`,4),Hh$1(5,`div`,5)(6,`div`,5),Fu$1(),rs$1(7,`div`,6),Hh$1(8,`div`,7)(9,`div`,8),Fu$1()()()(),rs$1(10,`div`,1)(11,`div`,2)(12,`div`,3)(13,`div`,4),Hh$1(14,`div`,5)(15,`div`,5),Fu$1(),rs$1(16,`div`,6),Hh$1(17,`div`,7)(18,`div`,8),Fu$1()()()(),rs$1(19,`div`,1)(20,`div`,2)(21,`div`,3)(22,`div`,4),Hh$1(23,`div`,5)(24,`div`,5),Fu$1(),rs$1(25,`div`,6),Hh$1(26,`div`,7)(27,`div`,8),Fu$1()()()()())},dependencies:[mi$1,vi$1,ze$1,tt,Ye,Ze,it],encapsulation:2,changeDetection:1})}}return n})();var ec=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-card-placeholder-example`]],standalone:!1,decls:17,vars:0,consts:[[`sui-grid`,``,`suiStackable`,``,`suiDoubling`,``,1,`three`],[`sui-card`,``],[`suiCardImage`,``],[`sui-placeholder`,``],[`suiPlaceholderImage`,``,`suiSquare`,``],[`suiCardContent`,``],[`suiCardHeader`,``],[`suiPlaceholderLine`,``,`suiLength`,`very short`],[`suiPlaceholderLine`,``,`suiLength`,`medium`],[`suiPlaceholderParagraph`,``],[`suiPlaceholderLine`,``,`suiLength`,`short`],[`suiCardExtra`,``],[`sui-button`,``,`disabled`,``,`suiEmphasis`,`primary`],[`sui-button`,``,`disabled`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),Hh$1(4,`div`,4),Fu$1()(),rs$1(5,`div`,5)(6,`div`,3)(7,`div`,6),Hh$1(8,`div`,7)(9,`div`,8),Fu$1(),rs$1(10,`div`,9),Hh$1(11,`div`,10),Fu$1()()(),rs$1(12,`div`,11)(13,`div`,12),RC$1(14,` Add `),Fu$1(),rs$1(15,`div`,13),RC$1(16,` Delete `),Fu$1()()()())},dependencies:[mi$1,P,b$1,A,E,L,Ii$1,tt,Ye,Ze,et],encapsulation:2,changeDetection:1})}}return n})();var tc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-lines-example`]],standalone:!1,decls:6,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`div`,1)(2,`div`,1)(3,`div`,1)(4,`div`,1)(5,`div`,1),Fu$1())},dependencies:[tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var ic=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-image-header-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderHeader`,``,`suiImage`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`div`,2)(3,`div`,2),Fu$1()())},dependencies:[tt,Ze,it],encapsulation:2,changeDetection:1})}}return n})();var nc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-header-example`]],standalone:!1,decls:4,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderHeader`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`div`,2)(3,`div`,2),Fu$1()())},dependencies:[tt,Ze,it],encapsulation:2,changeDetection:1})}}return n})();var ac=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-paragraph-example`]],standalone:!1,decls:11,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderParagraph`,``],[`suiPlaceholderLine`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`div`,2)(3,`div`,2)(4,`div`,2)(5,`div`,2)(6,`div`,2),Fu$1(),rs$1(7,`div`,1),Hh$1(8,`div`,2)(9,`div`,2)(10,`div`,2),Fu$1()())},dependencies:[tt,Ye,Ze],encapsulation:2,changeDetection:1})}}return n})();var lc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-image-example`]],standalone:!1,decls:2,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderImage`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`div`,1),Fu$1())},dependencies:[tt,et],encapsulation:2,changeDetection:1})}}return n})();var oc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-square-images-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-cards`,``,`suiWidth`,`three`],[`sui-card`,``],[`suiCardContent`,``],[`sui-placeholder`,``],[`suiPlaceholderImage`,``,`suiSquare`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),Hh$1(4,`div`,4),Fu$1()()(),rs$1(5,`div`,1)(6,`div`,2)(7,`div`,3),Hh$1(8,`div`,4),Fu$1()()(),rs$1(9,`div`,1)(10,`div`,2)(11,`div`,3),Hh$1(12,`div`,4),Fu$1()()()())},dependencies:[P,v,A,tt,et],encapsulation:2,changeDetection:1})}}return n})();var sc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-rectangular-images-example`]],standalone:!1,decls:13,vars:0,consts:[[`sui-cards`,``,`suiWidth`,`three`],[`sui-card`,``],[`suiCardContent`,``],[`sui-placeholder`,``],[`suiPlaceholderImage`,``,`suiRectangular`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2)(3,`div`,3),Hh$1(4,`div`,4),Fu$1()()(),rs$1(5,`div`,1)(6,`div`,2)(7,`div`,3),Hh$1(8,`div`,4),Fu$1()()(),rs$1(9,`div`,1)(10,`div`,2)(11,`div`,3),Hh$1(12,`div`,4),Fu$1()()()())},dependencies:[P,v,A,tt,et],encapsulation:2,changeDetection:1})}}return n})();var dc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-line-length-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderLine`,``,`suiLength`,`full`],[`suiPlaceholderLine`,``,`suiLength`,`very long`],[`suiPlaceholderLine`,``,`suiLength`,`long`],[`suiPlaceholderLine`,``,`suiLength`,`medium`],[`suiPlaceholderLine`,``,`suiLength`,`short`],[`suiPlaceholderLine`,``,`suiLength`,`very short`]],template:function(l,s){l&1&&(rs$1(0,`div`,0),Hh$1(1,`div`,1)(2,`div`,2)(3,`div`,3)(4,`div`,4)(5,`div`,5)(6,`div`,6),Fu$1())},dependencies:[tt,Ze],encapsulation:2,changeDetection:1})}}return n})();var mc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-complex-line-length-example`]],standalone:!1,decls:7,vars:0,consts:[[`sui-placeholder`,``],[`suiPlaceholderHeader`,``,`suiImage`,``],[`suiPlaceholderLine`,``,`suiLength`,`medium`],[`suiPlaceholderLine`,``,`suiLength`,`full`],[`suiPlaceholderParagraph`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`div`,2)(3,`div`,3),Fu$1(),rs$1(4,`div`,4),Hh$1(5,`div`,2)(6,`div`,3),Fu$1()())},dependencies:[tt,Ye,Ze,it],encapsulation:2,changeDetection:1})}}return n})();var rc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-fluid-example`]],standalone:!1,decls:8,vars:0,consts:[[`sui-placeholder`,``,`suiFluid`,``],[`suiPlaceholderHeader`,``,`suiImage`,``],[`suiPlaceholderLine`,``],[`suiPlaceholderParagraph`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1),Hh$1(2,`div`,2)(3,`div`,2),Fu$1(),rs$1(4,`div`,3),Hh$1(5,`div`,2)(6,`div`,2)(7,`div`,2),Fu$1()())},dependencies:[tt,Ye,Ze,it],encapsulation:2,changeDetection:1})}}return n})();var uc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholder-inverted-example`]],standalone:!1,decls:9,vars:0,consts:[[`sui-segment`,``,`suiInverted`,``],[`sui-placeholder`,``,`suiInverted`,``],[`suiPlaceholderHeader`,``,`suiImage`,``],[`suiPlaceholderLine`,``],[`suiPlaceholderParagraph`,``]],template:function(l,s){l&1&&(rs$1(0,`div`,0)(1,`div`,1)(2,`div`,2),Hh$1(3,`div`,3)(4,`div`,3),Fu$1(),rs$1(5,`div`,4),Hh$1(6,`div`,3)(7,`div`,3)(8,`div`,3),Fu$1()()())},dependencies:[ze$1,tt,Ye,Ze,it],encapsulation:2,changeDetection:1})}}return n})();function py(n,p){n&1&&Hh$1(0,`doc-placeholder-placeholder-example`)}function cy(n,p){n&1&&Hh$1(0,`doc-placeholder-grid-placeholder-example`)}function vy(n,p){n&1&&Hh$1(0,`doc-placeholder-card-placeholder-example`)}function Sy(n,p){n&1&&Hh$1(0,`doc-placeholder-lines-example`)}function gy(n,p){n&1&&Hh$1(0,`doc-placeholder-image-header-example`)}function xy(n,p){n&1&&Hh$1(0,`doc-placeholder-header-example`)}function hy(n,p){n&1&&Hh$1(0,`doc-placeholder-paragraph-example`)}function fy(n,p){n&1&&Hh$1(0,`doc-placeholder-image-example`)}function Ey(n,p){n&1&&Hh$1(0,`doc-placeholder-square-images-example`)}function Cy(n,p){n&1&&Hh$1(0,`doc-placeholder-rectangular-images-example`)}function by(n,p){n&1&&Hh$1(0,`doc-placeholder-line-length-example`)}function yy(n,p){n&1&&Hh$1(0,`doc-placeholder-complex-line-length-example`)}function Dy(n,p){n&1&&Hh$1(0,`doc-placeholder-fluid-example`)}function Iy(n,p){n&1&&Hh$1(0,`doc-placeholder-inverted-example`)}function _y(n,p){if(n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`Types`),Fu$1(),rs$1(3,`doc-code-sample`,3)(4,`h3`,4),RC$1(5,`Placeholder`),Fu$1(),rs$1(6,`p`),RC$1(7,`A placeholder is used to reserve space for content that soon will appear in a layout.`),Fu$1(),rs$1(8,`div`,5)(9,`p`),RC$1(10,` Placeholders can include `),rs$1(11,`b`)(12,`code`),RC$1(13,`paragraph`),Fu$1()(),RC$1(14,`, `),rs$1(15,`b`)(16,`code`),RC$1(17,`header`),Fu$1()(),RC$1(18,`, `),rs$1(19,`b`)(20,`code`),RC$1(21,`image header`),Fu$1()(),RC$1(22,` and `),rs$1(23,`b`)(24,`code`),RC$1(25,`image`),Fu$1()(),RC$1(26,` to let you format the loaders to emulate the content being loaded. `),Fu$1()(),Hh$1(27,`br`),Lh(28,py,1,0,`ng-template`,6),Fu$1(),rs$1(29,`doc-code-sample`,3),Lh(30,cy,1,0,`ng-template`,6),Fu$1(),rs$1(31,`doc-code-sample`,3),Lh(32,vy,1,0,`ng-template`,6),Fu$1(),Hh$1(33,`br`),rs$1(34,`h2`,4),RC$1(35,`Content`),Fu$1(),rs$1(36,`doc-code-sample`,3)(37,`h3`,4),RC$1(38,`Lines`),Fu$1(),rs$1(39,`p`),RC$1(40,`A placeholder can contain have lines of text`),Fu$1(),rs$1(41,`div`,5)(42,`p`),RC$1(43,` By default, repeated lines will appear varied in width. However, it may be useful to specify an exact length to make it match up with content more effectively `),Fu$1()(),Hh$1(44,`br`),Lh(45,Sy,1,0,`ng-template`,6),Fu$1(),rs$1(46,`doc-code-sample`,3)(47,`h3`,4),RC$1(48,`Headers`),Fu$1(),rs$1(49,`p`),RC$1(50,`A placeholder can contain a header`),Fu$1(),rs$1(51,`div`,5)(52,`p`),RC$1(53,` Header content will have a slightly larger block size from paragraph `),Fu$1()(),Hh$1(54,`br`),Lh(55,gy,1,0,`ng-template`,6),Fu$1(),rs$1(56,`doc-code-sample`,3),Lh(57,xy,1,0,`ng-template`,6),Fu$1(),rs$1(58,`doc-code-sample`,3)(59,`h3`,4),RC$1(60,`Paragraph`),Fu$1(),rs$1(61,`p`),RC$1(62,`A placeholder can contain a paragraph`),Fu$1(),rs$1(63,`div`,5)(64,`p`),RC$1(65,`Paragraphs are used to group lines together.`),Fu$1()(),Hh$1(66,`br`),Lh(67,hy,1,0,`ng-template`,6),Fu$1(),rs$1(68,`doc-code-sample`,3)(69,`h3`,4),RC$1(70,`Image`),Fu$1(),rs$1(71,`p`),RC$1(72,`A placeholder can contain an image`),Fu$1(),Lh(73,fy,1,0,`ng-template`,6),Fu$1(),rs$1(74,`doc-code-sample`,3)(75,`div`,5)(76,`p`),RC$1(77,`Using `),rs$1(78,`b`)(79,`code`),RC$1(80,`square`),Fu$1()(),RC$1(81,` (1:1) or `),rs$1(82,`b`)(83,`code`),RC$1(84,`rectangular`),Fu$1()(),RC$1(85,` (4:3) will embed an aspect ratio into the image loader so that they modify size correctly with responsive styles.`),Fu$1()(),Hh$1(86,`br`),Lh(87,Ey,1,0,`ng-template`,6),Fu$1(),rs$1(88,`doc-code-sample`,3),Lh(89,Cy,1,0,`ng-template`,6),Fu$1(),Hh$1(90,`br`),rs$1(91,`h2`,4),RC$1(92,`Variations`),Fu$1(),rs$1(93,`doc-code-sample`,3)(94,`h3`,4),RC$1(95,`Line Length`),Fu$1(),rs$1(96,`p`),RC$1(97,`A line can specify how long its contents should appear`),Fu$1(),Lh(98,by,1,0,`ng-template`,6),Fu$1(),rs$1(99,`doc-code-sample`,3),Lh(100,yy,1,0,`ng-template`,6),Fu$1(),rs$1(101,`doc-code-sample`,3)(102,`h3`,4),RC$1(103,`Fluid`),Fu$1(),rs$1(104,`p`),RC$1(105,`A fluid placeholder takes up the width of its container`),Fu$1(),Lh(106,Dy,1,0,`ng-template`,6),Fu$1(),rs$1(107,`doc-code-sample`,3)(108,`h3`,4),RC$1(109,`Inverted`),Fu$1(),rs$1(110,`p`),RC$1(111,`A placeholder can have their colours inverted.`),Fu$1(),Lh(112,Iy,1,0,`ng-template`,6),Fu$1()()),n&2){let o=tC();HD(3),Bh(`templateCode`,o.snippetBasic),HD(26),Bh(`templateCode`,o.snippetGrid),HD(2),Bh(`templateCode`,o.snippetCard),HD(5),Bh(`templateCode`,o.snippetLines),HD(10),Bh(`templateCode`,o.snippetImageHeader),HD(10),Bh(`templateCode`,o.snippetHeader),HD(2),Bh(`templateCode`,o.snippetParagraph),HD(10),Bh(`templateCode`,o.snippetImage),HD(6),Bh(`templateCode`,o.snippetSquareImage),HD(14),Bh(`templateCode`,o.snippetRectangularImage),HD(5),Bh(`templateCode`,o.snippetLineLength),HD(6),Bh(`templateCode`,o.snippetComplexLineLength),HD(2),Bh(`templateCode`,o.snippetFluid),HD(6),Bh(`templateCode`,o.snippetInverted)}}function Ly(n,p){n&1&&(rs$1(0,`div`)(1,`h2`,2),RC$1(2,`sui-placeholder`),Fu$1(),rs$1(3,`h4`,4),RC$1(4,`Properties`),Fu$1(),rs$1(5,`table`,7)(6,`thead`)(7,`tr`)(8,`th`),RC$1(9,`Property`),Fu$1(),rs$1(10,`th`),RC$1(11,`Description`),Fu$1(),rs$1(12,`th`),RC$1(13,`Type`),Fu$1(),rs$1(14,`th`),RC$1(15,`Default`),Fu$1()()(),rs$1(16,`tbody`)(17,`tr`)(18,`td`),RC$1(19,`suiFluid`),Fu$1(),rs$1(20,`td`),RC$1(21,` Determine if the placeholder should fill the width of it's parent container `),Fu$1(),rs$1(22,`td`)(23,`div`,8),RC$1(24,` boolean `),Fu$1()(),rs$1(25,`td`)(26,`div`,9),RC$1(27,` false `),Fu$1()()(),rs$1(28,`tr`)(29,`td`),RC$1(30,`suiActive`),Fu$1(),rs$1(31,`td`),RC$1(32,` Determine if the placeholder has the active attribute `),Fu$1(),rs$1(33,`td`)(34,`div`,8),RC$1(35,` boolean `),Fu$1()(),rs$1(36,`td`)(37,`div`,9),RC$1(38,` false `),Fu$1()()(),rs$1(39,`tr`)(40,`td`),RC$1(41,`suiInverted`),Fu$1(),rs$1(42,`td`),RC$1(43,` Determine if the placeholder has its colours inverted `),Fu$1(),rs$1(44,`td`)(45,`div`,8),RC$1(46,` boolean `),Fu$1()(),rs$1(47,`td`)(48,`div`,9),RC$1(49,` false `),Fu$1()()()()(),Hh$1(50,`br`),rs$1(51,`h2`,2),RC$1(52,`suiPlaceholderHeader`),Fu$1(),rs$1(53,`h4`,4),RC$1(54,`Properties`),Fu$1(),rs$1(55,`table`,7)(56,`thead`)(57,`tr`)(58,`th`),RC$1(59,`Property`),Fu$1(),rs$1(60,`th`),RC$1(61,`Description`),Fu$1(),rs$1(62,`th`),RC$1(63,`Type`),Fu$1(),rs$1(64,`th`),RC$1(65,`Default`),Fu$1()()(),rs$1(66,`tbody`)(67,`tr`)(68,`td`),RC$1(69,`suiImage`),Fu$1(),rs$1(70,`td`),RC$1(71,` Determine if the placeholder header is of image type `),Fu$1(),rs$1(72,`td`)(73,`div`,8),RC$1(74,` boolean `),Fu$1()(),rs$1(75,`td`)(76,`div`,9),RC$1(77,` false `),Fu$1()()()()(),Hh$1(78,`br`),rs$1(79,`h2`,2),RC$1(80,`suiPlaceholderImage`),Fu$1(),rs$1(81,`h4`,4),RC$1(82,`Properties`),Fu$1(),rs$1(83,`table`,7)(84,`thead`)(85,`tr`)(86,`th`),RC$1(87,`Property`),Fu$1(),rs$1(88,`th`),RC$1(89,`Description`),Fu$1(),rs$1(90,`th`),RC$1(91,`Type`),Fu$1(),rs$1(92,`th`),RC$1(93,`Default`),Fu$1()()(),rs$1(94,`tbody`)(95,`tr`)(96,`td`),RC$1(97,`suiSquare`),Fu$1(),rs$1(98,`td`),RC$1(99,` Determine if the image should have a 1:1 aspect ratio `),Fu$1(),rs$1(100,`td`)(101,`div`,8),RC$1(102,` boolean `),Fu$1()(),rs$1(103,`td`)(104,`div`,9),RC$1(105,` false `),Fu$1()()(),rs$1(106,`tr`)(107,`td`),RC$1(108,`suiRectangular`),Fu$1(),rs$1(109,`td`),RC$1(110,` Determine if the image should have a 4:3 aspect ratio `),Fu$1(),rs$1(111,`td`)(112,`div`,8),RC$1(113,` boolean `),Fu$1()(),rs$1(114,`td`)(115,`div`,9),RC$1(116,` false `),Fu$1()()()()(),Hh$1(117,`br`),rs$1(118,`h2`,2),RC$1(119,`suiPlaceholderLine`),Fu$1(),rs$1(120,`h4`,4),RC$1(121,`Properties`),Fu$1(),rs$1(122,`table`,7)(123,`thead`)(124,`tr`)(125,`th`),RC$1(126,`Property`),Fu$1(),rs$1(127,`th`),RC$1(128,`Description`),Fu$1(),rs$1(129,`th`),RC$1(130,`Type`),Fu$1(),rs$1(131,`th`),RC$1(132,`Default`),Fu$1()()(),rs$1(133,`tbody`)(134,`tr`)(135,`td`),RC$1(136,`suiLength`),Fu$1(),rs$1(137,`td`),RC$1(138,` Determine how long the line should be. Allowed values could be `),rs$1(139,`span`,10),RC$1(140,`'full'`),Fu$1(),RC$1(141,` | `),rs$1(142,`span`,10),RC$1(143,`'very long'`),Fu$1(),RC$1(144,` | `),rs$1(145,`span`,10),RC$1(146,`'long'`),Fu$1(),RC$1(147,` | `),rs$1(148,`span`,10),RC$1(149,`'medium'`),Fu$1(),RC$1(150,` | `),rs$1(151,`span`,10),RC$1(152,`'short'`),Fu$1(),RC$1(153,` | `),rs$1(154,`span`,10),RC$1(155,`'very short'`),Fu$1(),RC$1(156,` | `),rs$1(157,`span`,10),RC$1(158,`null`),Fu$1()(),rs$1(159,`td`)(160,`div`,8),RC$1(161,` string `),Fu$1()(),rs$1(162,`td`)(163,`div`,9),RC$1(164,` null `),Fu$1()()()()(),Hh$1(165,`br`),rs$1(166,`h2`,2),RC$1(167,`suiPlaceholderParagraph`),Fu$1(),rs$1(168,`h4`,4),RC$1(169,`Properties`),Fu$1(),rs$1(170,`table`,7)(171,`thead`)(172,`tr`)(173,`th`),RC$1(174,`Property`),Fu$1(),rs$1(175,`th`),RC$1(176,`Description`),Fu$1(),rs$1(177,`th`),RC$1(178,`Type`),Fu$1(),rs$1(179,`th`),RC$1(180,`Default`),Fu$1()()(),Hh$1(181,`tbody`),rs$1(182,`tfoot`,11)(183,`tr`)(184,`th`,12)(185,`div`,13),RC$1(186,`No properties for this directive`),Fu$1()()()()()())}var pc=(()=>{class n{constructor(o){this.snippetBasic=Rp,this.snippetGrid=Gp,this.snippetCard=qp,this.snippetLines=jp,this.snippetImageHeader=Vp,this.snippetHeader=Op,this.snippetParagraph=Np,this.snippetImage=Up,this.snippetSquareImage=Wp,this.snippetRectangularImage=Qp,this.snippetLineLength=Yp,this.snippetComplexLineLength=Jp,this.snippetFluid=Xp,this.snippetInverted=Kp,o.setTitle(`Placeholder | Ngx Semantic`)}static{this.ɵfac=function(l){return new(l||n)(Ce(tV))}}static{this.ɵcmp=wI({type:n,selectors:[[`doc-placeholders`]],standalone:!1,decls:3,vars:2,consts:[[`header`,`Placeholder`,`subHeader`,`A placeholder is used to reserve space for content that soon will appear in a layout`],[4,`docPageContent`],[`sui-header`,``,`suiDividing`,``],[3,`templateCode`],[`sui-header`,``],[`sui-message`,``,`suiState`,`info`],[`docDemo`,``],[`sui-table`,``,`suiCelled`,``,`suiDefinition`,``],[`sui-label`,``,`suiColour`,`teal`],[`sui-label`,``,`suiColour`,`grey`],[`sui-label`,``],[1,`full-width`],[`colspan`,`4`],[2,`text-align`,`center`]],template:function(l,s){l&1&&(rs$1(0,`doc-page`,0),Lh(1,_y,113,14,`div`,1)(2,Ly,187,0,`div`,1),Fu$1()),l&2&&(HD(),Bh(`docPageContent`,`definition`),HD(),Bh(`docPageContent`,`api`))},dependencies:[wr$1,vr$1,Ri$1,Oi$1,fi$1,U$1,Ys$1,li$1,$p,Zp,ec,tc,ic,nc,ac,lc,oc,sc,dc,mc,rc,uc],styles:[`div[_ngcontent-%COMP%]   [class*="right floated"][_ngcontent-%COMP%]{float:right;margin-right:.25em}`],changeDetection:1})}}return n})();var Ty=[{path:`button`,component:V0},{path:`container`,component:kp},{path:`divider`,component:Tp},{path:`flag`,component:sa},{path:`header`,component:nr},{path:`icon`,component:yi},{path:`image`,component:fd},{path:`input`,component:Fo},{path:`label`,component:Fs},{path:`list`,component:ia},{path:`loader`,component:Vd},{path:`placeholder`,component:pc},{path:`rail`,component:ga},{path:`reveal`,component:gm},{path:`segment`,component:sp},{path:`step`,component:vl}];var cc=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[Ms$2.forChild(Ty),Ms$2]})}}return n})();var TB=(()=>{class n{static{this.ɵfac=function(l){return new(l||n)}}static{this.ɵmod=Cn$1({type:n})}static{this.ɵinj=bt({imports:[Pe,rl$1,Kr$1,Kr$1,Vt,yi$1,At,xi$1,R,aa,cn,gi$1,K$1,B,Ee,Va,We,bi$2,pi$1,Js$1,yt,lt,lt,yt,im,wt,ci$1,Ci$1,Ci$1,bi$1,We$1,Di$1,nt,cc]})}}return n})();export{TB as ElementsModule};
